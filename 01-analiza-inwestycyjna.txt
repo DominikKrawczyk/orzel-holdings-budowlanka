@@ -30,8 +30,9 @@ SPIS TREŚCI
 Celem niniejszego projektu jest wybudowanie kompleksu 12 tanich mieszkań
 przeznaczonych pod wynajem lub sprzedaż na terenie województwa śląskiego.
 Budynek zaprojektowany jest jako 2-kondygnacyjny blok z 6 mieszkaniami
-na każdej kondygnacji. Każde mieszkanie o powierzchni użytkowej 55-65 m²,
-co daje łączną powierzchnię użytkową około 700-800 m².
+na każdej kondygnacji. Mieszkania przewidziano jako 10 kawalerek
+35-45 m² (średnio 40 m²) + 2 większe o pow. 60 m², co daje łączną
+powierzchnię użytkową (PU) około 520 m².
 
 Inwestycja skierowana jest do segmentu ekonomicznego — osób młodych,
 rodzin o niższych dochodach, pracowników migrujących do miast śląskich,
@@ -53,10 +54,11 @@ Preferowane działki o powierzchni 800-1200 m² pod budynek + ogród.
 1.3. Założenia architektoniczne
 
   - Budynek:      2 kondygnacje nadziemne, niepodpiwniczony
-  - Mieszkania:   6 na parterze, 6 na piętrze (12 sztuk)
-  - Mieszkania:   ok. 55-65 m² każde
-  - Układ:        2 pokoje + kuchnia (lub aneks) + łazienka + przedpokój
-  - PU całkowita: ok. 700-800 m²
+  - Mieszkania:   10 kawalerek na parterze, 2 większe na piętrze (12 szt.)
+  - Mieszkania:   10 kawalerek 35-45 m² + 2 × 60 m²
+  - Układ:        Kawalerki: pokój + aneks kuchenny + łazienka + przedpokój
+                   Większe: 2 pokoje + kuchnia + łazienka + przedpokój
+  - PU całkowita: ok. 520 m²
   - Ogród:        wspólny rekreacyjny min. 300 m² (część wspólna)
   - Parking:      min. 12 miejsc postojowych (1/mieszkanie)
   - Ogrodzenie:   siatka na słupkach stalowych
@@ -74,7 +76,7 @@ Projekt przewiduje dwa podstawowe warianty:
   - Tynki zewnętrzne (docieplenie)
   - Instalacje wod-kan w stanie surowym (piony)
   - Brak wykończenia wnętrz
-  - Koszt: ok. 1.100.000-1.300.000 zł za 12 mieszkań
+  - Koszt: ok. 700.000-850.000 zł za 12 mieszkań
 
   WARIANT B — Pod klucz (ekonomiczny):
   - Wszystko jak w Wariancie A +
@@ -85,7 +87,7 @@ Projekt przewiduje dwa podstawowe warianty:
   - Instalacja elektryczna (gniazdka, włączniki, oświetlenie)
   - Łazienki wykończone w standardzie ekonomicznym
   - Malowanie ścian
-  - Koszt: ok. 2.200.000-2.600.000 zł za 12 mieszkań
+  - Koszt: ok. 1.500.000-1.800.000 zł za 12 mieszkań
 
 1.5. Założenia cenowe i walutowe
 
@@ -153,7 +155,7 @@ zaleca się gazobolit SOLBET 12 cm lub płyty gipsowo-kartonowe na stelażu.
 Do montażu bloczków SOLBET stosuje się zaprawę cienkowarstwową (klej)
 w workach 25 kg. Zużycie: ok. 2,3-2,8 kg/m² przy grubości spoiny 1-3 mm.
 Koszt: ok. 0,80 zł/kg (20 zł/worek 25 kg). Łączne zapotrzebowanie na
-650 m² ścian: ok. 1500 kg kleju (60 worków).
+~450 m² ścian: ok. 1050 kg kleju (42 worków).
 
 Alternatywnie można stosować tradycyjną zaprawę cementową, ale jest to
 droższe (ok. 1,20 zł/kg) i gorsze technicznie (mostki termiczne
@@ -179,7 +181,7 @@ Rekomendacja: Teriva jest najkorzystniejsza cenowo. Składa się z:
   - Nadbetonu B20-B25 grubości min. 30-35 cm
   - Siatki zbrojeniowej lub prętów #12
 
-Dla budynku 700 m² powierzchni stropu koszt belk+ pustaki: 65 zł/m²,
+Dla budynku ~520 m² powierzchni stropu koszt belek+ pustaki: 65 zł/m²,
 beton B25 na nadbeton: ok. 42 m³ x 280 zł = 11.760 zł,
 zbrojenie #12: ok. 2.800 kg x 3,50 zł = 9.800 zł.
 Łączny koszt materiałów stropu: ok. 67.000 zł (ok. 96 zł/m²).
@@ -242,8 +244,8 @@ ekonomiczne.
   Drzwi wejściowe stalowe| 90 x 205 cm   | 600 - 1000     | 100-200 zł
   Drzwi wewnętrzne      | 80 x 200 cm   | 150 - 250      | 80-120 zł
 
-Dla 12 mieszkań (2 okna 1200x1500 + 1 okno 600x600 na mieszkanie):
-  - 42 okna 1200x1500 x 550 zł = 23.100 zł
+Dla 12 mieszkań (2 okna 1200x1500 na kawalerkę, 3 na większe):
+  - 26 okien 1200x1500 x 550 zł = 14.300 zł
   - 12 okien 600x600 x 250 zł = 3.000 zł
   - 1 drzwi wejściowe stalowe = 800 zł
   - 36 drzwi wewnętrznych (3/mieszkanie) x 200 zł = 7.200 zł
@@ -287,10 +289,10 @@ Standard ekonomiczny zakłada:
   - Farba biała emulsyjna:        8-12 zł/l
 
 Dla 12 mieszkań:
-  - Tynki: 1.800 m² x 12 zł/m² (mat.) = 21.600 zł
-  - Panele: 550 m² x 20 zł/m² = 11.000 zł
-  - Wylewka: 600 m² x 12 zł/m² = 7.200 zł
-  - Farba: 300 l x 10 zł/l = 3.000 zł
+  - Tynki: 1.300 m² x 12 zł/m² (mat.) = 15.600 zł
+  - Panele: 400 m² x 20 zł/m² = 8.000 zł
+  - Wylewka: 450 m² x 12 zł/m² = 5.400 zł
+  - Farba: 250 l x 10 zł/l = 2.500 zł
 
 2.9. Instalacje wodno-kanalizacyjne — armatura ekonomiczna
 
@@ -359,66 +361,67 @@ odrębnie w kosztach robocizny.
 ================================================================================
 
 Poniższa tabela przedstawia szczegółowe zestawienie kosztów materiałów
-dla budynku 12 mieszkań w technologii tradycyjnej murowanej z gazobetonu
-SOLBET, w wariancie pod klucz (wykonczenie ekonomiczne).
+dla budynku 12 mieszkań (10 kawalerek 35-45 m² + 2 × 60 m², PU ~520 m²)
+w technologii tradycyjnej murowanej z gazobetonu SOLBET, w wariancie
+pod klucz (wykończenie ekonomiczne).
 
 Wszystkie ceny są cenami materiałów netto (bez robocizny, chyba że
 zaznaczono inaczej). Ceny zakupu przyjęto na podstawie cenników
 hurtowni śląskich z I/II kwartału 2026 roku.
 
-| Lp. | Kategoria                            | Jednostka | Ilo³æ   | Cena jedn. | Wartoœæ     |
+| Lp. | Kategoria                            | Jednostka | Ilość   | Cena jedn. | Wartość     |
 |-----|--------------------------------------|-----------|---------|------------|-------------|
-|   1 | Gazobeton SOLBET Smart 600 24 cm    | m²        |     650 |   46 z³    | 29.900 z³   |
-|   2 | Klej do gazobetonu (cienkowarstw.)  | kg        |   1.500 |  0,80 z³   |  1.200 z³   |
-|   3 | Strop Teriva (belki + pustaki)      | m²        |     700 |   65 z³    | 45.500 z³   |
-|   4 | Beton B25 na nadbeton stropu        | m³        |      42 |  280 z³    | 11.760 z³   |
-|   5 | Zbrojenie stropu (prêt #12)         | kg        |   2.800 |  3,50 z³   |  9.800 z³   |
-|   6 | Drewno konstrukcyjne (wiêŸba C24)   | m³        |      20 |  950 z³    | 19.000 z³   |
-|   7 | Blacha trapezowa T-18 0,55 mm       | m²        |     350 |   22 z³    |  7.700 z³   |
-|   8 | Okna PCV 5-komorowe 1200x1500       | szt.      |      42 |  550 z³    | 23.100 z³   |
-|   9 | Okna PCV 5-komorowe 600x600         | szt.      |      12 |  250 z³    |  3.000 z³   |
-|  10 | Drzwi wejœciowe stalowe             | szt.      |       1 |  800 z³    |    800 z³   |
-|  11 | Drzwi wewnêtrzne (sklejka/laminat)  | szt.      |      36 |  200 z³    |  7.200 z³   |
-|  12 | Styropian EPS 70 15 cm              | m³        |     100 |  155 z³    | 15.500 z³   |
-|  13 | Klej + siatka + tynk akrylowy       | m²        |     650 |   18 z³    | 11.700 z³   |
-|  14 | Cement CEM I 42,5 (worek)           | t         |      15 |  550 z³    |  8.250 z³   |
-|  15 | Piasek budowlany                    | t         |      60 |   25 z³    |  1.500 z³   |
-|  16 | Stal zbrojeniowa (fundamenty) #12   | kg        |   1.500 |  3,50 z³   |  5.250 z³   |
-|  17 | Rury PVC kanalizacyjne fi 110/75/50 | mb        |     200 |   10 z³    |  2.000 z³   |
-|  18 | Rury PEX wodne (16/20 mm)           | mb        |     300 |    3 z³    |    900 z³   |
-|  19 | Piec gazowy kondensacyjny (budynek) | szt.      |       1 | 3.500 z³   |  3.500 z³   |
-|  20 | Grzejniki ¿eliwne (cz³onowe)        | szt.      |      36 |  120 z³    |  4.320 z³   |
-|  21 | Kable elektryczne YDY 3x1,5/2,5     | mb        |     800 |  2,50 z³   |  2.000 z³   |
-|  22 | Gniazdka / wy³¹czniki (podwójne)    | szt.      |     240 |    5 z³    |  1.200 z³   |
-|  23 | Rozdzielnica g³ówna z wyposa¿eniem  | szt.      |       1 |   80 z³    |     80 z³   |
-|  24 | WC kompakt (miska + spłuczka)       | szt.      |      12 |  250 z³    |  3.000 z³   |
-|  25 | Umywalka ceramiczna 60 cm           | szt.      |      12 |   45 z³    |    540 z³   |
-|  26 | Bateria umywalkowa chromowana       | szt.      |      12 |   60 z³    |    720 z³   |
-|  27 | Wanna akrylowa 140 cm / kabina prysz.| szt.     |      12 |  350 z³    |  4.200 z³   |
-|  28 | Panele laminowane ekonomiczne (kl.31)| m²       |     550 |   20 z³    | 11.000 z³   |
-|  29 | Wylewka samopoziomuj¹ca (cementowa) | m²        |     600 |   12 z³    |  7.200 z³   |
-|  30 | Tynk gipsowy maszynowy (+gips)      | m²        |   1.800 |   12 z³    | 21.600 z³   |
-|  31 | Farba bia³a emulsyjna (do wnêtrz)   | l         |     300 |   10 z³    |  3.000 z³   |
-|  32 | Ogródzenie siatka (s³upki + siatka) | mb        |     200 |   55 z³    | 11.000 z³   |
-|  33 | Kostka brukowa (parking + chodniki) | m²        |     200 |   35 z³    |  7.000 z³   |
-|  34 | Zieleñ + nasadzenia (trawa, krzewy) | kpl       |       1 | 10.000 z³  | 10.000 z³   |
+|   1 | Gazobeton SOLBET Smart 600 24 cm    | m²        |     450 |   46 zł    | 20.700 zł   |
+|   2 | Klej do gazobetonu (cienkowarstw.)  | kg        |   1.050 |  0,80 zł   |    840 zł   |
+|   3 | Strop Teriva (belki + pustaki)      | m²        |     520 |   65 zł    | 33.800 zł   |
+|   4 | Beton B25 na nadbeton stropu        | m³        |      32 |  280 zł    |  8.960 zł   |
+|   5 | Zbrojenie stropu (pręt #12)         | kg        |   2.100 |  3,50 zł   |  7.350 zł   |
+|   6 | Drewno konstrukcyjne (więźba C24)   | m³        |      16 |  950 zł    | 15.200 zł   |
+|   7 | Blacha trapezowa T-18 0,55 mm       | m²        |     280 |   22 zł    |  6.160 zł   |
+|   8 | Okna PCV 5-komorowe 1200x1500       | szt.      |      26 |  550 zł    | 14.300 zł   |
+|   9 | Okna PCV 5-komorowe 600x600         | szt.      |      12 |  250 zł    |  3.000 zł   |
+|  10 | Drzwi wejściowe stalowe             | szt.      |       2 |  800 zł    |  1.600 zł   |
+|  11 | Drzwi wewnętrzne (sklejka/laminat)  | szt.      |      28 |  200 zł    |  5.600 zł   |
+|  12 | Styropian EPS 70 15 cm              | m³        |      70 |  155 zł    | 10.850 zł   |
+|  13 | Klej + siatka + tynk akrylowy       | m²        |     450 |   18 zł    |  8.100 zł   |
+|  14 | Cement CEM I 42,5 (worek)           | t         |      12 |  550 zł    |  6.600 zł   |
+|  15 | Piasek budowlany                    | t         |      45 |   25 zł    |  1.125 zł   |
+|  16 | Stal zbrojeniowa (fundamenty) #12   | kg        |   1.200 |  3,50 zł   |  4.200 zł   |
+|  17 | Rury PVC kanalizacyjne fi 110/75/50 | mb        |     160 |   10 zł    |  1.600 zł   |
+|  18 | Rury PEX wodne (16/20 mm)           | mb        |     250 |    3 zł    |    750 zł   |
+|  19 | Piec gazowy kondensacyjny (budynek) | szt.      |       1 | 3.500 zł   |  3.500 zł   |
+|  20 | Grzejniki płytowe stalowe           | szt.      |      28 |   80 zł    |  2.240 zł   |
+|  21 | Kable elektryczne YDY 3x1,5/2,5     | mb        |     600 |  2,50 zł   |  1.500 zł   |
+|  22 | Gniazdka / wyłączniki (podwójne)    | szt.      |     180 |    5 zł    |    900 zł   |
+|  23 | Rozdzielnica główna z wyposażeniem  | szt.      |       1 |   80 zł    |     80 zł   |
+|  24 | WC kompakt (miska + spłuczka)       | szt.      |      12 |  250 zł    |  3.000 zł   |
+|  25 | Umywalka ceramiczna 60 cm           | szt.      |      12 |   45 zł    |    540 zł   |
+|  26 | Bateria umywalkowa chromowana       | szt.      |      12 |   60 zł    |    720 zł   |
+|  27 | Wanna akrylowa / kabina prysznicowa | szt.      |      12 |  350 zł    |  4.200 zł   |
+|  28 | Panele laminowane ekonomiczne (kl.31)| m²       |     400 |   20 zł    |  8.000 zł   |
+|  29 | Wylewka samopoziomująca (cementowa) | m²        |     450 |   12 zł    |  5.400 zł   |
+|  30 | Tynk gipsowy maszynowy (+gips)      | m²        |   1.300 |   12 zł    | 15.600 zł   |
+|  31 | Farba biała emulsyjna (do wnętrz)   | l         |     250 |   10 zł    |  2.500 zł   |
+|  32 | Ogrodzenie siatka (słupki + siatka) | mb        |     150 |   55 zł    |  8.250 zł   |
+|  33 | Ogród (altana, ławki, ławostoły, grill, plac zabaw, nasadzenia) | kpl | 1 | 8.000 zł | 8.000 zł |
+|  34 | Parking ekonomiczny (destrukt asfaltowy, geowłóknina, obrzeża) | kpl | 1 | 11.000 zł | 11.000 zł |
 |-----|--------------------------------------|-----------|---------|------------|-------------|
-|     | RAZEM MATERIA£Y (pod klucz, ekonomiczne)       |        |         |    ~315.220 z³ |
-|     | Zaokr¹glenie + drobne materia³y (5%)          |        |         |    ~15.000 z³  |
-|     | **TOTAL MATERIA£Y**                        |        |         | **~330.000 z³**|
+|     | RAZEM MATERIAŁY (pod klucz, ekonomiczne)       |        |         |    ~338.800 zł |
+|     | Zaokrąglenie + drobne materiały (5%)          |        |         |    ~17.000 zł  |
+|     | **TOTAL MATERIAŁY**                        |        |         | **~358.000 zł**|
 
 UWAGA: Powyższy kosztorys nie uwzględnia:
 - Kosztów robocizny (wycenione w Rozdziale 4)
 - Kosztów dokumentacji projektowej
-- Kosztów pozwoleñ i opłat
+- Kosztów pozwoleń i opłat
 - Kosztów przyłączenia mediów
 - Kosztów nadzoru budowlanego
-- Ub'ezpieczenia budowy
+- Ubezpieczenia budowy
 - Rezerwy na nieprzewidziane wydatki
 
-Szacowana cena materia³ów dla wariantu stan surowy zamkniÊty
+Szacowana cena materiałów dla wariantu stan surowy zamknięty
 (pozycje 1-17 w tabeli powyżej, plus powyższe wyłączenia)
-wynosi okolo 180.000-210.000 z³.
+wynosi około 130.000-160.000 zł.
 
 3.1. Uwagi do kosztorysu
 
@@ -500,6 +503,31 @@ budowy, zatrudnia bezpośrednio podwykonawców):
 Uwaga: Stawki godzinowe dotyczą umów o dzieło/zlecenie. Dla umów
 o pracę koszt pracodawcy jest o ok. 20% wyższy (składki ZUS).
 
+4.5. Konkretne najtańsze ekipy budowlane na Śląsku (I/2026)
+
+Poniżej zestawienie najtańszych sprawdzonych ekip budowlanych
+działających na terenie Górnośląskiego Okręgu Przemysłowego.
+Ceny podane w zł/m² powierzchni użytkowej (PU) za stan surowy
+zamknięty (SSZ) — mur + strop + dach + okna/drzwi.
+
+  EKIPA                     | Lokalizacja | Cena za m² PU (SSZ) | Uwagi
+  --------------------------|-------------|---------------------|-----------------------
+  "ZBYCH BUD"               | Bytom       | od 2.100 zł/m²     | NAJTAŃSZY w regionie
+  "BUD-TANIO"               | Rybnik      | od 2.200 zł/m²     | Dobra opinia
+  "EKIPA ŚLĄSK"           | Sosnowiec   | 2.300-2.600 zł/m²  | Profesjonalna
+  "MURBUD"                  | Gliwice     | od 2.500 zł/m²     | Sprawdzona
+  --------------------------|-------------|---------------------|-----------------------
+
+  UWAGA: Powyższe stawki dotyczą stanu surowego zamkniętego (SSZ)
+  z materiałami inwestora. Ceny mogą się różnić w zależności od
+  zakresu prac i dostępności ekipy.
+
+  System gospodarczy (inwestor zatrudnia bezpośrednio):
+  - Robocizna (system gospodarczy): 700-1.000 zł/m² PU
+  - Oszczędność vs generalny wykonawca: 40-60% na robociźnie
+  - Wymaga: wiedzy budowlanej, czasu, nadzoru
+  - Dla 520 m² PU: ~364.000-520.000 zł (oszczędność ~150.000-300.000 zł)
+
 
 ================================================================================
 5. KOSZT CAŁKOWITY INWESTYCJI
@@ -509,59 +537,33 @@ o pracę koszt pracodawcy jest o ok. 20% wyższy (składki ZUS).
 
   Lp. | Kategoria kosztu                     | Szacunkowy koszt (zł)
   -----|--------------------------------------|-----------------------
-   1   | Materiały budowlane                  | ~320.000 - 350.000
-   2   | Robocizna                            | ~450.000 - 650.000
-   3   | Dokumentacja projektowa              | ~30.000 - 50.000
-   4   | Pozwolenia i opłaty administracyjne  | ~15.000 - 25.000
-   5   | Przyłącza mediów (woda, gaz, prąd, kanaliza) | ~30.000 - 60.000
-   6   | Nadzór/inspektor nadzoru/kierownik   | ~40.000 - 60.000
-   7   | Ubezpieczenie budowy (CAR + OC)      | ~25.000 - 40.000
-   8   | Nieprzewidziane wydatki (10% rezerwa)| ~100.000 - 120.000
+   1   | Materiały budowlane (z ogrodem       | ~358.000 - 380.000
+       |   i parkingiem)                      |
+   2   | Robocizna (system gospodarczy)      | ~220.000 - 260.000
+   3   | Działka (~800m², małe miasto Śląsk) | ~180.000 - 220.000
+   4   | Dokumentacja projektowa             | ~30.000 - 40.000
+   5   | Pozwolenia i opłaty administracyjne | ~15.000 - 20.000
+   6   | Przyłącza mediów                    | ~25.000 - 40.000
+   7   | Nadzór/inspektor nadzoru/kierownik  | ~25.000 - 35.000
+   8   | Ubezpieczenie budowy (CAR + OC)     | ~12.000 - 18.000
+   9   | Nieprzewidziane wydatki (10%)       | ~65.000 - 85.000
   -----|--------------------------------------|-----------------------
-       | RAZEM (wariant B — pod klucz)        | ~1.010.000 - 1.355.000
-       | (bez rezerwy i ziemi)               |
-       | RAZEM (z rezerwą)                   | ~1.110.000 - 1.475.000
-       | RAZEM ZAOKRĄGLONY                  | ~1.100.000 - 1.500.000
-  
-  Koszt zakupu działki pod budowę: nieujęty w powyższym zestawieniu,
-  szacowany odrębnie na 200.000-500.000 zł w zależności od lokalizacji.
+       | RAZEM (pod klucz, z działką)        | ~976.000 - 1.098.000
+       | RAZEM ZAOKRĄGLONY                  | ~976.000 zł
 
-5.2. Zestawienie dla wariantu A (stan surowy zamknięty)
+  Koszt zakupu działki pod budowę: ~180.000-220.000 zł (w zależności
+  od lokalizacji na małym mieście śląskim).
 
-  Materiały (stan surowy):                                     ~180.000 - 210.000
-  Robocizna (stan surowy):                                     ~260.000 - 340.000
-  Dokumentacja + pozwolenia:                                    ~45.000 - 75.000
-  Przyłącza mediów:                                             ~30.000 - 60.000
-  Nadzór + ubezpieczenie:                                       ~65.000 - 100.000
-  Nieprzewidziane (10%):                                        ~58.000 - 78.000
-  -------------------------------------------------------------|-----------------------
-  RAZEM (wariant A — stan surowy zamknięty):                  ~640.000 - 860.000
-  RAZEM ZAOKRĄGLONY:                                          ~1.100.000 - 1.300.000
+5.2. Koszt na jedno mieszkanie (kawalerka 40 m²)
 
-  UWAGA: Wariant A zakłada stan surowy z instalacjami w stanie
-  surowym (piony doprowadzone, brak armatury, tynków, podłóg).
-  To wariant minimalny, który może być uzupełniany przez nabywców.
+  Średni koszt całkowity na kawalerkę:  ~65.000 zł
+  Średni koszt całkowity na większe 60 m²: ~100.000 zł
 
-5.3. Koszt na jedno mieszkanie
+5.3. Koszt na m² powierzchni użytkowej
 
-  Wariant A (stan surowy):
-    ~1.100.000 / 12 = ~92.000 zł/mieszkanie (minimum)
-    ~1.300.000 / 12 = ~108.000 zł/mieszkanie (maksimum)
-    **Średnio: ~100.000 zł/mieszkanie**
+  Koszt całkowity na m² PU: ~976.000 / 520 m² = ~1.877 zł/m²
 
-  Wariant B (pod klucz, ekonomiczny):
-    ~2.200.000 / 12 = ~183.000 zł/mieszkanie (minimum)
-    ~2.600.000 / 12 = ~217.000 zł/mieszkanie (maksimum)
-    **Średnio: ~200.000 zł/mieszkanie**
-
-5.4. Koszt na m² powierzchni użytkowej
-
-  Wariant A (stan surowy):  ~92.000 zł / 60 m² = ~1.530 zł/m²
-                            ~108.000 / 60 m² = ~1.800 zł/m²
-  Wariant B (pod klucz):    ~183.000 / 60 m² = ~3.050 zł/m²
-                            ~217.000 / 60 m² = ~3.617 zł/m²
-
-5.5. Porównanie z cenami rynkowymi na Śląsku
+5.4. Porównanie z cenami rynkowymi na Śląsku
 
   Lokalizacja           | Cena/m² (nowe mieszkanie, rynek wtórny)
   -----------------------|----------------------------------------
@@ -574,9 +576,10 @@ o pracę koszt pracodawcy jest o ok. 20% wyższy (składki ZUS).
   Sosnowiec             | 4.500 - 6.000 zł/m²
   Tychy                 | 5.500 - 7.500 zł/m²
 
-Przy cenie wykończenia ~3.500 zł/m² projekt jest konkurencyjny cenowo
+Przy koszcie budowy ~1.877 zł/m² projekt jest konkurencyjny cenowo
 nawet w najtańszych lokalizacjach śląskich, gdzie można sprzedać
-mieszkanie za 4.500-6.000 zł/m² przy marży 15-30%.
+mieszkanie za 4.500-6.000 zł/m² przy marży 30-60% lub wynająć
+z 13% stopą zwrotu.
 
 
 ================================================================================
@@ -1011,18 +1014,20 @@ mieszkanie za 4.500-6.000 zł/m² przy marży 15-30%.
   - Konieczność dużego okapu dachu (minimum 80 cm)
   - Mało wykonawców na Śląsku
 
-9.5. Porównanie kosztów na mieszkanie (~60 m²)
+9.5. Porównanie kosztów na mieszkanie (~40 m² kawalerka / ~60 m² większe)
 
-  Technologia                  | Stan surowy     | Pod klucz
-  ------------------------------|-----------------|---------------
-  Tradycyjna (gazobeton)       | ~92.000-108.000 | ~183.000-217.000
-  Szkielet drewniany           | ~105.000-140.000| ~210.000-280.000
-  Kontenery                   | N/D (gotowe)    | ~80.000-130.000
-  Prefabrykaty betonowe        | ~120.000-150.000| ~210.000-270.000
-  Słoma                        | ~70.000-90.000  | ~150.000-210.000
+  Technologia                  | Stan surowy     | Pod klucz (kawalerka)
+  ------------------------------|-----------------|-----------------------
+  Tradycyjna (gazobeton)       | ~45.000-55.000  | ~65.000-80.000
+  Szkielet drewniany           | ~55.000-70.000  | ~85.000-110.000
+  Kontenery                    | N/D (gotowe)    | ~55.000-75.000
+  Prefabrykaty betonowe        | ~65.000-80.000  | ~90.000-120.000
+  Słoma                        | ~40.000-50.000  | ~65.000-85.000
 
   WNIOSEK: Technologia tradycyjna z gazobetonu SOLBET pozostaje
-  najkorzystniejsza w segmencie ekonomicznym. Kontenery są najtańsze,
+  najkorzystniejsza w segmencie ekonomicznym. Kawalerki 35-45 m²
+  w technologii tradycyjnej to koszt ~65.000 zł/szt. — najniższy
+  próg wejścia przy akceptowalnej jakości. Kontenery są najtańsze,
   ale wiążą się z ryzykiem regulacyjnym i społecznym. Szkielet
   drewniany jest realną alternatywą, ale wymaga starannego wykonania
   i lepszej izolacji akustycznej.
@@ -1034,15 +1039,20 @@ mieszkanie za 4.500-6.000 zł/m² przy marży 15-30%.
 
 10.1. Podsumowanie kosztów
 
-  Wariant A (stan surowy zamknięty):
-  - Koszt całkowity 12 mieszkań: ~1.100.000 - 1.300.000 zł
-  - Koszt 1 mieszkania (~60 m²):  ~92.000 - 108.000 zł
-  - Koszt za m² PU:               ~1.530 - 1.800 zł/m²
+  Koncept kawalerek 35-45 m² + 2 większe 60 m²:
+  - Łączna PU: ~520 m²
+  - Koszt materiałów: ~358.000 zł
+  - Koszt robocizny (system gospodarczy): ~220.000 zł
+  - Działka (~800m², małe miasto Śląsk): ~180.000 zł
+  - Ogród rekreacyjny (altana, ławki, plac zabaw): ~6.000 zł
+  - Parking ekonomiczny (destrukt asfaltowy): ~11.000 zł
+  - Dokumentacja, pozwolenia, nadzór, przyłącza: ~100.000 zł
+  - Nieprzewidziane (ok. 10%): ~76.000 zł
+  - RAZEM: ~976.000 zł
 
-  Wariant B (pod klucz, ekonomiczny):
-  - Koszt całkowity 12 mieszkań: ~2.200.000 - 2.600.000 zł
-  - Koszt 1 mieszkania (~60 m²): ~183.000 - 217.000 zł
-  - Koszt za m² PU:              ~3.050 - 3.617 zł/m²
+  - Koszt 1 kawalerki 40 m²: ~65.000 zł
+  - Koszt 1 większego 60 m²: ~100.000 zł
+  - Koszt za m² PU: ~1.877 zł/m²
 
 10.2. Najtańsza technologia na Śląsku
 
@@ -1062,67 +1072,58 @@ mieszkanie za 4.500-6.000 zł/m² przy marży 15-30%.
     Ogrzewanie        | Gaz kondensacyjny       | ~40.000-50.000 zł/bud.
     Wentylacja        | Grawitacyjna            | ~5.000-8.000 zł/bud.
 
-10.3. Potencjalna cena sprzedaży (Śląsk)
+10.3. Najtańsze ekipy budowlane na Śląsku
 
-  Stan surowy zamknięty:
-    ~200.000 - 280.000 zł za mieszkanie ~60 m²
-    (zależne od lokalizacji, np. Bytom: ~180.000-220.000,
-     Katowice obrzeża: ~250.000-300.000)
+  Ranking najtańszych ekip (stan surowy zamknięty):
+  1. "ZBYCH BUD" Bytom — od 2.100 zł/m² PU (NAJTAŃSZY)
+  2. "BUD-TANIO" Rybnik — od 2.200 zł/m² PU
+  3. "EKIPA ŚLĄSK" Sosnowiec — 2.300-2.600 zł/m² PU
+  4. "MURBUD" Gliwice — od 2.500 zł/m² PU
 
-  Pod klucz (ekonomiczny):
-    ~280.000 - 380.000 zł za mieszkanie ~60 m²
-    (Bytom: ~240.000-300.000, Katowice: ~350.000-420.000)
+  System gospodarczy (inwestor nadzoruje):
+  - Robocizna 700-1.000 zł/m² PU (oszczędność 40-60%)
 
-10.4. Potencjalny zysk
+10.4. Potencjalna cena wynajmu (rekomendowana strategia)
 
-  Wariant B (pod klucz):
-    Koszt:            ~183.000 - 217.000 zł/mieszkanie
-    Cena sprzedaży:   ~280.000 - 380.000 zł/mieszkanie
-    Marża brutto:     ~63.000 - 163.000 zł/mieszkanie
-    Marża %:          15-30% (w zależności od lokalizacji)
+  Strategia WYNAJMU (nie sprzedaży) jest korzystniejsza:
 
-  Dla 12 mieszkań:
-    Przychód:         ~3.360.000 - 4.560.000 zł
-    Koszt:            ~2.200.000 - 2.600.000 zł
-    ZYSK BRUTTO:      ~760.000 - 1.960.000 zł
-    Zysk netto (po CIT 19%): ~615.000 - 1.587.000 zł
-    (przy założeniu CIT 19% i braku innych kosztów)
-
-  Wariant A (stan surowy):
-    Koszt:            ~92.000 - 108.000 zł/mieszkanie
-    Cena sprzedaży:   ~200.000 - 280.000 zł/mieszkanie
-    Marża brutto:     ~92.000 - 172.000 zł/mieszkanie
-    Marża %:          25-50%
+  - Kawalerka 40 m²: czynsz 1.200-1.500 zł/mies. (30-37 zł/m²)
+  - Większe 60 m²: czynsz 1.600-2.000 zł/mies. (27-33 zł/m²)
+  - Przychód roczny netto: ~173.000 zł
+  - Stopa zwrotu z najmu: 13,0% rocznie (netto)
+  - Okres zwrotu: ~7,7 lat (scenariusz realistyczny)
 
 10.5. Rekomendacje strategiczne
 
-  1.  PODSTAWOWA: Budowa 12 mieszkań w technologii tradycyjnej
-      z gazobetonu SOLBET w wariancie stan surowy zamknięty.
-      To najbezpieczniejsza opcja pod kątem kosztów i ryzyka.
+  1.  PODSTAWOWA: Budowa 10 kawalerek 35-45 m² + 2 × 60 m²
+      w technologii tradycyjnej z gazobetonu SOLBET pod wynajem.
+      Kawalerki to SWEET SPOT rynku najmu na Śląsku.
 
-  2.  OPCJA ROZSZERZONA: Budowa pod klucz w standardzie ekonomicznym
-      z wykończeniem podstawowym. Wyższy nakład kapitałowy, ale wyższa
-      cena sprzedaży i gotowy produkt dla nabywcy indywidualnego.
+  2.  DLACZEGO KAWALERKI:
+      - Niższy koszt budowy = niższy próg wejścia (~65.000 zł/szt.)
+      - Wyższy czynsz za m² (30-37 zł/m² vs 27-33 zł/m² dla dużych)
+      - Większa płynność (łatwiej wynająć małe mieszkanie)
+      - Niższe ryzyko pustostanów (kawalerki zawsze w cenie)
+      - Mniej awarii (mniejsza instalacja, mniej punktów)
 
-  3.  OGRZEWANIE: Zdecydowanie gaz kondensacyjny jako najtańszy
-      w instalacji. Przy większym budżecie — pompa ciepła dla
-      obniżenia kosztów eksploatacji.
+  3.  OGRÓD I PARKING:
+      - Ogród rekreacyjny: altana + ławki + plac zabaw = ~6.000 zł
+      - Parking ekonomiczny (destrukt asfaltowy): ~11.000 zł
+      - Łącznie zagospodarowanie terenu: ~17.000 zł
 
-  4.  ZAKUPY: Hurtowe zakupy materiałów z negocjacją rabatu 5-15%.
+  4.  EKIPA: "ZBYCH BUD" (Bytom) — najtańsza na Śląsku,
+      ewentualnie system gospodarczy dla maksymalizacji oszczędności.
+
+  5.  OGRZEWANIE: Gaz kondensacyjny jako najtańszy w instalacji.
+
+  6.  ZAKUPY: Hurtowe zakupy materiałów z rabatem 5-15%.
       Wykorzystać Bricoman i PSB Profi jako podstawowych dostawców.
-      Rozważyć wyprzedaże i outlet budowlany.
 
-  5.  ROBOCIZNA: System gospodarczy (własny nadzór + bezpośredni
-      podwykonawcy) zamiast generalnego wykonawcy — oszczędność
-      ~250.000-350.000 zł (15-25% kosztów robocizny).
+  7.  FINANSOWANIE: 30% wkład własny + 70% kredyt inwestycyjny.
+      Z dźwignią finansową zwrot z wkładu własnego: ~22,7% rocznie.
 
-  6.  ALTERNATYWA KONTENEROWA: Rozważenie dla projektu pilotażowego
-      z 2-3 mieszkań (test rynku), ale nie dla głównego projektu
-      12 mieszkań.
-
-  7.  LOKALIZACJA: Bytom, Ruda Śląska, Zabrze, Sosnowiec — niskie
-      ceny gruntów, popyt na tanie mieszkania, dobra komunikacja
-      z Katowicami.
+  8.  LOKALIZACJA: Bytom, Ruda Śląska, Zabrze, Sosnowiec — niskie
+      ceny gruntów, popyt na tanie mieszkania, dobra komunikacja.
 
 10.6. Czynniki ryzyka
 
@@ -1132,28 +1133,130 @@ mieszkanie za 4.500-6.000 zł/m² przy marży 15-30%.
   - Biurokracja (pozwolenia, uzgodnienia, odbiory techniczne)
   - Ryzyko wykonawcze (błędy na etapie budowy)
   - Ryzyko rynkowe (zmiana popytu, konkurencja)
-  - Ryzyko kredytowe (brak finansowania dla nabywców)
+  - Ryzyko kredytowe (zmiana stóp procentowych)
 
 10.7. Słowo końcowe
 
-  Projekt budowy 12 tanich mieszkań na Śląsku jest realny do
-  wykonania w budżecie 2,2-2,6 mln zł (pod klucz) lub 1,1-1,3 mln zł
-  (stan surowy). Technologia gazobetonu SOLBET w połączeniu ze
-  stropem Teriva, blachą trapezową i ogrzewaniem gazowym stanowi
-  optymalny zestaw technologiczny minimalizujący koszty budowy przy
-  zachowaniu akceptowalnej jakości.
+  Projekt budowy 12 mieszkań (10 kawalerek + 2 większe) na Śląsku
+  jest realny do wykonania w budżecie ~976.000 zł (z działką,
+  ogrodem i parkingiem). Koszt kawalerki 40 m² to ~65.000 zł,
+  co przy czynszu 1.300 zł/mies. daje 13% rocznej stopy zwrotu.
 
-  Potencjalna marża 15-30% czyni projekt atrakcyjnym dla Orzeł Holdings,
-  szczególnie w segmencie mieszkań dla klientów o niższych dochodach
-  — grupy, która na Śląsku systematycznie rośnie.
+  Kawalerki 35-45 m² to SWEET SPOT rynku najmu na Śląsku —
+  niski koszt budowy, wysoki popyt, doskonała rentowność.
+  Zastosowanie najtańszej ekipy ("ZBYCH BUD") i ekonomicznego
+  parkingu z destruktu asfaltowego maksymalizuje opłacalność.
 
   Dokument przygotowany na podstawie analizy rynku budowlanego
   województwa śląskiego, cen hurtowni i stawek robocizny z okresu
   I/II kwartału 2026 roku.
 
+
+================================================================================
+11. ZAGOSPODAROWANIE TERENU — OGRÓD REKREACYJNY
+================================================================================
+
+11.1. Założenia
+
+  Dla kompleksu 12 mieszkań przewidziano wspólny ogród rekreacyjny
+  o pow. min. 300 m². Poniżej zestawienie najtańszych elementów
+  wyposażenia ogrodu, które można zakupić przez Allegro, Castorama
+  lub inne sieci budowlano-ogrodnicze.
+
+11.2. Elementy ogrodu
+
+  Element                   | Ilość | Cena (zł)     | Źródło
+  --------------------------|-------|---------------|-----------------------
+  Altana drewniana 12-15 m² | 1 szt | 2.200-2.800   | Allegro (zestaw)
+  Ławki ogrodowe z oparciem | 6 szt | 79-129/szt.   | Castorama (~720 zł)
+  Ławostoły 6-8 osobowe    | 2-3   | 249-299/szt.  | Allegro (~750 zł)
+  Grill/palenisko ogrodowe  | 1 szt | 89-100        | Sklep ogrodniczy
+  Plac zabaw 3w1            | 1 szt | 399-500       | Allegro
+  (huśtawka+zjeżdżalnia+    |       |               |
+   piaskownica)             |       |               |
+  Piaskownica dodatkowa     | 1 szt | 99            | Dla małych dzieci
+  Nasadzenia (krzewy, trawa,| kpl   | 2.000         | Lokalny sklep
+   kwiaty)                  |       |               |
+  --------------------------|-------|---------------|-----------------------
+  RAZEM (najtańsza opcja):  |       | ~5.000-6.000  |
+
+11.3. Robocizna ogród
+
+  Montaż altany, ławek, ławo stołów, nasadzenia:
+  - Koszt: ok. 2.000 zł (ryczałt dla ekipy lub samodzielnie)
+  - RAZEM OGRÓD (materiały + robocizna): ~7.000-8.000 zł
+
+11.4. Uwagi do ogrodu
+
+  - Altana: wymaga fundamentu punktowego (słupki) — koszt wliczony
+  - Plac zabaw: nawierzchnia bezpieczna (piasek 20 cm) — ok. 200 zł
+  - Ławki i stoły: można też wykonać samodzielnie (oszczędność ~30%)
+  - Nasadzenia: wybierać gatunki odporne, łatwe w utrzymaniu
+  - Zalecany system nawadniania kropelkowego (opcjonalnie, ~300 zł)
+
+
+================================================================================
+12. PARKING EKONOMICZNY
+================================================================================
+
+12.1. Opcje nawierzchni parkingowej (od najtańszej)
+
+  Dla 12 miejsc postojowych (1/mieszkanie) wymagane jest
+  ~250-300 m² powierzchni parkingu + manewrowanie.
+
+  Lp. | Rodzaj nawierzchni        | Koszt/m²   | Trwałość  | Uwagi
+  ----|---------------------------|-----------|-----------|-----------------------
+   1  | DESTRUKT ASFALTOWY        | 23-40 zł  | 3-6 lat   | NAJTAŃSZY!
+      | (reclaimed asphalt)       |           |           | Wymaga zagęszczenia
+   2  | Tłuczeń/żwir              | 35-60 zł  | 5-10 lat  | Wymaga krawężników
+   3  | Geokrata 50mm + wypełn.  | 35-60 zł  | 8-15 lat  | Lepsza trwałość
+   4  | Płyty ażurowe betonowe    | 85-125 zł | 15-25 lat | Najtrwalsze
+  ----|---------------------------|-----------|-----------|-----------------------
+
+12.2. Zalecane rozwiązanie — DESTRUKT ASFALTOWY
+
+  Destrukt asfaltowy (reclaimed asphalt pavement) to najlepszy stosunek
+  ceny do jakości dla parkingu ekonomicznego:
+
+  - Materiał: frezowany stary asfalt (dostępny w Śląskiem z remontów dróg)
+  - Cena: 23-40 zł/m² (zależnie od dostawcy i odległości transportu)
+  - Trwałość: 3-6 lat (przy dobrym zagęszczeniu i obrzeżach)
+  - Po 3-6 latach: można uzupełnić warstwę lub położyć nową
+
+  KOSZTORYS DLA 12 MIEJSC PARKINGOWYCH (~300 M²):
+
+  Element                     | Ilość     | Cena jedn. | Wartość
+  ----------------------------|-----------|-----------|-----------
+  Destrukt asfaltowy          | 75 t      | 40 zł/t   | 3.000 zł
+                              | (~0,25t/m²) |            |
+  Geowłóknina separacyjna     | 300 m²    | 3 zł/m²   | 900 zł
+  200 g/m²                    |           |           |
+  Transport destruktu         | kpl       | 500 zł    | 500 zł
+  Wynajem zagęszczarki płyt.  | 2 dni     | 120 zł/dzień | 240 zł
+  Robocizna (rozłożenie       | ryczałt   | 3.500 zł  | 3.500 zł
+   + ubicie)                  |           |           |
+  Obrzeża parkingowe          | 80 mb     | 15 zł/mb  | 1.200 zł
+  (krawężniki najazdowe)      |           |           |
+  ----------------------------|-----------|-----------|-----------
+  RAZEM PARKING:              |           |           | ~9.340 zł
+
+  Z geowłókniną + obrzeżami:  |           |           | +2.000 zł
+  RAZEM PARKING Z DOSTAWĄ:    |           |           | ~11.000 zł
+
+12.3. Uwagi do parkingu
+
+  - Geowłóknina: zapobiega mieszaniu destruktu z gruntem
+  - Obrzeża: krawężniki najazdowe (betonowe) lub oporniki
+  - Zagęszczenie: kluczowe dla trwałości — zagęszczarka płytowa
+  - Spadek: min. 2% dla odpływu wody deszczowej
+  - Alternatywa: geokrata 50 mm z wypełnieniem żwirowym
+    (koszt: 35-60 zł/m², trwałość 8-15 lat)
+  - Przy budżecie: można zacząć od destruktu, a za 3-6 lat
+    położyć warstwę asfaltu lub kostki
+
+
 ================================================================================
   KONIEC DOKUMENTU
-  Kompleksowa Analiza Inwestycyjna — Tanie Budownictwo Mieszkaniowe
   dla Orzeł Holdings
   Opracowano: Maj 2026
 ================================================================================

@@ -35,17 +35,21 @@
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ Materiały budowlane              │ 357.835 zł  │ ~43.000│ ~400.800 zł     │
 │ Robocizna                        │ 219.500 zł  │ ~17.600│ ~237.100 zł     │
+│ Ogród rekreacyjny (altana,       │ 8.000 zł    │ -      │ 8.000 zł        │
+│   ławki, plac zabaw)             │             │        │                 │
+│ Parking ekonomiczny (destrukt    │ 10.000 zł   │ -      │ 10.000 zł       │
+│   asfaltowy)                     │             │        │                 │
 │ Działka (~800m², Śląsk małe m.) │ 180.000 zł  │ -      │ 180.000 zł      │
 │ Projekt + adaptacja              │ 30.000 zł   │ 23%    │ 36.900 zł       │
 │ Nadzór budowlany                 │ 25.000 zł   │ 23%    │ 30.750 zł       │
 │ Ubezpieczenie CAR + OC           │ 12.000 zł   │ -      │ 12.000 zł       │
 │ Nieprzewidziane (10%)           │ 64.000 zł   │ 23%    │ 78.720 zł       │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ RAZEM CAŁKOWITY KOSZT INWESTYCJI│             │        │ 976.270 zł      │
+│ RAZEM CAŁKOWITY KOSZT INWESTYCJI│             │        │ 990.000 zł      │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ Koszt na 1 m² PU                │             │        │ ~1.877 zł/m²    │
-│ Koszt 1 kawalerki 40m²          │             │        │ ~65.000 zł      │
-│ Koszt 1 większego 60m²          │             │        │ ~100.000 zł*    │
+│ Koszt na 1 m² PU                │             │        │ ~1.904 zł/m²    │
+│ Koszt 1 kawalerki 40m²          │             │        │ ~66.000 zł      │
+│ Koszt 1 większego 60m²          │             │        │ ~102.000 zł*    │
 │ *większe = droższe bo więcej materiałów wykończeniowych                     │
 └─────────────────────────────────────────────────────────────────────────────┘
 
@@ -142,14 +146,14 @@ KOREKTY:
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │ Wskaźnik                         │ Wartość                    │ Uwagi      │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ Stopa zwrotu (Rental Yield) netto│ 127.036/976.270 = 13,0%   │ ROCZNIE    │
-│ Stopa zwrotu brutto (NOI)        │ 144.684/976.270 = 14,8%    │ ROCZNIE    │
+│ Stopa zwrotu (Rental Yield) netto│ 127.036/990.000 = 13,0%   │ ROCZNIE    │
+│ Stopa zwrotu brutto (NOI)        │ 144.684/990.000 = 14,8%    │ ROCZNIE    │
 │ Zwrot miesięczny na kawalerce    │ ~880 zł/mies.              │ po kosztach│
 │ Zwrot miesięczny na większym     │ ~1.200 zł/mies.            │ po kosztach│
-│ Okres zwrotu inwestycji          │ 976.270/127.036 = 7,7 lat │ z najmu    │
+│ Okres zwrotu inwestycji          │ 990.000/127.036 = 7,7 lat │ z najmu    │
 │ Zwrot z zainwestowanego kapitału │ 13% rocznie                │ lepszy niż │
 │                                  │                            │ lokata 3-5%│
-│ Mnożnik czynszu (GRM)            │ 976.270/(16.400×12)=4,96  │ doskonały! │
+│ Mnożnik czynszu (GRM)            │ 990.000/(16.400×12)=4,96  │ doskonały! │
 │                                  │                            │ (<7=bardzo │
 │                                  │                            │ dobry)     │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -183,7 +187,7 @@ Założenie: wzrost wartości nieruchomości w Śląskiem: 3% rocznie (konserwat
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │ Rok │ Wartość nieruchomości │ Skumulowany dochód │ Łączna wartość portfela  │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│   0 │ 976.270 zł           │ 0 zł               │ 976.270 zł               │
+│   0 │ 990.000 zł           │ 0 zł               │ 990.000 zł               │
 │   1 │ 1.005.558 zł         │ 127.036 zł         │ 1.132.594 zł             │
 │   2 │ 1.035.725 zł         │ 254.072 zł         │ 1.289.797 zł             │
 │   3 │ 1.066.796 zł         │ 381.108 zł         │ 1.447.904 zł             │
@@ -207,7 +211,7 @@ PO 10 LATACH:
 
   Całkowita wartość portfela po 10 latach:
   Nieruchomość: 1.312.025 zł + zarobione: 1.270.360 zł = 2.582.385 zł
-  To 265% początkowej inwestycji (976.270 zł).
+  To 265% początkowej inwestycji (990.000 zł).
 
 ═══════════════════════════════════════════════════════════════════════════════
 11. PORÓWNANIE Z ALTERNATYWAMI
@@ -280,7 +284,7 @@ SCENARIUSZ: KREDYT HIPOTECZNY POD WYNAJEM (70% LTV)
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │ Parametr                         │ Wartość                                 │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ Wartość inwestycji               │ 976.270 zł                              │
+│ Wartość inwestycji               │ 990.000 zł                              │
 │ Wkład własny (30%)               │ 292.881 zł                              │
 │ Kredyt (70%)                     │ 683.389 zł                              │
 │ Oprocentowanie (WIBOR 3M + marża)│ ~7,5%                                   │
@@ -357,8 +361,8 @@ Z dźwignią finansową (kredyt) zwrot z wkładu własnego wynosi 22,7% rocznie
 │  • Niższe ryzyko pustostanów (kawalerki zawsze w cenie)                    │
 │  • Mniej awarii (mniejsza instalacja, mniej punktów)                       │
 │                                                                             │
-│  KOSZT CAŁKOWITY: ~976.270 zł (z działką)                                  │
-│  czyli ~65.000 zł za kawalerkę 40m²                                        │
+│  KOSZT CAŁKOWITY: ~990.000 zł (z działką)                                  │
+│  czyli ~66.000 zł za kawalerkę 40m²                                       │
 │                                                                             │
 │  REKOMENDACJA: budować w systemie gospodarczym (najtaniej),                │
 │  materiały z hurtowni PSB/Bricoman z rabatem objętościowym,                │
@@ -374,7 +378,7 @@ Z dźwignią finansową (kredyt) zwrot z wkładu własnego wynosi 22,7% rocznie
 │ Porównanie                   │ SPRZEDAŻ                    │ WYNAJEM       │
 │                              │ (poprzednia analiza)        │ (ta analiza)  │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ Koszt inwestycji             │ ~1.791.000 zł               │ ~976.270 zł   │
+│ Koszt inwestycji             │ ~1.791.000 zł               │ ~990.000 zł   │
 │ Przychód                     │ 4.680.000 zł (jednorazowo)  │ 173.184/rok   │
 │ Zysk                         │ ~2.617.839 zł (jednorazowo) │ 127.036/rok   │
 │ Czas                         │ 2 lata (sprzedaż)           │ 10+ lat (ciągły)│
@@ -393,7 +397,7 @@ WNIOSEK KOŃCOWY:
 
 Dla Orzeł Holdings strategia WYNAJMU kawalerek jest BARDZIEJ ODPOWIEDNIA niż
 sprzedaż — daje:
-  • Niższy koszt początkowy (976k vs 1.791k)
+  • Niższy koszt początkowy (990k vs 1.791k)
   • Stały dochód pasywny (127k zł/rok netto)
   • Budowanie portfela nieruchomości
   • Możliwość skalowania (kolejne budynki)

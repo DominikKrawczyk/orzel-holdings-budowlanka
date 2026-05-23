@@ -388,6 +388,98 @@ mieszkalnego wielorodzinnego (12 mieszkań, 2 kondygnacje):
      urządzeń gaśniczych (tryskaczy) do wys. do 25 m.
 
 ================================================================================
+4b. WYMAGANIA DLA PLACU ZABAW I OGRODU
+================================================================================
+
+------------------------------------------------------------------------------
+4b.1 Plac zabaw — normy bezpieczeństwa (PN-EN 1176)
+------------------------------------------------------------------------------
+
+  Zgodnie z Polską Normą PN-EN 1176 („Wyposażenie placów zabaw"):
+
+  a) Nawierzchnia bezpieczna pod urządzeniami:
+     - Strefa upadku wymaga nawierzchni amortyzującej
+     - Minimalna grubość piasku lub kory: 20 cm
+     - Alternatywnie: mata przerostowa, żwirek drobny, trawa
+     - Strefa upadku: min. 1,5 m od krawędzi urządzenia we wszystkich
+       kierunkach (dla urządzeń do 1,5 m wysokości)
+
+  b) Minimalne odległości między urządzeniami:
+     - Między huśtawką a zjeżdżalnią: min. 2 m
+     - Między urządzeniami a ogrodzeniem: min. 1,5 m
+     - Między urządzeniami a drzewami: min. 2 m
+
+  c) Wymagania dokumentacyjne:
+     - Deklaracja zgodności z PN-EN 1176 dla zakupionego zestawu
+     - Instrukcja montażu i konserwacji od producenta
+     - Regularne przeglądy (co 6 miesięcy) stanu technicznego
+
+  d) Dla małych dzieci (do 3 lat):
+     - Wysokość swobodnego upadku: max 1,0 m
+     - Brak ostrych krawędzi, szczelin >12 mm lub <8 mm
+     - Zabezpieczenie przed zakleszczeniem głowy (otwory 23-45 cm)
+
+------------------------------------------------------------------------------
+4b.2 Wymagania dla altany ogrodowej
+------------------------------------------------------------------------------
+
+  a) Odległość od granicy działki:
+     - Zgodnie z Warunkami Technicznymi (WT): min. 3 m od granicy
+       działki (dla budynków/obiektów o wysokości do 4 m)
+     - Altana > 35 m² wymaga pozwolenia na budowę (jak budynek)
+     - Dla altany 12-15 m²: wystarczy zgłoszenie (bez pozwolenia)
+
+  b) Inne wymagania:
+     - Altana nie może być wyposażona w instalacje wod-kan
+       (inaczej kwalifikowana jako budynek mieszkalny)
+     - Wysokość: max 4 m (w przeciwnym razie wymagany projekt)
+     - Materiał: drewno (preferowane) lub metal
+
+------------------------------------------------------------------------------
+4b.3 Parking — wymagania minimalne
+------------------------------------------------------------------------------
+
+  a) Liczba miejsc postojowych:
+     - Minimum 1 miejsce na mieszkanie = 12 miejsc postojowych
+     - Zalecane: 1,2 miejsca/mieszkanie = 15 miejsc (opcjonalnie)
+     - Dla gości: 1-2 dodatkowe miejsca
+
+  b) Wymiary miejsca postojowego:
+     - Standardowe: 2,3 × 5,0 m (11,5 m²)
+     - Dla niepełnosprawnych: 3,6 × 5,0 m (18,0 m²) — 1 miejsce
+     - Szerokość drogi manewrowej: min. 4,5 m (dla parkowania prostopadłego)
+
+  c) Wjazd z drogi publicznej:
+     - Szerokość wjazdu: min. 5,0 m (dla swobodnego wjazdu pojazdów)
+     - Promień skrętu: min. 6,0 m (wewnętrzny)
+     - Zjazd z drogi publicznej: wymaga zgody zarządcy drogi
+       (urząd miasta, starostwo, GDDKiA — zależnie od kategorii drogi)
+     - Koszt wykonania zjazdu: ok. 2.000-5.000 zł (w zależności od
+       zakresu robót i uzgodnień)
+
+  d) Nawierzchnia parkingu:
+     - Destrukt asfaltowy: dopuszczalny jako nawierzchnia tymczasowa
+       (nie wymaga decyzji środowiskowej)
+     - Wymagane zagęszczenie do wskaźnika Is > 0,97
+     - Odwodnienie: spadek min. 2% w kierunku rowu/studni chłonnej
+     - Geowłóknina separacyjna: zalecana dla trwałości
+
+  e) Oświetlenie parkingu:
+     - Zalecane: lampy LED solarne (bezprzewodowe) — koszt ~300-500 zł/szt.
+     - Wymagane: oświetlenie o natężeniu min. 5 luksów na poziomie terenu
+     - Opcjonalnie: czujniki zmierzchowe (automatyczne włączanie)
+
+------------------------------------------------------------------------------
+4b.4 Ogrodzenie terenu
+------------------------------------------------------------------------------
+
+  - Wysokość ogrodzenia: min. 1,5 m (standard) lub 1,8 m (zalecane)
+  - Odległość ogrodzenia od drogi: zgodnie z linią zabudowy (MPZP/WZ)
+  - Furtka + brama wjazdowa: szer. min. 4,0 m (brama), 1,0 m (furtka)
+  - Zalecane: siatka ogrodzeniowa na słupkach stalowych (najtańsza)
+    lub panelowa (estetyczniejsza, droższa o ~30%)
+
+================================================================================
 5. OBOWIĄZKI INWESTORA
 ================================================================================
 
