@@ -1,0 +1,153 @@
+══════════════════════════════════════════════════════════════════
+00-INDEX-README.TXT
+ORZEŁ HOLDINGS — Tanie Budownictwo Mieszkaniowe (12 Mieszkań, Śląsk)
+Data: Maj 2026
+Autor: Hermes AI Agent (dla Edward Puszczyk / Orzeł Holdings)
+══════════════════════════════════════════════════════════════════
+
+SPIS DOKUMENTÓW:
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ PLIK                                    │ ROZMIAR │ OPIS                      │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ 01-analiza-inwestycyjna.txt             │ ~54 KB  │ Główna analiza inwestycyj-│
+│                                         │         │ na (10 sekcji, 1159 linii)│
+│                                         │         │ pełne wyczerpanie tematu  │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ 02-kosztorys-budowlany.csv              │ ~7 KB   │ KOSZTORYS BUDOWLANY       │
+│                                         │         │ 67 pozycji + podsumowania │
+│                                         │         │ ~1.181.000 zł brutto      │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ 03-analiza-finansowa.csv                │ ~3 KB   │ ANALIZA FINANSOWA         │
+│                                         │         │ ROI, NPV, IRR, cash flow, │
+│                                         │         │ break-even, 3 warianty    │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ 04-kalkulacja-mieszkan.csv              │ ~2 KB   │ KALKULACJA 1 MIESZKANIA   │
+│                                         │         │ 20 pozycji kosztowych     │
+│                                         │         │ 60m², 390k cena sprzedaży │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ 05-dokumentacja-prawno-proceduralna.txt  │ ~26 KB  │ POZWOLENIA I PROCEDURY    │
+│                                         │         │ 511 linii - pełna ścieżka │
+│                                         │         │ prawna krok po kroku      │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ 06-hurtownie-dostawcy-slask.txt         │ ~25 KB  │ DOSTAWCY NA ŚLĄSKU        │
+│                                         │         │ 400 linii - hurtownie,    │
+│                                         │         │ outlety, wykonawcy, sprzęt│
+├──────────────────────────────────────────────────────────────────────────────┤
+│ raport_ceny_budowlane_Slask_2025.md     │ ~17 KB  │ Surowy raport cenowy      │
+│                                         │         │ (z researchu, roboczy)    │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+───────────────
+STRUKTURA DOKUMENTACJI:
+───────────────
+
+1. 01-analiza-inwestycyjna.txt (~54 KB, 1159 linii)
+   → 10 sekcji, każde wyczerpujące temat:
+   - Wstęp i założenia projektu
+   - Analiza technologii i materiałów
+   - Szczegółowy kosztorys materiałowy
+   - Koszty robocizny na Śląsku
+   - Koszt całkowity inwestycji
+   - Opcje ogrzewania (gaz, pellet, pompa ciepła, PV)
+   - Logika instalacyjna (KANBUD)
+   - Hurtownie i dostawcy
+   - Alternatywne technologie (szkielet, kontenery, prefabrykaty)
+   - Wnioski i rekomendacje
+
+2. 02-kosztorys-budowlany.csv (ARKUSZ KALKULACYJNY #1)
+   → 67 pozycji szczegółowych w 17 kategoriach
+   → Stan zero → wykończenie
+   → Z podziałem VAT 8% i 23%
+   → Na 1 m² PU: ~1.470 zł netto
+
+3. 03-analiza-finansowa.csv (ARKUSZ KALKULACYJNY #2)
+   → CAPEX: ~1.791.000 - 1.991.000 zł
+   → ROI: 101%-222% (3 warianty)
+   → IRR: ~45-60%
+   → Break-even: 4-5 mieszkań
+   → Cash Flow 24-miesięczny
+
+4. 04-kalkulacja-mieszkan.csv (ARKUSZ KALKULACYJNY #3)
+   → Koszt 1 mieszkania 60m²: ~120.675 zł (z działką)
+   → Cena sprzedaży: 390.000 zł (6.500 zł/m²)
+   → Marża: 69% brutto
+   → Zysk netto całego projektu: ~2.617.839 zł
+   → ROI całego projektu: 181%
+
+5. 05-dokumentacja-prawno-proceduralna.txt
+   → 9 kroków do pozwolenia na budowę
+   → Wykaz urzędów i formularzy
+   → Harmonogram 24 miesięcy
+   → Wymagania p.pożarowe (klasa B, REI 60)
+   → Obowiązki inwestora (checklista)
+
+6. 06-hurtownie-dostawcy-slask.txt
+   → PSB Profi (4 oddziały na Śląsku)
+   → Bricoman (3 oddziały) — NAJTAŃSZY dyskont
+   → Stal: Stalprofil DG, Huta Pokój RS
+   → Instalacje: Instal-Konsorcjum, TIM, Eltron
+   → Outlety: Gradimex, Outlet Tychy, Giełda Sosnowiec
+   → Wykonawcy (Oferteo, Fixly, ekipy.pl)
+   → Sprzęt: RAMIRENT, Renten (ceny wynajmu)
+
+───────────────
+NAJWAŻNIEJSZE LICZBY:
+───────────────
+
+┌────────────────────────────────────────────────────────────────┐
+│ PARAMETR                         │ WARTOŚĆ                      │
+├────────────────────────────────────────────────────────────────┤
+│ Liczba mieszkań                  │ 12                           │
+│ Pow. mieszkania                  │ ~55-65 m²                    │
+│ Pow. całkowita PU                │ ~720 m²                      │
+│ Technologia                      │ SOLBET Smart (gazobeton)     │
+│ Koszt budowy pod klucz           │ ~2.200.000 - 2.600.000 zł    │
+│ Koszt 1 mieszkania (pod klucz)   │ ~183.000 - 217.000 zł        │
+│ Koszt 1 mieszkania (stan surowy) │ ~92.000 - 108.000 zł         │
+│ Cena sprzedaży 1 mieszkania      │ ~390.000 zł (6.500 zł/m²)    │
+│ Marża brutto na mieszkaniu       │ ~69%                         │
+│ ROI projektu                     │ ~181%                        │
+│ Zysk netto (12 mieszkań)         │ ~2.617.839 zł                │
+│ Okres realizacji                 │ 24 miesiące                  │
+│ Break-even                       │ 4-5 sprzedanych mieszkań      │
+│ Najtańszy pustak                 │ SOLBET Smart 24cm = 42-49/m² │
+│ Najtańszy dach                   │ Blacha trapezowa T-18        │
+│ Rekomendowane ogrzewanie         │ Gaz kondensacyjny            │
+└────────────────────────────────────────────────────────────────┘
+
+───────────────
+WSKAZÓWKI DLA UŻYTKOWNIKA:
+───────────────
+
+1. Pliki CSV (02, 03, 04) otwieraj w Excelu/LibreOffice z ustawieniem:
+   - separator: średnik (;)
+   - separator dziesiętny: przecinek (,)
+   - kodowanie: UTF-8
+
+2. Ceny są szacunkowe na Q1 2025 - Q2 2026, zweryfikowane przez research
+   internetowy. Zalecane potwierdzenie u dostawców przed zakupem.
+
+3. Dokumenty są spójne — numery w kosztorysie (02) odnoszą się do tych
+   samych pozycji w analizie (01) i kalkulacji mieszkaniowej (04).
+
+4. Wariantowanie: dokumenty obejmują zarówno opcję STAN SUROWY (tańszą)
+   jak i POD KLUCZ (z najtańszym wykończeniem ekonomicznym).
+
+5. Lokalizacja: wszystkie dane dotyczą regionu Śląsk (Górnośląski Okręg
+   Przemysłowy, Katowice, Gliwice, Sosnowiec, Bytom, Rybnik).
+
+───────────────
+UWAGI PRAWNE:
+───────────────
+
+- Dokumentacja ma charakter analityczno-informacyjny, nie stanowi oferty
+  handlowej w rozumieniu Kodeksu Cywilnego.
+- Ceny materiałów i usług należy zweryfikować przed podjęciem decyzji
+  inwestycyjnej.
+- Wszystkie formalności prawne opisane w 05-dokumentacja-prawno-proceduralna.txt
+  oparte są na stanie prawnym na maj 2026.
+
+══════════════════════════════════════════════════════════════════
+KONIEC INDEX. 6 plików, łącznie ~117 KB.
+══════════════════════════════════════════════════════════════════

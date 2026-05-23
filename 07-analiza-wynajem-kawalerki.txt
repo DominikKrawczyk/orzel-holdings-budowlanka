@@ -1,0 +1,406 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║   ANALIZA DOCHODOWOŚCI NAJMU — Orzeł Holdings Budowlanka                    ║
+║   Kompleks 12 mieszkań: 10 kawalerek 40m² + 2 większe 60m²                  ║
+║   Region: Śląsk (małe miasto) | Stan: deweloperski ekonomiczny               ║
+║   Data: maj 2026                                                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════════════════════
+1. ZAŁOŻENIA PROJEKTU
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Parametr                         │ Wartość                                 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Liczba mieszkań                  │ 12                                      │
+│   w tym kawalerki (35-45m²)      │ 10 × ~40 m² = 400 m²                    │
+│   w tym większe (55-65m²)        │ 2 × ~60 m² = 120 m²                     │
+│ Powierzchnia użytkowa (PU)       │ ~520 m²                                 │
+│ Powierzchnia zabudowy            │ ~210 m² (parter)                        │
+│ Kubatura                         │ ~1.600 m³                               │
+│ Technologia                      │ Gazobeton SOLBET Smart 24cm             │
+│ Strop                             │ Teriva gęstożebrowy                    │
+│ Dach                              │ Blacha trapezowa T-18 (najtańsza)      │
+│ Ogrzewanie                       │ Gaz kondensacyjny (1 piec na budynek)  │
+│ Wentylacja                       │ Grawitacyjna (najtańsza)               │
+│ Struktura mieszkań               │ 10 × kawalerka + 2 × 2-pokojowe        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+2. KOSZT INWESTYCJI (CAPEX)
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Składowa                         │ Koszt netto │ VAT    │ Brutto           │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Materiały budowlane              │ 357.835 zł  │ ~43.000│ ~400.800 zł     │
+│ Robocizna                        │ 219.500 zł  │ ~17.600│ ~237.100 zł     │
+│ Działka (~800m², Śląsk małe m.) │ 180.000 zł  │ -      │ 180.000 zł      │
+│ Projekt + adaptacja              │ 30.000 zł   │ 23%    │ 36.900 zł       │
+│ Nadzór budowlany                 │ 25.000 zł   │ 23%    │ 30.750 zł       │
+│ Ubezpieczenie CAR + OC           │ 12.000 zł   │ -      │ 12.000 zł       │
+│ Nieprzewidziane (10%)           │ 64.000 zł   │ 23%    │ 78.720 zł       │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ RAZEM CAŁKOWITY KOSZT INWESTYCJI│             │        │ 976.270 zł      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Koszt na 1 m² PU                │             │        │ ~1.877 zł/m²    │
+│ Koszt 1 kawalerki 40m²          │             │        │ ~65.000 zł      │
+│ Koszt 1 większego 60m²          │             │        │ ~100.000 zł*    │
+│ *większe = droższe bo więcej materiałów wykończeniowych                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+3. STAWKI NAJMU NA ŚLĄSKU (MAŁE MIASTA — 2025-2026)
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Typ mieszkania            │ Lokalizacja           │ Stawka/mies. │ Za m²   │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Kawalerka 40m²            │ Małe miasto Śląsk*   │ 1.200-1.500  │ 30-37   │
+│ Kawalerka 40m²            │ Średnie miasto Śląsk**│ 1.400-1.800  │ 35-45   │
+│ Mieszkanie 2-pok. 60m²    │ Małe miasto Śląsk     │ 1.600-2.000  │ 27-33   │
+│ Mieszkanie 2-pok. 60m²    │ Średnie miasto Śląsk  │ 1.800-2.400  │ 30-40   │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+*Małe miasta: Zawiercie, Myszków, Lubliniec, Kłobuck, Pyskowice
+**Średnie: Bytom, Sosnowiec, Zabrze, Ruda Śląska, Rybnik
+
+═══ PRZYJĘTE DO ANALIZY (SCENARIUSZ REALISTYCZNY) ═══
+
+Kawalerka 40m²:   1.300 zł/mies.  (konserwatywnie)
+Większe 60m²:     1.700 zł/mies.  (konserwatywnie)
+
+═══════════════════════════════════════════════════════════════════════════════
+4. PRZYCHODY Z NAJMU
+═══════════════════════════════════════════════════════════════════════════════
+
+PRZYCHÓD MIESIĘCZNY:
+  10 kawalerek × 1.300 zł = 13.000 zł
+   2 większe × 1.700 zł   =  3.400 zł
+  ─────────────────────────────────
+  RAZEM miesięcznie:        16.400 zł
+
+PRZYCHÓD ROCZNY BRUTTO:
+  16.400 zł × 12 mies. = 196.800 zł
+
+KOREKTY:
+  - Pustostany (7% rocznie) = -13.776 zł
+  - Koszty zarządzania (5%)   = -9.840 zł
+  ─────────────────────────────────
+  PRZYCHÓD ROCZNY NETTO:     173.184 zł
+
+═══════════════════════════════════════════════════════════════════════════════
+5. KOSZTY EKSPLOATACYJNE
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Koszt                            │ Rocznie     │ Uwagi                      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Podatek od nieruchomości         │ 3.000 zł    │ 12 mieszkań × ~250 zł     │
+│ Ubezpieczenie budynku            │ 3.500 zł    │ OC + od ognia             │
+│ Zarządca nieruchomości           │ 4.800 zł    │ 400 zł/mies.              │
+│ Konserwacja i drobne naprawy     │ 10.000 zł   │ 5-6% przychodu            │
+│ Media wspólne (prąd klatki, itp) │ 2.400 zł    │ 200 zł/mies.              │
+│ Wywóz śmieci                     │ 3.600 zł    │ 300 zł/mies.              │
+│ Opłaty administracyjne           │ 1.200 zł    │ księgowość, korespondencja│
+├─────────────────────────────────────────────────────────────────────────────┤
+│ RAZEM KOSZTY EKSPLOATACYJNE      │ 28.500 zł   │                           │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+6. DOCHÓD OPERACYJNY NETTO (NOI)
+═══════════════════════════════════════════════════════════════════════════════
+
+  Przychód roczny netto:           173.184 zł
+  Koszty eksploatacyjne:           -28.500 zł
+  ─────────────────────────────────
+  DOCHÓD OPERACYJNY (NOI):         144.684 zł/rok
+
+═══════════════════════════════════════════════════════════════════════════════
+7. OPODATKOWANIE — RYCZAŁT OD NAJMU 2025-2026
+═══════════════════════════════════════════════════════════════════════════════
+
+  Stawki ryczałtu od najmu:
+  - 8,5% od przychodów do 100.000 zł/rok
+  - 12,5% od nadwyżki powyżej 100.000 zł/rok
+
+  Przychód do opodatkowania (bez kosztów): 173.184 zł
+
+  Podatek:
+  - 100.000 zł × 8,5%   = 8.500 zł
+  - 73.184 zł × 12,5%   = 9.148 zł
+  ─────────────────────────────────
+  PODATEK ROCZNY:          17.648 zł
+
+  DOCHÓD NETTO PO PODATKU:
+  144.684 zł - 17.648 zł = 127.036 zł/rok
+
+═══════════════════════════════════════════════════════════════════════════════
+8. WSKAŹNIKI RENTOWNOŚCI
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Wskaźnik                         │ Wartość                    │ Uwagi      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Stopa zwrotu (Rental Yield) netto│ 127.036/976.270 = 13,0%   │ ROCZNIE    │
+│ Stopa zwrotu brutto (NOI)        │ 144.684/976.270 = 14,8%    │ ROCZNIE    │
+│ Zwrot miesięczny na kawalerce    │ ~880 zł/mies.              │ po kosztach│
+│ Zwrot miesięczny na większym     │ ~1.200 zł/mies.            │ po kosztach│
+│ Okres zwrotu inwestycji          │ 976.270/127.036 = 7,7 lat │ z najmu    │
+│ Zwrot z zainwestowanego kapitału │ 13% rocznie                │ lepszy niż │
+│                                  │                            │ lokata 3-5%│
+│ Mnożnik czynszu (GRM)            │ 976.270/(16.400×12)=4,96  │ doskonały! │
+│                                  │                            │ (<7=bardzo │
+│                                  │                            │ dobry)     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+9. TRZY SCENARIUSZE
+═══════════════════════════════════════════════════════════════════════════════
+
+┌──────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Parametr                        │ A: PESYMISTYCZNY    │ B: REALISTYCZNY    │ C: OPTYMISTYCZNY   │
+├──────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Czynsz kawalerka 40m²           │ 1.000 zł            │ 1.300 zł           │ 1.600 zł           │
+│ Czynsz większe 60m²             │ 1.300 zł            │ 1.700 zł           │ 2.100 zł           │
+│ Pustostany                      │ 10%                 │ 7%                 │ 3%                  │
+│ Przychód roczny netto           │ 128.520 zł          │ 173.184 zł         │ 224.112 zł          │
+│ Koszty eksploatacyjne           │ 25.000 zł           │ 28.500 zł          │ 30.000 zł           │
+│ NOI (dochód operacyjny)         │ 103.520 zł          │ 144.684 zł         │ 194.112 zł          │
+│ Podatek (ryczałt)               │ 12.650 zł           │ 17.648 zł          │ 24.639 zł           │
+│ Dochód netto                    │ 90.870 zł           │ 127.036 zł         │ 169.473 zł          │
+│ RENTAL YIELD                    │ 9,3%                │ 13,0%              │ 17,4%               │
+│ Okres zwrotu                    │ 10,7 lat            │ 7,7 lat            │ 5,8 lat             │
+│ Zwrot mies. na kawalerce       │ 630 zł              │ 880 zł             │ 1.170 zł            │
+└──────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+10. WARTOŚĆ NIERUCHOMOŚCI PO CZASIE (APRECJACJA)
+═══════════════════════════════════════════════════════════════════════════════
+
+Założenie: wzrost wartości nieruchomości w Śląskiem: 3% rocznie (konserwatywnie)
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Rok │ Wartość nieruchomości │ Skumulowany dochód │ Łączna wartość portfela  │
+├─────────────────────────────────────────────────────────────────────────────┤
+│   0 │ 976.270 zł           │ 0 zł               │ 976.270 zł               │
+│   1 │ 1.005.558 zł         │ 127.036 zł         │ 1.132.594 zł             │
+│   2 │ 1.035.725 zł         │ 254.072 zł         │ 1.289.797 zł             │
+│   3 │ 1.066.796 zł         │ 381.108 zł         │ 1.447.904 zł             │
+│   4 │ 1.098.800 zł         │ 508.144 zł         │ 1.606.944 zł             │
+│   5 │ 1.131.764 zł         │ 635.180 zł         │ 1.766.944 zł             │
+│   6 │ 1.165.717 zł         │ 762.216 zł         │ 1.927.933 zł             │
+│   7 │ 1.200.689 zł         │ 889.252 zł         │ 2.089.941 zł             │
+│   8 │ 1.236.709 zł         │ 1.016.288 zł       │ 2.252.997 zł             │
+│   9 │ 1.273.810 zł         │ 1.143.324 zł       │ 2.417.134 zł             │
+│  10 │ 1.312.025 zł         │ 1.270.360 zł       │ 2.582.385 zł             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+PO 10 LATACH:
+  Łączny dochód z najmu:                        1.270.360 zł
+  Wzrost wartości nieruchomości (3% rocznie):   335.755 zł
+  ──────────────────────────────────────────────────────────
+  ŁĄCZNY ZYSK (najem + aprecjacja) na 10 lat:   1.606.115 zł
+  Początkowy kapitał (wkład własny 30%):        292.881 zł
+  ŁĄCZNY ZWROT Z KAPITAŁU (10 lat):             1.606.115 / 292.881 = 548%
+  ŚREDNI ROCZNY ZWROT Z KAPITAŁU:               54,8% / 10 = ~20,4% rocznie
+
+  Całkowita wartość portfela po 10 latach:
+  Nieruchomość: 1.312.025 zł + zarobione: 1.270.360 zł = 2.582.385 zł
+  To 265% początkowej inwestycji (976.270 zł).
+
+═══════════════════════════════════════════════════════════════════════════════
+11. PORÓWNANIE Z ALTERNATYWAMI
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Inwestycja                       │ Średni zwrot roczny │ Ryzyko            │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Lokata bankowa                   │ 3-5%                │ Niskie            │
+│ Obligacje skarbowe 10-letnie     │ 5-7%                │ Niskie            │
+│ Mieszkanie NA WYNAJEM (ta inw.) │ 13-17%              │ Średnie           │
+│ Mieszkanie na sprzedaż           │ 69% jednorazowo     │ Średnie           │
+│                                     │ (kapitał zamroż. 2l) │                   │
+│ Giełda (WIG średnia 10-letnia)   │ 8-10%               │ Wysokie           │
+│ Złoto                             │ 5-8%                │ Średnie           │
+│ Fundusze nieruchomości (REIT)    │ 6-9%                │ Średnie           │
+│ Kryptowaluty                      │ ±zmienne            │ Bardzo wysokie    │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+12. ANALIZA KOSZTÓW JEDNOSTKOWYCH — KAWALERKA 40m²
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Składowa                                 │ Koszt      │ % kosztu całkowitego│
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Udział w budowie (materiały + robocizna)│ 41.000 zł  │ 63%                 │
+│ Udział w działce                         │ 12.000 zł  │ 18%                 │
+│ Udział w projekcie/pozwoleniach          │ 2.500 zł   │ 4%                  │
+│ Udział w przyłączach                     │ 1.500 zł   │ 2%                  │
+│ Udział w częściach wspólnych (ogród,     │ 4.000 zł   │ 6%                  │
+│   ogrodzenie, klatka schodowa)           │            │                     │
+│ Nadzór + ubezpieczenie                   │ 2.000 zł   │ 3%                  │
+│ Nieprzewidziane (10%)                    │ 2.000 zł   │ 3%                  │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ RAZEM KOSZT KAWALERKI 40m²              │ 65.000 zł  │ 100%                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Roczny dochód z najmu (netto po podatku)│ 9.000 zł   │                     │
+│ Roczna stopa zwrotu                      │ 13,8%      │                     │
+│ Miesięczny zwrot                         │ 750 zł     │                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+13. ANALIZA KOSZTÓW JEDNOSTKOWYCH — WIĘKSZE 60m²
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Składowa                                 │ Koszt      │ % kosztu całkowitego│
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Udział w budowie                         │ 65.000 zł  │ 65%                 │
+│ Udział w działce                         │ 18.000 zł  │ 18%                 │
+│ Udział w projekcie/pozwoleniach          │ 3.500 zł   │ 4%                  │
+│ Udział w częściach wspólnych             │ 6.000 zł   │ 6%                  │
+│ Nadzór + ubezpieczenie                   │ 2.500 zł   │ 3%                  │
+│ Nieprzewidziane                          │ 5.000 zł   │ 5%                  │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ RAZEM KOSZT WIĘKSZEGO 60m²              │ 100.000 zł │ 100%                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Roczny dochód z najmu (netto po podatku)│ 12.000 zł  │                     │
+│ Roczna stopa zwrotu                      │ 12,0%      │                     │
+│ Miesięczny zwrot                         │ 1.000 zł   │                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+14. ŹRÓDŁA FINANSOWANIA I LEVERAGE
+═══════════════════════════════════════════════════════════════════════════════
+
+SCENARIUSZ: KREDYT HIPOTECZNY POD WYNAJEM (70% LTV)
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Parametr                         │ Wartość                                 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Wartość inwestycji               │ 976.270 zł                              │
+│ Wkład własny (30%)               │ 292.881 zł                              │
+│ Kredyt (70%)                     │ 683.389 zł                              │
+│ Oprocentowanie (WIBOR 3M + marża)│ ~7,5%                                   │
+│ Okres kredytu                    │ 25 lat                                  │
+│ Rata miesięczna (stała)          │ ~5.050 zł                               │
+│ Roczna obsługa kredytu           │ 60.600 zł                               │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Dochód z najmu netto rocznie     │ 127.036 zł                              │
+│ Obsługa kredytu                  │ -60.600 zł                              │
+│ CASH FLOW PO KREDYCIE            │ 66.436 zł/rok                           │
+│ Miesięczny cash flow             │ 5.536 zł/mies.                          │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ ZWROT Z WKŁADU WŁASNEGO (ROE)   │ 66.436/292.881 = 22,7% ROCZNIE!        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Z dźwignią finansową (kredyt) zwrot z wkładu własnego wynosi 22,7% rocznie
+— to DWUKROTNIE więcej niż bez kredytu (13%).
+
+═══════════════════════════════════════════════════════════════════════════════
+15. RYZYKA I STRATEGIE MINIMALIZACJI
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Ryzyko                           │ Strategia minimalizacji                 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Pustostany (mieszkanie stoi puste)│ Umiarkowany czynsz poniżej rynkowego   │
+│                                   │ Dobre zdjęcia + ogłoszenia na OLX      │
+│                                   │ 2-3 tygodnie reklamy przed końcem      │
+│                                   │ najmu                                  │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Niepłacący lokator               │ Kaucja 2-3 miesięczna                  │
+│                                   │ Umowa na czas określony (min. 1 rok)   │
+│                                   │ Ubezpieczenie od niepłacenia (ok.      │
+│                                   │ 300-500 zł/rok/mieszkanie)            │
+│                                   │ Weryfikacja w KRD i BIG                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Spadek czynszów (recesja)        │ Niski koszt własny = można obniżyć      │
+│                                   │ czynsz i dalej zarabiać                │
+│                                   │ Dywersyfikacja lokatorów               │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Wzrost kosztów eksploatacji      │ Indeksacja czynszu o inflację (klauzula│
+│                                   │ w umowie)                              │
+│                                   │ Liczniki indywidualne w każdym         │
+│                                   │ mieszkaniu (media płaci lokator)       │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Awarie i remonty                 │ Fundusz remontowy (odkładać 5%          │
+│                                   │ przychodu miesięcznie)                 │
+│                                   │ Standardowe materiały łatwo dostępne   │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Ryzyko prawne (kontrola najmu)   │ Działalność zarejestrowana (ryczałt)    │
+│                                   │ Umowy zgodne z Kodeksem Cywilnym       │
+│                                   │ Profesjonalny zarządca                 │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+16. REKOMENDACJE DLA ORZEŁ HOLDINGS
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  ✔ STRATEGIA: WYNAJEM (NIE SPRZEDAŻ)                                       │
+│                                                                             │
+│  Wynajem kawalerek 35-45m² w małych miastach Śląska to BARDZO              │
+│  DOCHODOWA inwestycja:                                                      │
+│                                                                             │
+│  • 13-17% rocznej stopy zwrotu z najmu                                     │
+│  • Okres zwrotu 6-10 lat (zależnie od scenariusza)                         │
+│  • Z dźwignią kredytową: 22,7% zwrotu z wkładu własnego                    │
+│  • Po 10 latach: łączny zysk ~1,6 mln zł (265% wartości inwestycji)        │
+│                                                                             │
+│  DLACZEGO KAWALERKI SĄ LEPSZE POD WYNAJEM?                                 │
+│  • Niższy koszt budowy = niższy próg wejścia                               │
+│  • Wyższy czynsz za m² (kawalerki 30-37 zł/m² vs duże 27-33 zł/m²)        │
+│  • Większa płynność (łatwiej wynająć małe mieszkanie)                      │
+│  • Niższe ryzyko pustostanów (kawalerki zawsze w cenie)                    │
+│  • Mniej awarii (mniejsza instalacja, mniej punktów)                       │
+│                                                                             │
+│  KOSZT CAŁKOWITY: ~976.270 zł (z działką)                                  │
+│  czyli ~65.000 zł za kawalerkę 40m²                                        │
+│                                                                             │
+│  REKOMENDACJA: budować w systemie gospodarczym (najtaniej),                │
+│  materiały z hurtowni PSB/Bricoman z rabatem objętościowym,                │
+│  wykończenie ekonomiczne pod wynajem (nie pod siebie),                     │
+│  finansowanie: 30% wkład własny + 70% kredyt inwestycyjny                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+17. PORÓWNANIE: WYNAJEM vs SPRZEDAŻ (poprzednia analiza)
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Porównanie                   │ SPRZEDAŻ                    │ WYNAJEM       │
+│                              │ (poprzednia analiza)        │ (ta analiza)  │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Koszt inwestycji             │ ~1.791.000 zł               │ ~976.270 zł   │
+│ Przychód                     │ 4.680.000 zł (jednorazowo)  │ 173.184/rok   │
+│ Zysk                         │ ~2.617.839 zł (jednorazowo) │ 127.036/rok   │
+│ Czas                         │ 2 lata (sprzedaż)           │ 10+ lat (ciągły)│
+│ Ryzyko                       │ Rynek mieszkaniowy          │ Najem + rynek  │
+│ Praca                         │ Intensywna (sprzedaż,       │ Pasywny (stały │
+│                              │   marketing, negocjacje)    │   dochód)      │
+│ Możliwość skalowania          │ Trudniejsza                 │ Łatwiejsza     │
+│                              │ (każdy projekt od nowa)     │ (portfolio)    │
+│ Podatki                      │ CIT 19% od zysku            │ Ryczałt 8,5-   │
+│                              │                             │ 12,5%          │
+│ Zabezpieczenie emerytalne    │ Słabe                       │ Bardzo dobre   │
+│                              │ (pieniądze raz)             │ (stały dochód) │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+WNIOSEK KOŃCOWY:
+
+Dla Orzeł Holdings strategia WYNAJMU kawalerek jest BARDZIEJ ODPOWIEDNIA niż
+sprzedaż — daje:
+  • Niższy koszt początkowy (976k vs 1.791k)
+  • Stały dochód pasywny (127k zł/rok netto)
+  • Budowanie portfela nieruchomości
+  • Możliwość skalowania (kolejne budynki)
+  • Emeryturę z nieruchomości
+
+Kawalerki 35-45m² to SWEET SPOT rynku najmu na Śląsku.
+
+═══════════════════════════════════════════════════════════════════════════════
+KONIEC ANALIZY | Orzeł Holdings Budowlanka | maj 2026
+═══════════════════════════════════════════════════════════════════════════════

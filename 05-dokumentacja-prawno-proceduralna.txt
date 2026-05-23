@@ -1,0 +1,511 @@
+================================================================================
+   DOKUMENTACJA PRAWNO-PROCEDURALNA
+   Budowa Kompleksu 12 Mieszkań w Systemie Ekonomicznym
+================================================================================
+   Projekt: Orzeł Holdings — Osiedle mieszkaniowe, Górny Śląsk
+   Data: Maj 2026
+================================================================================
+
+================================================================================
+1. ŚCIEŻKA POZWOLENIA NA BUDOWĘ KROK PO KROKU
+================================================================================
+
+Poniższa ścieżka przedstawia sekwencję czynności administracyjno-prawnych
+niezbędnych do uzyskania pozwolenia na budowę kompleksu 12 mieszkań
+w systemie ekonomicznym na terenie województwa śląskiego.
+
+------------------------------------------------------------------------------
+Krok 1: Sprawdzenie MPZP (Miejscowego Planu Zagospodarowania Przestrzennego)
+------------------------------------------------------------------------------
+   - Należy udać się do urzędu gminy/miasta właściwego dla lokalizacji działki.
+   - Sprawdzić, czy działka objęta jest Miejscowym Planem Zagospodarowania
+     Przestrzennego (MPZP).
+   - Jeśli tak — MPZP określa dopuszczalne przeznaczenie terenu, parametry
+     zabudowy (intensywność, wysokość, linie zabudowy) i ewentualne
+     ograniczenia.
+   - MPZP można sprawdzić online przez Geoportal.gov.pl lub SIP (System
+     Informacji Przestrzennej) danej gminy.
+   - Koszt wypisu i wyrysu z MPZP: ok. 50-100 zł w zależności od gminy.
+   - Czas: do 14 dni.
+
+------------------------------------------------------------------------------
+Krok 2: Warunki Zabudowy (WZ) — jeśli brak MPZP
+------------------------------------------------------------------------------
+   - Jeśli działka NIE jest objęta MPZP, konieczne jest uzyskanie decyzji
+     o warunkach zabudowy (WZ).
+   - Wniosek składa się do wójta/burmistrza/prezydenta miasta.
+   - Opłata skarbowa: 598 zł (zgodnie z ustawą o opłatach skarbowych).
+   - Wymagane załączniki: mapa zasadnicza, opis zamierzenia, charakterystyka
+     inwestycji.
+   - "Zasada dobrego sąsiedztwa" — konieczne wykazanie, że planowana
+     inwestycja kontynuuje funkcję i parametry zabudowy sąsiedniej.
+   - Czas: do 60 dni (z możliwością przedłużenia).
+   - Uwaga: WZ wydawane jest na 2 lata z możliwością przedłużenia o kolejne
+     2 lata.
+
+------------------------------------------------------------------------------
+Krok 3: Decyzja środowiskowa
+------------------------------------------------------------------------------
+   - Dla budynku mieszkalnego wielorodzinnego o 12 mieszkaniach decyzja
+     środowiskowa ZWYKLE nie jest wymagana.
+   - Zgodnie z Rozporządzeniem Rady Ministrów z 10 września 2019 r.
+     (Dz.U. 2019 poz. 1839): zabudowa mieszkaniowa poniżej 80 lokali
+     nie podlega obowiązkowi oceny oddziaływania na środowisko.
+   - Należy jednak zweryfikować w RDOŚ Katowice, czy lokalizacja nie leży
+     na terenie chronionym (Natura 2000, obszar chronionego krajobrazu itp.).
+   - RDOŚ Katowice: ul. Powstańców 41a, 40-024 Katowice,
+     tel. 32 609 33 30, e-mail: sekretariat@rdos.katowice.pl
+   - W razie wątpliwości można złożyć wniosek o ustalenie zakresu i stopnia
+     szczegółowości informacji.
+
+------------------------------------------------------------------------------
+Krok 4: Projekt budowlany
+------------------------------------------------------------------------------
+   - Zlecenie wykonania projektu budowlanego uprawnionemu architektowi
+     (uprawnienia budowlane w specjalności architektonicznej).
+   - Zakres: projekt zagospodarowania działki, projekt architektoniczno-
+     budowlany, projekt techniczny.
+   - Koszt: 30.000 - 50.000 zł netto (w zależności od stopnia
+     skomplikowania i renomy pracowni).
+   - Czas wykonania: 2-3 miesiące.
+   - Wymagane uzgodnienia:
+     * Sanepid — opinia sanitarna dla budynku mieszkalnego wielorodzinnego
+     * Państwowa Straż Pożarna — uzgodnienie pod kątem ochrony p.poż.
+     * Inne — w zależności od specyfiki (np. konserwator zabytków,
+       zarządca drogi)
+   - Projekt musi być zgodny z Warunkami Technicznymi WT2021 (Dz.U. 2023
+     poz. 1805).
+
+------------------------------------------------------------------------------
+Krok 5: Warunki przyłączenia mediów
+------------------------------------------------------------------------------
+   Należy wystąpić o warunki techniczne przyłączenia do sieci:
+
+   a) ENERGIA ELEKTRYCZNA:
+      - Tauron Dystrybucja S.A. — oddział Katowice
+      - Strona: tauron-dystrybucja.pl/przylaczenia
+      - Wniosek online przez Platformę Usług Elektroenergetycznych (PUE)
+      - Czas: do 30 dni (wniosek standardowy)
+      - Opłata za wydanie warunków: ok. 200-400 zł
+
+   b) WODA I KANALIZACJA (PWiK):
+      - Zależne od lokalizacji:
+        * Katowice: Katowickie Wodociągi S.A. — ul. św. Jana 10, Katowice
+        * Tychy: PWiK Tychy — ul. Budowlanych 106, Tychy
+        * Reszta Śląska: PWiK Śląsk lub właściwy gminny zakład wodociągów
+      - Wniosek online lub w siedzibie
+      - Czas: 21-30 dni
+
+   c) GAZ (jeśli planowany):
+      - Polska Spółka Gazownictwa (PSG) — oddział w Katowicach
+      - Strona: psg.pl
+      - Wniosek online przez e-Urząd PSG
+      - Czas: do 21 dni
+
+   d) CIEPŁO (jeśli sieć ciepłownicza):
+      - Właściwy dostawca lokalny (np. PEC Katowice, PEC Tychy)
+      - W przypadku własnej kotłowni gazowej — nie dotyczy
+
+------------------------------------------------------------------------------
+Krok 6: Wniosek o pozwolenie na budowę
+------------------------------------------------------------------------------
+   - Składa się do STAROSTWA POWIATOWEGO właściwego dla lokalizacji
+     (lub Prezydenta Miasta na prawach powiatu).
+   - Wymagane dokumenty:
+     * 4 egzemplarze projektu budowlanego (w tym 1 w wersji cyfrowej)
+     * Oświadczenie o posiadanym prawie do dysponowania nieruchomością
+       na cele budowlane (art. 32 ust. 4 pkt 2 Prawa Budowlanego)
+     * Decyzja o warunkach zabudowy (jeśli wymagana)
+     * Decyzja środowiskowa (jeśli wymagana)
+     * Zaświadczenie o wpisie do izby samorządu zawodowego projektanta
+       i sprawdzającego
+     * Zgoda konserwatora zabytków (jeśli dotyczy)
+   - Opłata skarbowa: 425 zł (zgodnie z ustawą o opłatach skarbowych).
+   - Opłata za 4 egzemplarze projektu: 4 × (0,1% wartości inwestycji)
+     do max. ok. 2000 zł — zwolniona dla budownictwa mieszkaniowego
+     w ramach limitów.
+   - Można składać cyfrowo przez e-Budownictwo:
+     e-budownictwo.gunb.gov.pl
+
+------------------------------------------------------------------------------
+Krok 7: Decyzja — wydanie pozwolenia na budowę
+------------------------------------------------------------------------------
+   - Starosta wydaje decyzję w terminie do 65 dni od dnia złożenia
+     kompletnego wniosku (art. 35 Prawa Budowlanego).
+   - W przypadku braków formalnych — wezwanie do uzupełnienia w terminie
+     14-30 dni, co wstrzymuje bieg terminu.
+   - Od decyzji odmownej przysługuje odwołanie do Wojewody Śląskiego
+     w terminie 14 dni.
+   - Decyzja o pozwoleniu na budowę wygasa, jeśli budowa nie rozpocznie się
+     w ciągu 3 lat od jej uprawomocnienia.
+
+------------------------------------------------------------------------------
+Krok 8: Zgłoszenie rozpoczęcia budowy
+------------------------------------------------------------------------------
+   Przed rozpoczęciem robót budowlanych należy:
+   a) Powołać kierownika budowy (uprawnienia budowlane w specjalności
+      konstrukcyjno-budowlanej) — zgłosić do Starostwa.
+   b) Założyć dziennik budowy — pobrać w Starostwie Powiatowym
+      (opłata: ok. 20-30 zł) lub zakupić w sklepie budowlanym.
+   c) Zgłosić rozpoczęcie budowy do Starostwa Powiatowego (z co najmniej
+      7-dniowym wyprzedzeniem).
+   d) Zgłosić do PINB (Powiatowy Inspektorat Nadzoru Budowlanego)
+      dane kierownika budowy i inspektora nadzoru inwestorskiego
+      (jeśli powołany).
+   e) Ustawić tablicę informacyjną (patrz poniżej).
+
+------------------------------------------------------------------------------
+Krok 9: Tablica informacyjna (obowiązkowa!)
+------------------------------------------------------------------------------
+   - Obowiązek wynikający z art. 45 Prawa Budowlanego.
+   - Tablica musi być umieszczona w widocznym miejscu od strony drogi
+     publicznej.
+   - Wymiary minimalne: ok. 70 × 90 cm.
+   - Treść obowiązkowa:
+     * Nazwa inwestora (Orzeł Holdings) i adres
+     * Nazwa i adres obiektu budowlanego
+     * Imię i nazwisko projektanta oraz nr uprawnień
+     * Imię i nazwisko kierownika budowy oraz nr uprawnień
+     * Przewidywany termin rozpoczęcia i zakończenia robót
+     * Numery telefonów kontaktowych
+   - Brak tablicy = mandat od PINB do 500 zł.
+
+================================================================================
+2. WYKAZ WSZYSTKICH FORMULARZY I URZĘDÓW
+================================================================================
+
+------------------------------------------------------------------------------
+2.1 Główne akty prawne regulujące budowę
+------------------------------------------------------------------------------
+   a) Ustawa — Prawo Budowlane (Dz.U. 2024 poz. 1401 z późn. zm.)
+      — podstawowy akt prawny regulujący cały proces budowlany.
+   b) Rozporządzenie w sprawie warunków technicznych, jakim powinny
+      odpowiadać budynki i ich usytuowanie — WT2021
+      (Dz.U. 2023 poz. 1805 z późn. zm.)
+   c) Ustawa — Kodeks Cywilny (art. 647-658 — umowa o roboty budowlane)
+   d) Ustawa o ochronie przeciwpożarowej (Dz.U. 2024 poz. 1238)
+   e) Ustawa o planowaniu i zagospodarowaniu przestrzennym
+      (Dz.U. 2024 poz. 1130)
+   f) Ustawa o ochronie środowiska (Dz.U. 2024 poz. 1456)
+   g) Rozporządzenie w sprawie obiektów budowlanych (Dz.U. 2023 poz. 2435)
+
+------------------------------------------------------------------------------
+2.2 Urzędy i instytucje (dla lokalizacji na Śląsku)
+------------------------------------------------------------------------------
+
+   Starostwo Powiatowe (pozwolenie na budowę, odbiory):
+   - Zależnie od lokalizacji inwestycji:
+     * Katowice (miasto na prawach powiatu): Urząd Miasta Katowice,
+       ul. Młyńska 4, 40-098 Katowice, tel. 32 259 30 00
+     * Tychy (miasto na prawach powiatu): Urząd Miasta Tychy,
+       al. Niepodległości 49, 43-100 Tychy, tel. 32 323 20 00
+     * Będzin: Starostwo Powiatowe w Będzinie,
+       ul. Sączewskiego 1, 42-500 Będzin, tel. 32 267 43 00
+     * Inne: sprawdzić właściwość miejscową
+
+   RDOŚ (Regionalna Dyrekcja Ochrony Środowiska):
+   - RDOŚ Katowice: ul. Powstańców 41a, 40-024 Katowice
+   - Tel.: 32 609 33 30
+   - E-mail: sekretariat@rdos.katowice.pl
+   - Strona: gov.pl/web/rdos-katowice
+   - Zakres: decyzje środowiskowe, uzgodnienia dla terenów chronionych
+
+   Tauron Dystrybucja S.A. (energia elektryczna):
+   - Oddział w Katowicach: ul. Jesionowa 12, 40-158 Katowice
+   - Strona: tauron-dystrybucja.pl/przylaczenia
+   - Platforma PUE: pue.tauron-energia.pl
+   - Infolinia: 32 603 70 00
+
+   PWiK (woda i kanalizacja):
+   - Katowice: Katowickie Wodociągi S.A.,
+     ul. św. Jana 10, 40-012 Katowice, tel. 32 606 03 00
+   - Tychy: PWiK Tychy Sp. z o.o.,
+     ul. Budowlanych 106, 43-100 Tychy, tel. 32 323 46 00
+   - Górnośląskie Przedsiębiorstwo Wodociągów (GPW):
+     ul. Stacyjna 3, 40-611 Katowice — dystrybucja wody na Śląsku
+   - Strona: gpw.katowice.pl
+
+   PSG (Polska Spółka Gazownictwa):
+   - Oddział w Katowicach: ul. Mikołowska 100, 40-066 Katowice
+   - Strona: psg.pl
+   - e-Urząd: eurzad.psg.pl
+   - Infolinia: 22 444 00 22
+
+   Sanepid (opinia sanitarna):
+   - Powiatowa Stacja Sanitarno-Epidemiologiczna właściwa dla lokalizacji
+   - Katowice: ul. Raciborska 39, 40-074 Katowice, tel. 32 251 87 56
+   - Tychy: ul. Budowlanych 106, 43-100 Tychy, tel. 32 227 32 82
+
+   Państwowa Straż Pożarna (uzgodnienia p.poż.):
+   - Komenda Wojewódzka PSP w Katowicach:
+     ul. Wojewódzka 11, 40-025 Katowice, tel. 32 604 02 00
+   - Komenda Miejska PSP właściwa dla lokalizacji
+
+   GUNB (Główny Urząd Nadzoru Budowlanego):
+   - Strona: gunb.gov.pl
+   - e-Budownictwo (cyfrowe składanie wniosków):
+     e-budownictwo.gunb.gov.pl
+   - Platforma umożliwia: złożenie wniosku o pozwolenie na budowę,
+     zgłoszenie robót, zgłoszenie zakończenia budowy online
+
+   PINB (Powiatowy Inspektorat Nadzoru Budowlanego):
+   - Właściwy dla lokalizacji — nadzór nad przebiegiem budowy
+   - Katowice: ul. Dąbrówki 15, 40-081 Katowice, tel. 32 259 36 10
+   - Tychy: ul. Grota-Roweckiego 38, 43-100 Tychy, tel. 32 227 30 90
+
+=========================================================================
+3. HARMONOGRAM REALIZACJI (24 MIESIĄCE)
+=========================================================================
+
+Okres                    | Etap                              | Uwagi
+-------------------------|-----------------------------------|--------------------------
+Miesiąc 1-2              | Zakup działki + MPZP/WZ           | Negocjacje, due diligence
+Miesiąc 2-5              | Projekt budowlany + pozwolenia    | Architekt, uzgodnienia
+Miesiąc 5-8              | Stan zerowy                       | Fundamenty + podpiwniczenie
+Miesiąc 7-10             | Stan surowy                       | Ściany + stropy
+Miesiąc 10-12            | Dach + okna + drzwi zewn.         | STAN SUROWY ZAMKNIĘTY
+Miesiąc 12-14            | Instalacje w stanie surowym       | Wod-kan, CO, elektryka
+Miesiąc 13-16            | Ocieplenie + elewacja             | Docieplenie, tynk
+Miesiąc 15-18            | Tynki + wylewki + posadzki        | Prace wykończeniowe
+Miesiąc 17-20            | Wykończenie                       | Malowanie, panele, armatura
+Miesiąc 18-22            | Ogród + ogrodzenie + parking      | Zagospodarowanie terenu
+Miesiąc 22-24            | Odbiory + pozwolenie na użytkow.  | PINB, PSP, Sanepid
+-------------------------|-----------------------------------|--------------------------
+Miesiąc 12-24            | SPRZEDAŻ mieszkań (fazowo)        | UMOWY REZERWACYJNE
+
+UWAGI DO HARMONOGRAMU:
+  - Zakup działki: zaleca się uprzednią weryfikację MPZP przed zakupem,
+    aby uniknąć ryzyka braku możliwości zabudowy.
+  - Projekt budowlany: wymagane uzgodnienia z Sanepidem i PSP trwają
+    dodatkowo 2-4 tygodnie — uwzględnić w harmonogramie.
+  - Stan zerowy: uwzględnia ewentualne prace ziemne, wykopy, izolacje
+    przeciwwilgociowe i płyty fundamentowej.
+  - Stan surowy zamknięty: kluczowy moment — budynek jest zabezpieczony
+    przed warunkami atmosferycznymi, można rozpocząć prace wewnętrzne.
+  - Instalacje: wykonywane w stanie surowym otwartym (bruzdy w ścianach,
+    pod posadzką).
+  - Sprzedaż fazowa: pierwsze umowy rezerwacyjne od miesiąca 12,
+    przedwstępne umowy sprzedaży po stanie surowym zamkniętym,
+    akty notarialne po uzyskaniu pozwolenia na użytkowanie.
+
+================================================================================
+4. WYMAGANIA PRZECIWPOŻAROWE
+================================================================================
+
+Zgodnie z Rozporządzeniem WT2021 oraz przepisami p.poż. dla budynku
+mieszkalnego wielorodzinnego (12 mieszkań, 2 kondygnacje):
+
+------------------------------------------------------------------------------
+4.1 Klasa odporności pożarowej budynku
+------------------------------------------------------------------------------
+   - Dla 2-kondygnacyjnego budynku mieszkalnego wielorodzinnego:
+     klasa odporności pożarowej "B".
+   - Budynek niski (N) — do 12 m wysokości.
+
+------------------------------------------------------------------------------
+4.2 Wymagana klasa odporności ogniowej elementów
+------------------------------------------------------------------------------
+   Element konstrukcyjny          | Klasa odporności ogniowej
+   -------------------------------|----------------------------
+   Główna konstrukcja nośna       | R 120 (lub R 60 dla N)
+   Ściany zewnętrzne              | REI 60
+   Ściany wewnętrzne (wydzielenia)| REI 60
+   Stropy                         | REI 60
+   Dach                           | RE 30
+   Przekrycie dachu               | E 30 (Broof (t1))
+   Klatka schodowa (wydzielenie)  | REI 60
+   -------------------------------|----------------------------
+
+   gdzie:
+   R — nośność ogniowa
+   E — szczelność ogniowa
+   I — izolacyjność ogniowa
+   Wartość liczbowa — czas w minutach
+
+------------------------------------------------------------------------------
+4.3 Wydzielenia przeciwpożarowe
+------------------------------------------------------------------------------
+   - Klatka schodowa musi być wydzielona pożarowo ścianami REI 60.
+   - Drzwi do klatki schodowej: przeciwpożarowe klasy EI 30
+     (wyposażone w samozamykacz).
+   - Kotłownia gazowa (jeśli występuje): wydzielona pożarowo ścianami
+     REI 120, drzwi EI 30, wentylacja nawiewno-wywiewna.
+   - Przejścia instalacyjne przez ściany wydzieleń p.poż.:
+     zabezpieczone masą/klamrami o odporności ogniowej równej
+     przegrodzie.
+
+------------------------------------------------------------------------------
+4.4 Wyłącznik przeciwpożarowy prądu
+------------------------------------------------------------------------------
+   - Obowiązkowy wyłącznik główny prądu umieszczony na parterze budynku,
+     przy wejściu głównym lub w innym łatwo dostępnym miejscu.
+   - Oznaczony czytelnym napisem "WYŁĄCZNIK PRZECIWPOŻAROWY".
+   - Czerwona obudowa lub oznaczenie.
+
+------------------------------------------------------------------------------
+4.5 Zaopatrzenie w wodę do zewnętrznego gaszenia
+------------------------------------------------------------------------------
+   - Hydrant zewnętrzny w odległości do 50 m od budynku.
+   - Wydajność min. 10 dm³/s przy ciśnieniu 0,2 MPa.
+   - W razie braku hydrantu sieciowego — konieczny zbórnik
+     przeciwpożarowy lub własne ujęcie wodne.
+
+------------------------------------------------------------------------------
+4.6 Droga pożarowa
+------------------------------------------------------------------------------
+   - Obowiązkowa droga pożarowa do budynku.
+   - Szerokość minimalna: 4,5 m (jezdnia manewrowa).
+   - Nośność: min. 100 kN (dla samochodu gaśniczego).
+   - Odległość krawędzi jezdni od ściany budynku: 5-15 m.
+   - Zakończenie placem manewrowym o wymiarach min. 20 × 20 m.
+   - Promień skrętu wewnętrzny: min. 11 m.
+
+------------------------------------------------------------------------------
+4.7 Czujki i detektory
+------------------------------------------------------------------------------
+   - Kotłownia gazowa: obowiązkowe czujki tlenku węgla (CO).
+   - Garaż podziemny (jeśli występuje): czujki czadu i LPG.
+   - Zalecane (nieobowiązkowe): czujki dymu w częściach wspólnych
+     (korytarz, klatka schodowa).
+
+------------------------------------------------------------------------------
+4.8 Wyposażenie w gaśnice
+------------------------------------------------------------------------------
+   - Obowiązek wyposażenia budynku w gaśnice przenośne.
+   - Standard: 1 gaśnica na każde 100 m² powierzchni strefy pożarowej.
+   - Minimalnie: 2 gaśnice (parter + piętro).
+   - Typ: gaśnica proszkowa ABC (4-6 kg) lub śniegowa.
+   - Gaśnice podlegają okresowym przeglądom (co 12 miesięcy).
+
+------------------------------------------------------------------------------
+4.9 Inne wymagania p.poż.
+------------------------------------------------------------------------------
+   - Oświetlenie awaryjne i ewakuacyjne w częściach wspólnych.
+   - Znaki ewakuacyjne zgodne z PN-EN ISO 7010.
+   - Instrukcja bezpieczeństwa pożarowego (IBP) dla budynku.
+   - Przeciwpożarowe wyłączniki instalacji wentylacji/oddymiania.
+   - Dla budynku wielorodzinnego — brak obowiązku montażu stałych
+     urządzeń gaśniczych (tryskaczy) do wys. do 25 m.
+
+================================================================================
+5. OBOWIĄZKI INWESTORA
+================================================================================
+
+------------------------------------------------------------------------------
+5.1 Dziennik budowy
+------------------------------------------------------------------------------
+   - Obowiązkowy dokument budowy (art. 45 Prawa Budowlanego).
+   - Prowadzony przez kierownika budowy.
+   - Wpisy: postęp robót, kontrole, odbiory, warunki atmosferyczne,
+     zdarzenia istotne.
+   - Może być prowadzony w formie papierowej (zakupiony w Starostwie)
+     lub elektronicznej (e-dziennik budowy).
+   - Przechowywany na budowie, dostępny dla organów nadzoru.
+   - Po zakończeniu budowy — przekazany inwestorowi.
+
+------------------------------------------------------------------------------
+5.2 Książka obiektu budowlanego
+------------------------------------------------------------------------------
+   - Obowiązkowa po oddaniu budynku do użytkowania.
+   - Prowadzona dla całego okresu użytkowania budynku.
+   - Zawiera: dane techniczne, przeglądy okresowe, naprawy,
+     modernizacje, kontrole kominiarskie, przeglądy p.poż.
+   - W budynku wielorodzinnym — prowadzi zarządca/wspólnota mieszkaniowa.
+
+------------------------------------------------------------------------------
+5.3 Inwentaryzacja geodezyjna
+------------------------------------------------------------------------------
+   - Obowiązkowa po zakończeniu budowy.
+   - Zakres: pomiar powykonawczy budynku, przyłączy, zagospodarowania
+     terenu.
+   - Wykonuje uprawniony geodeta.
+   - Służy do zgłoszenia zakończenia budowy i ujawnienia budynku
+     w ewidencji gruntów i budynków.
+   - Koszt: ok. 2.000-5.000 zł (w zależności od stopnia skomplikowania).
+
+------------------------------------------------------------------------------
+5.4 Świadectwo charakterystyki energetycznej
+------------------------------------------------------------------------------
+   - OBOWIĄZKOWE dla budynku oddawanego do użytkowania (art. 5c ustawy
+     o charakterystyce energetycznej budynków).
+   - Wykonuje uprawniony audytor energetyczny.
+   - Ważne: obowiązek przekazania świadectwa nabywcy lokalu
+     przy sprzedaży lub wynajmie.
+   - Konsekwencje braku: kara grzywny do 5.000 zł.
+   - Koszt: ok. 500-1.500 zł za świadectwo dla całego budynku,
+     plus ok. 200-500 zł za świadectwo dla każdego lokalu.
+
+------------------------------------------------------------------------------
+5.5 Oświadczenie o zgodności z projektem
+------------------------------------------------------------------------------
+   - Kierownik budowy składa oświadczenie o zgodności wykonania obiektu
+     z projektem budowlanym, warunkami pozwolenia na budowę i przepisami.
+   - Oświadczenie dołącza się do zawiadomienia o zakończeniu budowy.
+   - W przypadku niezgodności — konieczność zgłoszenia i uzyskania
+     zgody na odstępstwo od projektu.
+
+------------------------------------------------------------------------------
+5.6 Zgłoszenie zakończenia budowy
+------------------------------------------------------------------------------
+   - Inwestor zgłasza zakończenie budowy do PINB.
+   - Do zgłoszenia należy dołączyć:
+     * Oświadczenie kierownika budowy o zgodności z projektem
+     * Inwentaryzację geodezyjną powykonawczą
+     * Świadectwo charakterystyki energetycznej
+     * Dokumentację powykonawczą (projekt z naniesionymi zmianami)
+     * Protokoły badań i sprawdzeń (instalacje elektryczne,
+       gazowe, wod-kan, p.poż.)
+     * Dziennik budowy
+   - PINB ma 21 dni na wniesienie sprzeciwu.
+   - Po upływie 21 dni bez sprzeciwu — budowa uznana za zakończoną.
+
+------------------------------------------------------------------------------
+5.7 Pozwolenie na użytkowanie
+------------------------------------------------------------------------------
+   - Dla budynku mieszkalnego wielorodzinnego (więcej niż 4 mieszkania)
+     wymagane jest pozwolenie na użytkowanie (art. 55 Prawa Budowlanego).
+   - Procedura:
+     a) Zawiadomienie PINB o zakończeniu budowy (z załącznikami)
+     b) Obowiązkowa kontrola PINB (w ciągu 21 dni)
+     c) Udział przedstawicieli: PSP, Sanepid, PINB, Inspektor Ochrony
+        Środowiska (jeśli dotyczy)
+     d) Wydanie decyzji o pozwoleniu na użytkowanie
+   - Uwaga: bez pozwolenia na użytkowanie nie można zamieszkać
+     ani dokonać sprzedaży mieszkań.
+   - Koszt: 199 zł opłaty skarbowej za decyzję.
+
+------------------------------------------------------------------------------
+5.8 Podsumowanie obowiązków inwestora — lista kontrolna (checklista)
+------------------------------------------------------------------------------
+
+   [ ] Przed budową:
+        [ ] Sprawdzenie MPZP / uzyskanie WZ
+        [ ] Decyzja środowiskowa (jeśli wymagana)
+        [ ] Projekt budowlany z uzgodnieniami
+        [ ] Warunki przyłączenia mediów
+        [ ] Pozwolenie na budowę
+        [ ] Powołanie kierownika budowy
+        [ ] Założenie dziennika budowy
+        [ ] Zgłoszenie rozpoczęcia budowy
+        [ ] Tablica informacyjna
+
+   [ ] W trakcie budowy:
+        [ ] Prowadzenie dziennika budowy
+        [ ] Zapewnienie nadzoru nad robotami
+        [ ] Przestrzeganie projektu i warunków pozwolenia
+        [ ] Bieżąca kontrola jakości materiałów i robót
+        [ ] Zgłaszanie ewentualnych odstępstw od projektu
+
+   [ ] Po zakończeniu budowy:
+        [ ] Inwentaryzacja geodezyjna powykonawcza
+        [ ] Świadectwo charakterystyki energetycznej
+        [ ] Oświadczenie kierownika budowy
+        [ ] Zgłoszenie zakończenia budowy do PINB
+        [ ] Uzyskanie pozwolenia na użytkowanie
+        [ ] Przekazanie dokumentacji powykonawczej
+        [ ] Rozpoczęcie sprzedaży mieszkań (akty notarialne)
+
+================================================================================
+   Koniec dokumentacji prawno-proceduralnej
+   Orzeł Holdings — Maj 2026
+================================================================================

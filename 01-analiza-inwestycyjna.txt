@@ -1,0 +1,1159 @@
+================================================================================
+  KOMPLEKSOWA ANALIZA INWESTYCYJNA
+  TANIE BUDOWNICTWO MIESZKANIOWE DLA ORZEŁ HOLDINGS
+================================================================================
+  Region:  Śląsk
+  Skala:   12 mieszkań w 2-kondygnacyjnym bloku
+  Opcja:   Ekonomiczna (stan surowy + podstawowe wykończenie)
+  Data:    Maj 2026
+================================================================================
+
+SPIS TREŚCI
+1.  Wstęp i założenia projektu ............................................. 1
+2.  Analiza technologii i materiałów ....................................... 4
+3.  Szczegółowy kosztorys materiałowy ...................................... 8
+4.  Koszty robocizny na Śląsku ............................................ 11
+5.  Koszt całkowity inwestycji ............................................ 12
+6.  Opcje ogrzewania ...................................................... 13
+7.  Logika instalacyjna (KANBUD) ........................................... 15
+8.  Hurtownie i dostawcy na Śląsku ........................................ 17
+9.  Alternatywne tanie budownictwo ........................................ 18
+10. Wnioski i rekomendacje ................................................. 20
+
+
+================================================================================
+1. WSTĘP I ZAŁOŻENIA PROJEKTU
+================================================================================
+
+1.1. Cel inwestycji
+
+Celem niniejszego projektu jest wybudowanie kompleksu 12 tanich mieszkań
+przeznaczonych pod wynajem lub sprzedaż na terenie województwa śląskiego.
+Budynek zaprojektowany jest jako 2-kondygnacyjny blok z 6 mieszkaniami
+na każdej kondygnacji. Każde mieszkanie o powierzchni użytkowej 55-65 m²,
+co daje łączną powierzchnię użytkową około 700-800 m².
+
+Inwestycja skierowana jest do segmentu ekonomicznego — osób młodych,
+rodzin o niższych dochodach, pracowników migrujących do miast śląskich,
+oraz osób poszukujących pierwszego własnego lokum w przystępnej cenie.
+
+1.2. Lokalizacja i otoczenie
+
+Budynek planowany jest na terenie Górnośląskiego Okręgu Przemysłowego,
+z preferencją dla miast takich jak: Katowice, Gliwice, Zabrze, Bytom,
+Ruda Śląska, Świętochłowice, Chorzów, Sosnowiec, Dąbrowa Górnicza lub
+Tychy. Lokalizacja powinna zapewniać:
+  - Dostęp do komunikacji miejskiej (max 500 m)
+  - Dostęp do sklepów i usług podstawowych (max 1 km)
+  - Dostęp do placówek oświatowych (szkoła podstawowa w promieniu 1,5 km)
+  - Możliwość podłączenia do istniejącej infrastruktury (media)
+
+Preferowane działki o powierzchni 800-1200 m² pod budynek + ogród.
+
+1.3. Założenia architektoniczne
+
+  - Budynek:      2 kondygnacje nadziemne, niepodpiwniczony
+  - Mieszkania:   6 na parterze, 6 na piętrze (12 sztuk)
+  - Mieszkania:   ok. 55-65 m² każde
+  - Układ:        2 pokoje + kuchnia (lub aneks) + łazienka + przedpokój
+  - PU całkowita: ok. 700-800 m²
+  - Ogród:        wspólny rekreacyjny min. 300 m² (część wspólna)
+  - Parking:      min. 12 miejsc postojowych (1/mieszkanie)
+  - Ogrodzenie:   siatka na słupkach stalowych
+  - Technologia:  tradycyjna murowana z gazobetonu SOLBET
+
+1.4. Warianty wykończenia
+
+Projekt przewiduje dwa podstawowe warianty:
+
+  WARIANT A — Stan surowy zamknięty:
+  - Ściany nośne i działowe
+  - Stropy
+  - Dach (konstrukcja + pokrycie)
+  - Stolarka okienna i drzwiowa zewnętrzna
+  - Tynki zewnętrzne (docieplenie)
+  - Instalacje wod-kan w stanie surowym (piony)
+  - Brak wykończenia wnętrz
+  - Koszt: ok. 1.100.000-1.300.000 zł za 12 mieszkań
+
+  WARIANT B — Pod klucz (ekonomiczny):
+  - Wszystko jak w Wariancie A +
+  - Tynki wewnętrzne gipsowe
+  - Wylewki i panele podłogowe
+  - Instalacje wod-kan (armatura, WC, umywalki, prysznice/wanny)
+  - Instalacja CO (piec gazowy + grzejniki)
+  - Instalacja elektryczna (gniazdka, włączniki, oświetlenie)
+  - Łazienki wykończone w standardzie ekonomicznym
+  - Malowanie ścian
+  - Koszt: ok. 2.200.000-2.600.000 zł za 12 mieszkań
+
+1.5. Założenia cenowe i walutowe
+
+Wszystkie ceny podane w niniejszym dokumencie są wyrażone w złotych
+polskich (PLN), w cenach brutto (z VAT 8% lub 23% w zależności od
+materiału/usługi — tam gdzie to możliwe, podano ceny brutto). Dane
+cenowe pochodzą z kwartału I/II 2026 i oparte są na cennikach hurtowni
+działających na terenie województwa śląskiego.
+
+1.6. Alternatywy technologiczne
+
+W ramach analizy porównawczej w dalszej części dokumentu rozważone
+zostaną następujące alternatywy:
+  - Konstrukcja tradycyjna murowana (gazobeton SOLBET) — wariant bazowy
+  - Konstrukcja szkieletowa drewniana (alternatywa)
+  - Kontenery mieszkalne (alternatywa)
+  - Prefabrykaty betonowe (alternatywa)
+
+
+================================================================================
+2. ANALIZA TECHNOLOGII I MATERIAŁÓW
+================================================================================
+
+2.1. Ściany — gazobeton SOLBET Smart 600
+
+Gazobeton (autoklawizowany beton komórkowy) SOLBET Smart 600 o grubości
+24 cm stanowi podstawowy materiał konstrukcyjny dla ścian nośnych
+i osłonowych. Jest to najtańszy materiał ścienny dostępny na rynku
+polskim, przy zachowaniu dobrych parametrów izolacyjności cieplnej
+(lambda = 0,105 W/mK dla odmiany 350, lub 0,145 W/mK dla 600).
+
+PORÓWNANIE KOSZTÓW ŚCIAN (1 m² ściany, materiał bez robocizny):
+
+  Materia³                     | Gruboœæ | Cena/m² (z³) | Uwagi
+  -----------------------------|---------|--------------|-----------------------
+  Gazobeton SOLBET Smart 600   | 24 cm   | 42 - 49      | NAJTAŃSZY
+  Porotherm 25 P+W             | 25 cm   | 72 - 96      | ~70% droższy
+  Silikaty (bloki wap.-piask.) | 24 cm   | 82 - 148     | ~100% droższe
+  Keramzytobeton (Bloki)       | 24 cm   | 56 - 80      | ~40% droższy
+  Pustaki ceramiczne Porotherm | 25 cm   | 65 - 85      | ~55% droższe
+  Ytong (gazobeton YTONG)      | 24 cm   | 55 - 72      | ~30% droższy
+
+OSZCZĘDNOŚĆ vs ceramika: ok. 40-50%.
+
+Zalety gazobetonu SOLBET:
+  - Niska cena za m² (42-49 zł/m² przy zakupie paletowym)
+  - Dobra izolacyjność cieplna (uciążliwość mostków termicznych mniejsza)
+  - Łatwość obróbki (cięcie piłą ręczną, szlifowanie)
+  - Lekki materiał (ok. 580-620 kg/m³) — mniejsze obciążenie fundamentów
+  - Szybki montaż (klej cienkowarstwowy, wydajność 1 ekipy: 20-30 m²/dzień)
+  - Dobra paroprzepuszczalność
+  - Niepalność (klasa A1)
+
+Wady:
+  - Mniejsza wytrzymałość mechaniczna niż silikaty
+  - Konieczność stosowania kotew chemicznych do ciężkich elementów
+  - Wyższa nasiąkliwość niż ceramika
+
+Rekomendacja: Gazobeton SOLBET Smart 600 24 cm jest optymalnym wyborem
+dla budownictwa ekonomicznego. Dla ścian działowych wewnątrz mieszkań
+zaleca się gazobolit SOLBET 12 cm lub płyty gipsowo-kartonowe na stelażu.
+
+2.2. Klej do gazobetonu
+
+Do montażu bloczków SOLBET stosuje się zaprawę cienkowarstwową (klej)
+w workach 25 kg. Zużycie: ok. 2,3-2,8 kg/m² przy grubości spoiny 1-3 mm.
+Koszt: ok. 0,80 zł/kg (20 zł/worek 25 kg). Łączne zapotrzebowanie na
+650 m² ścian: ok. 1500 kg kleju (60 worków).
+
+Alternatywnie można stosować tradycyjną zaprawę cementową, ale jest to
+droższe (ok. 1,20 zł/kg) i gorsze technicznie (mostki termiczne
+w spoinach).
+
+2.3. Stropy — system Teriva
+
+Strop gęstożebrowy Teriva to najtańsza opcja stropowa dla budynku
+mieszkalnego o rozpiętościach do 6 m.
+
+PORÓWNANIE KOSZTÓW STROPÓW (z robocizną, w zł/m²):
+
+  Typ stropu         | Koszt materia³ | Robocizna | Razem (z³/m²)
+  -------------------|----------------|-----------|---------------
+  Teriva gęstożebrowy| 65-80          | 60-100    | 125-180
+  Filigran           | 90-120         | 70-110    | 160-230
+  Monolityczny       | 120-160        | 90-130    | 210-290
+  Drewniany          | 50-80          | 50-80     | 100-160
+
+Rekomendacja: Teriva jest najkorzystniejsza cenowo. Składa się z:
+  - Belek stalowo-ceramicznych co 60 cm (lub 40 cm)
+  - Pustaków ceramicznych (Typ 18 lub 20)
+  - Nadbetonu B20-B25 grubości min. 30-35 cm
+  - Siatki zbrojeniowej lub prętów #12
+
+Dla budynku 700 m² powierzchni stropu koszt belk+ pustaki: 65 zł/m²,
+beton B25 na nadbeton: ok. 42 m³ x 280 zł = 11.760 zł,
+zbrojenie #12: ok. 2.800 kg x 3,50 zł = 9.800 zł.
+Łączny koszt materiałów stropu: ok. 67.000 zł (ok. 96 zł/m²).
+
+2.4. Fundamenty — ławy fundamentowe
+
+Ławy fundamentowe żelbetowe to najtańsze rozwiązanie dla budynku bez
+podpiwniczenia. Koszt ław (z robocizną): 90-135 zł/mb, podczas gdy
+płyta fundamentowa to koszt 160-235 zł/m².
+
+PORÓWNANIE:
+
+  Typ fundamentu | Koszt jednostkowy | Koszt dla bud. 200 m² | Uwagi
+  ---------------|-------------------|-----------------------|-----------
+  Ławy           | 90-135 zł/mb      | ~18.000-27.000 zł     | TAŃSZE O 40%
+  Płyta          | 160-235 zł/m²     | ~32.000-47.000 zł     | Droższa
+
+Rekomendacja: Ławy fundamentowe żelbetowe z chudym betonem pod spodem
+i ścianami fundamentowymi z bloczków betonowych lub wylewanymi.
+Głębokość posadowienia: min. 1,0 m (strefa przemarzania w Polsce:
+0,8-1,2 m w zależności od regionu, na Śląsku ~1,0 m).
+
+2.5. Dach — blacha trapezowa T-18
+
+Pokrycie dachu blachą trapezową T-18 to najtańsza opcja dachowa.
+Koszt całkowity z montażem: 45-65 zł/m².
+
+PORÓWNANIE KOSZTÓW POKRYCIA DACHU (z montażem):
+
+  Pokrycie           | Koszt/m² (zł) | Trwa³oœæ | Uwagi
+  -------------------|---------------|----------|---------------------
+  Blacha trapezowa   | 45-65         | 30-40 lat| NAJTAŃSZA
+  Blachodachówka     | 50-75         | 30-40 lat| Nieco droższa
+  Papa (dach płaski) | 55-85         | 20-30 lat| Wymaga dachu płaskiego
+  Dachówka ceramiczna| 100-160       | 50-80 lat| ~2x droższa
+  Dachówka betonowa  | 80-130        | 30-50 lat| ~1,5x droższa
+  Gont bitumiczny    | 60-95         | 20-30 lat| Wymaga sklejki/podkładu
+
+OSZCZĘDNOŚĆ: Blacha trapezowa jest tańsza o ok. 50% w porównaniu
+z dachówką ceramiczną i o ok. 30% w porównaniu z dachówką betonową.
+
+Konstrukcja dachu: Drewniana więźba dachowa (krokwie, płatwie, jętki)
+z drewna konstrukcyjnego C24. Zapotrzebowanie na drewno: ok. 20 m³
+dla dachu o powierzchni ok. 350 m². Koszt drewna: ok. 950 zł/m³.
+Koszt blachy T-18: ok. 22 zł/m² (materiał), montaż: ok. 25-43 zł/m².
+
+Rekomendacja: Dach dwuspadowy o kącie nachylenia 15-20° z blachą
+trapezową T-18 dla minimalizacji kosztów. Ewentualnie blachodachówka
+modułowa jako nieco droższa, ale estetyczniejsza alternatywa.
+
+2.6. Okna i drzwi — PCV najtańsze
+
+Okna PCV 5-komorowe z pakietem szybowym 2-szybowym to absolutne minimum
+ekonomiczne.
+
+  Typ stolarki          | Wymiar        | Cena/szt. (zł) | Montaż/szt.
+  ----------------------|---------------|----------------|---------------
+  Okno PCV 5-komorowe   | 120 x 150 cm  | 450 - 650      | 80-150 zł
+  Okno PCV (łazienka)   | 60 x 60 cm    | 200 - 300      | 60-100 zł
+  Drzwi wejściowe stalowe| 90 x 205 cm   | 600 - 1000     | 100-200 zł
+  Drzwi wewnętrzne      | 80 x 200 cm   | 150 - 250      | 80-120 zł
+
+Dla 12 mieszkań (2 okna 1200x1500 + 1 okno 600x600 na mieszkanie):
+  - 42 okna 1200x1500 x 550 zł = 23.100 zł
+  - 12 okien 600x600 x 250 zł = 3.000 zł
+  - 1 drzwi wejściowe stalowe = 800 zł
+  - 36 drzwi wewnętrznych (3/mieszkanie) x 200 zł = 7.200 zł
+
+Uwaga: Montaż okien w gazobetonie wymaga kotew chemicznych lub
+specjalnych łączników do gazobetonu (należy uwzględnić w kosztorysie).
+
+2.7. Izolacja — styropian EPS 70
+
+Styropian EPS 70 to najtańszy materiał izolacyjny spełniający wymagania
+WT 2021 dla budynków mieszkalnych (współczynnik U dla ścian <= 0,20 W/m²K).
+
+PORÓWNANIE IZOLACJI (dla oporu cieplnego R = 4,0 odpowiadającego
+ścianie z dociepleniem 15 cm):
+
+  Materiał           | Koszt/m³ (zł) | Lambda (W/mK) | Koszt/m² (15 cm)
+  -------------------|---------------|---------------|-------------------
+  Styropian EPS 70   | 140-170       | 0,038-0,042   | 21-26
+  Wełna mineralna    | 180-260       | 0,035-0,040   | 27-42
+  Styropian XPS      | 250-350       | 0,034-0,038   | 38-55
+  Płyta PIR          | 350-500       | 0,022-0,026   | 52-75
+
+OSZCZĘDNOŚĆ: Styropian EPS 70 jest tańszy o 30-40% od wełny mineralnej.
+
+Dla 650 m² ścian zewnętrznych: 100 m³ styropianu x 155 zł/m³ = 15.500 zł.
+System ocieplenia (klej, siatka, tynk akrylowy): ok. 18 zł/m² x 650 m²
+= 11.700 zł.
+
+Rekomendacja: Styropian EPS 70 o grubości 15 cm na ścianach zewnętrznych,
+styropian EPS 100 styropian 15 cm na stropie nad ostatnią kondygnacją
+(poddasze nieużytkowe), styropian XPS 5 cm na fundamenty.
+
+2.8. Tynki i wykończenie wnętrz
+
+Standard ekonomiczny zakłada:
+
+  - Tynki gipsowe maszynowe:      28-40 zł/m² (z robocizną)
+    (materiał: 12-15 zł/m², robocizna: 16-25 zł/m²)
+  - Panele laminowane ekonomiczne: 15-25 zł/m² (materiał)
+  - Wylewka samopoziomująca:      12-15 zł/m² (materiał)
+  - Farba biała emulsyjna:        8-12 zł/l
+
+Dla 12 mieszkań:
+  - Tynki: 1.800 m² x 12 zł/m² (mat.) = 21.600 zł
+  - Panele: 550 m² x 20 zł/m² = 11.000 zł
+  - Wylewka: 600 m² x 12 zł/m² = 7.200 zł
+  - Farba: 300 l x 10 zł/l = 3.000 zł
+
+2.9. Instalacje wodno-kanalizacyjne — armatura ekonomiczna
+
+Wyposażenie łazienek w standardzie ekonomicznym:
+
+  Element              | Cena (zł/szt.)
+  ---------------------|----------------
+  WC kompakt (z miską) | 180 - 350
+  Umywalka ceramiczna  | 30 - 60
+  Bateria umywalkowa   | 40 - 80
+  Wanna akrylowa (140) | 250 - 450
+  Kabina prysznicowa   | 300 - 500
+  Zlewozmywak kuchenny | 80 - 150
+  Bateria kuchenna     | 50 - 100
+
+Dla 12 mieszkań: WC 3.000 zł + umywalki 540 zł + baterie 720 zł +
+wanny/kabiny 4.200 zł = 8.460 zł.
+
+Rekomendacja: Zakup hurtowy armatury ekonomicznej z jednego źródła
+(rabat ilościowy 5-10%). Rozważyć armatura z outletów budowlanych
+lub wyprzedaży magazynowych.
+
+2.10. Instalacja CO — piec gazowy kondensacyjny
+
+Dla całego budynku (12 mieszkań) zaleca się jeden piec gazowy
+kondensacyjny z osobnymi licznikami ciepła dla każdego mieszkania.
+
+  Element               | Ilość | Cena/szt. | Razem
+  -----------------------|-------|-----------|-----------
+  Piec gazowy kondensacyjny| 1   | 3.500 zł  | 3.500 zł
+  Grzejniki żeliwne      | 36    | 120 zł    | 4.320 zł
+  Zawory termostatyczne  | 36    | 25 zł     | 900 zł
+  Rury CO (PEX)          | 300 m | 5 zł/m    | 1.500 zł
+  Rozdzielacz CO         | 1     | 800 zł    | 800 zł
+  Komin systemowy       | 1     | 2.500 zł  | 2.500 zł
+  -----------------------|-------|-----------|-----------
+  RAZEM CO                                   | 13.520 zł
+
+Rekomendacja: Gaz kondensacyjny (np. Immergas Victrix, De Dietrich,
+Vaillant, Termet — modele ekonomiczne) jest najkorzystniejszy przy
+kosztach instalacji. Alternatywy opisano w Rozdziale 6.
+
+2.11. Instalacja elektryczna — standard podstawowy
+
+Standard ekonomiczny: kable YDY w tynku, puszki instalacyjne,
+gniazdka pojedyncze/podwójne najtańsze.
+
+  Element                | Ilość       | Cena/szt. | Razem
+  -----------------------|-------------|-----------|-----------
+  Kable YDY 3x1,5 mm²   | 500 m       | 1,80 zł/m | 900 zł
+  Kable YDY 3x2,5 mm²   | 300 m       | 2,50 zł/m | 750 zł
+  Gniazdka poj. (16A)   | 180 szt.    | 5 zł      | 900 zł
+  Wyłączniki (światło)  | 60 szt.     | 5 zł      | 300 zł
+  Rozdzielnica główna   | 1 szt.      | 80 zł     | 80 zł
+  Rozdzielnice mieszkaniowe| 12 szt. | 40 zł     | 480 zł
+  Oprawy LED sufitowe   | 48 szt.     | 15 zł     | 720 zł
+  -----------------------|-------------|-----------|-----------
+  RAZEM                                           | 4.130 zł
+
+Uwaga: Koszt instalacji elektrycznej (robocizna) jest wyceniany
+odrębnie w kosztach robocizny.
+
+
+================================================================================
+3. SZCZEGÓŁOWY KOSZTORYS MATERIAŁOWY
+================================================================================
+
+Poniższa tabela przedstawia szczegółowe zestawienie kosztów materiałów
+dla budynku 12 mieszkań w technologii tradycyjnej murowanej z gazobetonu
+SOLBET, w wariancie pod klucz (wykonczenie ekonomiczne).
+
+Wszystkie ceny są cenami materiałów netto (bez robocizny, chyba że
+zaznaczono inaczej). Ceny zakupu przyjęto na podstawie cenników
+hurtowni śląskich z I/II kwartału 2026 roku.
+
+| Lp. | Kategoria                            | Jednostka | Ilo³æ   | Cena jedn. | Wartoœæ     |
+|-----|--------------------------------------|-----------|---------|------------|-------------|
+|   1 | Gazobeton SOLBET Smart 600 24 cm    | m²        |     650 |   46 z³    | 29.900 z³   |
+|   2 | Klej do gazobetonu (cienkowarstw.)  | kg        |   1.500 |  0,80 z³   |  1.200 z³   |
+|   3 | Strop Teriva (belki + pustaki)      | m²        |     700 |   65 z³    | 45.500 z³   |
+|   4 | Beton B25 na nadbeton stropu        | m³        |      42 |  280 z³    | 11.760 z³   |
+|   5 | Zbrojenie stropu (prêt #12)         | kg        |   2.800 |  3,50 z³   |  9.800 z³   |
+|   6 | Drewno konstrukcyjne (wiêŸba C24)   | m³        |      20 |  950 z³    | 19.000 z³   |
+|   7 | Blacha trapezowa T-18 0,55 mm       | m²        |     350 |   22 z³    |  7.700 z³   |
+|   8 | Okna PCV 5-komorowe 1200x1500       | szt.      |      42 |  550 z³    | 23.100 z³   |
+|   9 | Okna PCV 5-komorowe 600x600         | szt.      |      12 |  250 z³    |  3.000 z³   |
+|  10 | Drzwi wejœciowe stalowe             | szt.      |       1 |  800 z³    |    800 z³   |
+|  11 | Drzwi wewnêtrzne (sklejka/laminat)  | szt.      |      36 |  200 z³    |  7.200 z³   |
+|  12 | Styropian EPS 70 15 cm              | m³        |     100 |  155 z³    | 15.500 z³   |
+|  13 | Klej + siatka + tynk akrylowy       | m²        |     650 |   18 z³    | 11.700 z³   |
+|  14 | Cement CEM I 42,5 (worek)           | t         |      15 |  550 z³    |  8.250 z³   |
+|  15 | Piasek budowlany                    | t         |      60 |   25 z³    |  1.500 z³   |
+|  16 | Stal zbrojeniowa (fundamenty) #12   | kg        |   1.500 |  3,50 z³   |  5.250 z³   |
+|  17 | Rury PVC kanalizacyjne fi 110/75/50 | mb        |     200 |   10 z³    |  2.000 z³   |
+|  18 | Rury PEX wodne (16/20 mm)           | mb        |     300 |    3 z³    |    900 z³   |
+|  19 | Piec gazowy kondensacyjny (budynek) | szt.      |       1 | 3.500 z³   |  3.500 z³   |
+|  20 | Grzejniki ¿eliwne (cz³onowe)        | szt.      |      36 |  120 z³    |  4.320 z³   |
+|  21 | Kable elektryczne YDY 3x1,5/2,5     | mb        |     800 |  2,50 z³   |  2.000 z³   |
+|  22 | Gniazdka / wy³¹czniki (podwójne)    | szt.      |     240 |    5 z³    |  1.200 z³   |
+|  23 | Rozdzielnica g³ówna z wyposa¿eniem  | szt.      |       1 |   80 z³    |     80 z³   |
+|  24 | WC kompakt (miska + spłuczka)       | szt.      |      12 |  250 z³    |  3.000 z³   |
+|  25 | Umywalka ceramiczna 60 cm           | szt.      |      12 |   45 z³    |    540 z³   |
+|  26 | Bateria umywalkowa chromowana       | szt.      |      12 |   60 z³    |    720 z³   |
+|  27 | Wanna akrylowa 140 cm / kabina prysz.| szt.     |      12 |  350 z³    |  4.200 z³   |
+|  28 | Panele laminowane ekonomiczne (kl.31)| m²       |     550 |   20 z³    | 11.000 z³   |
+|  29 | Wylewka samopoziomuj¹ca (cementowa) | m²        |     600 |   12 z³    |  7.200 z³   |
+|  30 | Tynk gipsowy maszynowy (+gips)      | m²        |   1.800 |   12 z³    | 21.600 z³   |
+|  31 | Farba bia³a emulsyjna (do wnêtrz)   | l         |     300 |   10 z³    |  3.000 z³   |
+|  32 | Ogródzenie siatka (s³upki + siatka) | mb        |     200 |   55 z³    | 11.000 z³   |
+|  33 | Kostka brukowa (parking + chodniki) | m²        |     200 |   35 z³    |  7.000 z³   |
+|  34 | Zieleñ + nasadzenia (trawa, krzewy) | kpl       |       1 | 10.000 z³  | 10.000 z³   |
+|-----|--------------------------------------|-----------|---------|------------|-------------|
+|     | RAZEM MATERIA£Y (pod klucz, ekonomiczne)       |        |         |    ~315.220 z³ |
+|     | Zaokr¹glenie + drobne materia³y (5%)          |        |         |    ~15.000 z³  |
+|     | **TOTAL MATERIA£Y**                        |        |         | **~330.000 z³**|
+
+UWAGA: Powyższy kosztorys nie uwzględnia:
+- Kosztów robocizny (wycenione w Rozdziale 4)
+- Kosztów dokumentacji projektowej
+- Kosztów pozwoleñ i opłat
+- Kosztów przyłączenia mediów
+- Kosztów nadzoru budowlanego
+- Ub'ezpieczenia budowy
+- Rezerwy na nieprzewidziane wydatki
+
+Szacowana cena materia³ów dla wariantu stan surowy zamkniÊty
+(pozycje 1-17 w tabeli powyżej, plus powyższe wyłączenia)
+wynosi okolo 180.000-210.000 z³.
+
+3.1. Uwagi do kosztorysu
+
+  - Ceny jednostkowe mogą się zmieniać w zależności od sezonu
+    (sezon budowlany IV-IX: ceny wyższe o 5-15%)
+  - Przy zakupach hurtowych dla całego projektu (wartość >100.000 zł)
+    należy negocjować rabat w wysokości 5-15% od cen katalogowych
+  - Koszt transportu materiałów na terenie woj. śląskiego
+    (do 50 km od hurtowni) wynosi ok. 200-500 zł/dostawę
+  - W przypadku zakupu z odbiorem własnym możliwe oszczędności rzędu
+    5-10% na kosztach logistyki
+
+
+================================================================================
+4. KOSZTY ROBOCIZNY NA ŚLĄSKU
+================================================================================
+
+4.1. Stawki rynkowe dla województwa śląskiego (I/2026)
+
+Poniższe stawki są średnimi stawkami rynkowymi dla ekip budowlanych
+działających na terenie GOP. Stawki dotyczą robocizny "pod klucz"
+przy standardzie ekonomicznym.
+
+  Etap budowy                 | Zakres ceny/m² PU  | Koszt dla 750 m²
+  ----------------------------|--------------------|--------------------
+  Stan surowy zamknięty       | 350 - 450 zł/m²    | 262.500 - 337.500 zł
+  Wykończenie (tynki+podłogi) | 200 - 300 zł/m²    | 150.000 - 225.000 zł
+  Instalacje (wod-kan+CO+elek)| 50 - 80 zł/m²      | 37.500 - 60.000 zł
+  ----------------------------|--------------------|--------------------
+  RAZEM robocizna             | 600 - 830 zł/m²    | 450.000 - 622.500 zł
+
+Średnia wartość do kalkulacji: ~550.000-650.000 zł.
+
+4.2. Rozbicie na etapy
+
+Wyszczególnienie robocizny w podziale na branże:
+
+  Branża                     | Szacowany koszt    | Uwagi
+  ----------------------------|--------------------|--------------------
+  Stan surowy (stan 0 + mury)| ~200.000-260.000   | 3-4 miesiące
+  Dach + elewacja            | ~60.000-80.000     | 1-2 miesiące
+  Stolarka (okna/drzwi)      | ~15.000-25.000     | 1-2 tygodnie
+  Tynki + wylewki            | ~80.000-120.000    | 1-1,5 miesiąca
+  Podłogi (panele)           | ~30.000-45.000     | 2-3 tygodnie
+  Instalacje wod-kan         | ~25.000-40.000     | 3-4 tygodnie
+  Instalacja CO/gaz          | ~20.000-30.000     | 2-3 tygodnie
+  Instalacje elektryczne     | ~25.000-35.000     | 3-4 tygodnie
+  Wykończenie łazienek       | ~30.000-45.000     | 3-4 tygodnie
+  Malowanie                  | ~15.000-25.000     | 1-2 tygodnie
+  Zagospodarowanie terenu    | ~20.000-30.000     | 2-3 tygodnie
+  ----------------------------|--------------------|--------------------
+  RAZEM                      | ~520.000-735.000   | ~12-14 miesięcy
+
+4.3. Opcja oszczędności — system gospodarczy
+
+Zastosowanie systemu gospodarczego (inwestor pełni funkcję kierownika
+budowy, zatrudnia bezpośrednio podwykonawców):
+
+  - Niższe stawki o 15-25% w porównaniu z generalnym wykonawcą
+  - Brak marży generalnego wykonawcy (8-15%)
+  - Ryzyko: konieczność posiadania wiedzy budowlanej i czasu
+  - Szacowany koszt: 300-400 zł/m² PU zamiast 600-830 zł/m²
+  - Łącznie dla 750 m²: ~225.000-300.000 zł
+  - OSZCZĘDNOŚĆ: ~250.000-350.000 zł
+
+4.4. Stawki za roboczogodzinę na Śląsku
+
+  Zawód                  | Stawka netto (zł/rbh) | Stawka brutto
+  ------------------------|------------------------|---------------
+  Murarz/tynkarz         | 25 - 40               | 30 - 49
+  Cieśla/dekarz          | 30 - 45               | 37 - 55
+  Hydraulik              | 35 - 55               | 43 - 67
+  Elektryk               | 35 - 55               | 43 - 67
+  Monter podłóg          | 25 - 40               | 30 - 49
+  Malarz                 | 20 - 35               | 24 - 43
+  Operator sprzętu       | 30 - 50               | 37 - 61
+  Pracownik budowlany    | 18 - 28               | 22 - 35
+
+Uwaga: Stawki godzinowe dotyczą umów o dzieło/zlecenie. Dla umów
+o pracę koszt pracodawcy jest o ok. 20% wyższy (składki ZUS).
+
+
+================================================================================
+5. KOSZT CAŁKOWITY INWESTYCJI
+================================================================================
+
+5.1. Zestawienie wszystkich kosztów (wariant pod klucz, ekonomiczny)
+
+  Lp. | Kategoria kosztu                     | Szacunkowy koszt (zł)
+  -----|--------------------------------------|-----------------------
+   1   | Materiały budowlane                  | ~320.000 - 350.000
+   2   | Robocizna                            | ~450.000 - 650.000
+   3   | Dokumentacja projektowa              | ~30.000 - 50.000
+   4   | Pozwolenia i opłaty administracyjne  | ~15.000 - 25.000
+   5   | Przyłącza mediów (woda, gaz, prąd, kanaliza) | ~30.000 - 60.000
+   6   | Nadzór/inspektor nadzoru/kierownik   | ~40.000 - 60.000
+   7   | Ubezpieczenie budowy (CAR + OC)      | ~25.000 - 40.000
+   8   | Nieprzewidziane wydatki (10% rezerwa)| ~100.000 - 120.000
+  -----|--------------------------------------|-----------------------
+       | RAZEM (wariant B — pod klucz)        | ~1.010.000 - 1.355.000
+       | (bez rezerwy i ziemi)               |
+       | RAZEM (z rezerwą)                   | ~1.110.000 - 1.475.000
+       | RAZEM ZAOKRĄGLONY                  | ~1.100.000 - 1.500.000
+  
+  Koszt zakupu działki pod budowę: nieujęty w powyższym zestawieniu,
+  szacowany odrębnie na 200.000-500.000 zł w zależności od lokalizacji.
+
+5.2. Zestawienie dla wariantu A (stan surowy zamknięty)
+
+  Materiały (stan surowy):                                     ~180.000 - 210.000
+  Robocizna (stan surowy):                                     ~260.000 - 340.000
+  Dokumentacja + pozwolenia:                                    ~45.000 - 75.000
+  Przyłącza mediów:                                             ~30.000 - 60.000
+  Nadzór + ubezpieczenie:                                       ~65.000 - 100.000
+  Nieprzewidziane (10%):                                        ~58.000 - 78.000
+  -------------------------------------------------------------|-----------------------
+  RAZEM (wariant A — stan surowy zamknięty):                  ~640.000 - 860.000
+  RAZEM ZAOKRĄGLONY:                                          ~1.100.000 - 1.300.000
+
+  UWAGA: Wariant A zakłada stan surowy z instalacjami w stanie
+  surowym (piony doprowadzone, brak armatury, tynków, podłóg).
+  To wariant minimalny, który może być uzupełniany przez nabywców.
+
+5.3. Koszt na jedno mieszkanie
+
+  Wariant A (stan surowy):
+    ~1.100.000 / 12 = ~92.000 zł/mieszkanie (minimum)
+    ~1.300.000 / 12 = ~108.000 zł/mieszkanie (maksimum)
+    **Średnio: ~100.000 zł/mieszkanie**
+
+  Wariant B (pod klucz, ekonomiczny):
+    ~2.200.000 / 12 = ~183.000 zł/mieszkanie (minimum)
+    ~2.600.000 / 12 = ~217.000 zł/mieszkanie (maksimum)
+    **Średnio: ~200.000 zł/mieszkanie**
+
+5.4. Koszt na m² powierzchni użytkowej
+
+  Wariant A (stan surowy):  ~92.000 zł / 60 m² = ~1.530 zł/m²
+                            ~108.000 / 60 m² = ~1.800 zł/m²
+  Wariant B (pod klucz):    ~183.000 / 60 m² = ~3.050 zł/m²
+                            ~217.000 / 60 m² = ~3.617 zł/m²
+
+5.5. Porównanie z cenami rynkowymi na Śląsku
+
+  Lokalizacja           | Cena/m² (nowe mieszkanie, rynek wtórny)
+  -----------------------|----------------------------------------
+  Katowice (centrum)    | 8.000 - 11.000 zł/m²
+  Katowice (obrzeża)    | 6.500 - 8.500 zł/m²
+  Gliwice               | 6.000 - 8.000 zł/m²
+  Zabrze                | 4.500 - 6.500 zł/m²
+  Bytom                 | 3.500 - 5.500 zł/m²
+  Ruda Śląska           | 4.000 - 5.500 zł/m²
+  Sosnowiec             | 4.500 - 6.000 zł/m²
+  Tychy                 | 5.500 - 7.500 zł/m²
+
+Przy cenie wykończenia ~3.500 zł/m² projekt jest konkurencyjny cenowo
+nawet w najtańszych lokalizacjach śląskich, gdzie można sprzedać
+mieszkanie za 4.500-6.000 zł/m² przy marży 15-30%.
+
+
+================================================================================
+6. OPCJE OGRZEWANIA
+================================================================================
+
+6.1. Opcja 1: Gaz kondensacyjny (REKOMENDOWANA)
+
+  Typ instalacji:      Centralne ogrzewanie z kotłem gazowym
+                       kondensacyjnym (1 kocioł na budynek)
+  Moc kotła:           60-100 kW (dla 12 mieszkań)
+  Koszt instalacji:    ~40.000-50.000 zł (cały budynek)
+                       w tym: kocioł, komin systemowy, rozdzielacz,
+                       rury CO, grzejniki, zawory termostatyczne
+  Koszt mieszkania:    ~3.300-4.200 zł/mieszkanie
+  Koszt eksploatacji:  ~400-600 zł/miesiąc/mieszkanie (sezon grzewczy)
+  Koszt roczny:        ~4.800-8.000 zł/rok/mieszkanie (CO + CWU)
+  Sprawność:           95-108% (w zależności od temperatury powrotu)
+
+  ZALETY:
+  - Najniższy CAPEX (koszt inwestycyjny) ze wszystkich opcji
+  - Szybki montaż (2-3 tygodnie dla całego budynku)
+  - Powszechna dostępność gazu na Śląsku (Górnośląski Okręg Przemysłowy)
+  - Niskie koszty serwisu (przegląd raz w roku, ~300-500 zł)
+  - Dobrze znana technologia — łatwo o wykonawców
+
+  WADY:
+  - Koszt eksploatacji wyższy niż pompa ciepła czy pellet
+  - Wymaga przyłącza gazowego (dodatkowy koszt na Śląsku:
+    ok. 5.000-12.000 zł za przyłącze)
+  - Rosnące ceny gazu (~+10-15% r/r w ostatnich latach)
+  - Emisja CO₂ (coraz wyższe opłaty za emisję)
+
+6.2. Opcja 2: Kocioł na pellet
+
+  Typ instalacji:      Centralne ogrzewanie z kotłem na pellet
+                       (1 kocioł na budynek, ewentualnie osobne
+                       kotły dla każdego mieszkania)
+  Koszt instalacji:    ~35.000-45.000 zł (1 kocioł na budynek)
+                       lub ~7.000-10.000 zł/mieszkanie (osobne)
+  Koszt eksploatacji:  ~300-500 zł/miesiąc/mieszkanie (sezon grzewczy)
+  Koszt roczny:        ~3.600-6.000 zł/rok/mieszkanie
+  Sprawność:           85-92%
+
+  ZALETY:
+  - Tańszy w eksploatacji od gazu o 20-30%
+  - Niezależność od sieci gazowej
+  - Pellet jest paliwem lokalnym (Polska — duży producent)
+  - Dotacje/ulgi (możliwość uzyskania dofinansowania z Czystego
+    Powietrza lub programów gminnych)
+
+  WADY:
+  - Konieczność składowania pelletu (potrzebna sucha przestrzeń
+    ~5-10 m² na budynek)
+  - Konieczność obsługi (zasypywanie, czyszczenie popiołu)
+  - Automatyka niższej jakości w niższym segmencie cenowym
+  - Hałas podajnika ślimakowego
+  - Wibracje przenoszone na konstrukcję budynku
+
+6.3. Opcja 3: Pompa ciepła powietrze-woda
+
+  Typ instalacji:      Pompa ciepła powietrze-woda z zasobnikiem CWU
+                       (1 duża pompa na budynek lub mniejsze
+                       jednostki na mieszkania)
+  Koszt instalacji:    ~80.000-120.000 zł (1 duża pompa na budynek)
+                       lub ~18.000-25.000 zł/mieszkanie (Split)
+  Koszt eksploatacji:  ~200-350 zł/miesiąc/mieszkanie (sezon grzewczy)
+  Koszt roczny:        ~2.400-4.500 zł/rok/mieszkanie
+  COP:                 3,0-4,5 (w zależności od temperatury zewn.)
+
+  ZALETY:
+  - Najniższy koszt eksploatacji (o 40-50% niższy niż gaz)
+  - Ekologiczne — brak emisji CO₂ na miejscu
+  - Możliwość chłodzenia latem (niektóre modele)
+  - Dofinansowanie (dotacje gminne, program Mój Prąd)
+  - Rosnąca dostępność serwisu na Śląsku
+
+  WADY:
+  - WYSOKI CAPEX — dwukrotnie droższa instalacja niż gaz
+  - Niższa efektywność przy skrajnych mrozach (COP spada do 2,0-2,5)
+  - Konieczność wymiany jednostki zewnętrznej po 10-15 latach
+  - Hałas jednostki zewnętrznej (ok. 50-65 dB)
+  - Większa awaryjność niż kocioł gazowy
+
+6.4. Opcja 4: Ogrzewanie elektryczne + fotowoltaika
+
+  Typ instalacji:      Maty grzewcze/grzejniki elektryczne
+                       + fotowoltaika na dachu (30-50 kWp)
+  Koszt instalacji:    ~30.000-40.000 zł (instalacja grzewcza)
+                       + ~60.000-90.000 zł (fotowoltaika 40 kWp)
+                       = ~90.000-130.000 zł (łącznie)
+  Koszt eksploatacji:  ~200-400 zł/miesiąc/mieszkanie (przy
+                       optymalnym doborze PV i magazynu energii)
+  Koszt roczny:        ~2.400-5.000 zł/rok/mieszkanie
+
+  ZALETY:
+  - Brak kotła, komina, paliwa stałego
+  - Najprostsza instalacja
+  - Fotowoltaika obniża koszt energii
+  - Handel nadwyżkami (net-billing)
+
+  WADY:
+  - Wysoki koszt fotowoltaiki dla 12 mieszkań
+  - Konieczność magazynu energii (dodatkowe ~20.000-40.000 zł)
+  - Ograniczona powierzchnia dachu (przy 350 m² dachu możliwe
+    ~40-50 kWp, teoretycznie wystarczy)
+  - W okresie zimowym PV produkuje mało — wysoki rachunek
+
+6.5. Rekomendacja
+
+  Dla tanich mieszkań w standardzie ekonomicznym zaleca się
+  OPCJĘ 1: GAZ KONDENSACYJNY, z następujących powodów:
+    - Najniższy CAPEX (40.000-50.000 zł na cały budynek)
+    - Szybki zwrot inwestycji
+    - Dostępność gazu na Śląsku (gęsta sieć gazowa)
+    - Niższe ryzyko techniczne niż pellet czy pompa ciepła
+    - Łatwość serwisu i powszechna znajomość technologii
+
+  Jeżeli inwestor dysponuje większym budżetem i chce obniżyć koszty
+  eksploatacji dla mieszkańców, opcja 3 (pompa ciepła) jest lepszym
+  wyborem długoterminowym, ale w segmencie ekonomicznym priorytetem
+  jest niski koszt budowy.
+
+
+================================================================================
+7. LOGIKA INSTALACYJNA (KANBUD)
+================================================================================
+
+7.1. Instalacja wodno-kanalizacyjna
+
+  Zasada: Rozprowadzenie poziome w posadzkach (w warstwie
+  podkładowej), piony w szachtach instalacyjnych.
+
+  SZACHTY INSTALACYJNE:
+  - 2 szachty instalacyjne na budynek (po 1 na każdą stronę)
+  - Wymiary: min. 60 x 80 cm (dostęp rewizyjny z każdego piętra)
+  - W szachtach: piony wodne PEX, piony kanalizacyjne PVC,
+    piony CO, ewentualnie piony wentylacyjne
+  - Liczniki wody: indywidualne dla każdego mieszkania
+    (w szachtach, z możliwością zdalnego odczytu)
+
+  ROZPROWADZENIE WODY:
+  - Rury PEX 16x2,0 mm (woda zimna) i 20x2,0 mm (woda ciepła)
+  - PEX zamiast miedzi: tańszy o ok. 60% (3 zł/m vs 8-12 zł/m)
+  - Rury w peszlu w posadzce (możliwość wymiany)
+  - Rozdzielacze wody w każdym mieszkaniu (w szafce w łazience)
+
+  KANALIZACJA:
+  - Piony PVC fi 110 mm w szachtach
+  - Poziomy pod posadzką parteru (w gruncie)
+  - Odpowietrzenie pionów — rury wywiewne nad dach
+  - Podejścia do przyborów: fi 50/40 mm w bruzdach ściennych
+  - Podłączenie do kanalizacji miejskiej (preferowane) lub
+    przydomowej oczyszczalni (gdy brak sieci)
+
+7.2. Instalacja elektryczna
+
+  WLZ (Wewnętrzna Linia Zasilająca):
+  - Kabel YAKY 4x35 mm² z przyłącza do rozdzielnicy głównej
+  - Rozdzielnica główna na parterze w zamykanej wnęce
+  - 12 liczników energii elektrycznej (1/mieszkanie) w rozdzielnicy
+    głównej lub osobnej wnęce licznikowej
+
+  ROZPROWADZENIE:
+  - Kable YDY 3x1,5 mm² (oświetlenie) i 3x2,5 mm² (gniazdka)
+  - Kable w tynku (w bruzdach pod tynki gipsowe)
+  - Puszki instalacyjne głębokość 60 mm
+  - Osobna rozdzielnica w każdym mieszkaniu (4-6 modułów)
+  - Wyłączniki nadprądowe S301 i różnicowoprądowe P302
+
+  STANDARD WYPOSAŻENIA MIESZKANIA:
+  - 2 obwody oświetlenia (pokój + kuchnia/korytarz)
+  - 2-3 obwody gniazd (pokój, kuchnia, łazienka)
+  - 1 obwód kuchenki (3x2,5 mm² + osobowy bezpiecznik)
+  - 1 obwód pralki/zmywarki
+  - 6-8 gniazdek na mieszkanie (minimum)
+  - Oświetlenie LED (oprawy LED sufitowe w standardzie)
+
+  ZABEZPIECZENIA:
+  - RCD (wyłącznik różnicowoprądowy) 30 mA na każde mieszkanie
+  - Nadprądowe B16 dla gniazd, B10 dla oświetlenia
+  - Ogranicznik przepięć (SPD) w rozdzielnicy głównej
+
+7.3. Instalacja gazowa i CO
+
+  GAZ:
+  - Kurek główny gazu na zewnątrz budynku (szafka gazowa)
+  - Rury stalowe lub miedziane do kotłowni (na parterze)
+  - Kotłownia: pomieszczenie wydzielone o pow. min. 8 m²
+    z wentylacją nawiewno-wywiewną
+  - Dla 12 mieszkań: kocioł o mocy 60-100 kW
+
+  CO:
+  - Rozdzielacz CO na parterze (w kotłowni)
+  - 2 piony CO w szachtach instalacyjnych (lewa/prawa strona)
+  - Rury PEX/Al/PEX (np. Uponor, KAN) lub stalowe
+  - Grzejniki żeliwne członowe z zaworami termostatycznymi
+  - 3 grzejniki na mieszkanie (pokój + kuchnia + łazienka)
+  - Liczniki ciepła: indywidualne dla każdego mieszkania
+    (na pionach w szachtach, z możliwością zdalnego odczytu)
+
+  KOMIN:
+  - System kominowy stalowy (np. ICS, Spiro) dwuścienny
+  - Przejście przez dach z obróbką blacharską
+  - Wysokość min. 1 m nad kalenicą dachu
+  - Osobny przewód dla kotła (spaliny) + nawiew powietrza
+
+7.4. Wentylacja
+
+  Wariant podstawowy: GRAWITACYJNA (najtańsza)
+
+  Zasada:
+  - Kanały wentylacyjne z pustaków wentylacyjnych
+    (np. LUBAW, Prefabet) w ścianach działowych
+  - Nawiew: nawiewniki okienne (w oknach PCV) lub kratki
+    nawiewne w ścianach zewnętrznych
+  - Wywiew: kratki wentylacyjne w łazience, kuchni, WC
+  - Kanały wywiewne wyprowadzone ponad dach
+  - Wymagany ciąg kominowy: min. 10 Pa
+
+  Koszt instalacji grawitacyjnej: ~5.000-8.000 zł (cały budynek)
+
+  Wariant opcjonalny: REKUPERACJA (dla oszczędności energii)
+
+  Zasada:
+  - Centrala wentylacyjna z odzyskiem ciepła (rekuperatorem)
+  - Kanały rozprowadzające w stropie podwieszanym lub
+    w warstwie podkładowej stropu
+  - Nawiew do pokojów, wywiew z łazienek/kuchni
+  - Sprawność odzysku: 80-90%
+
+  Koszt instalacji rekuperacji: ~40.000-70.000 zł (cały budynek)
+  + wyższy koszt stropu (konieczność kanałów)
+
+  Rekomendacja: W segmencie ekonomicznym — wentylacja grawitacyjna.
+  Rekuperacja może być opcją podnoszącą standard i obniżającą koszty
+  eksploatacji, ale zwiększa CAPEX o ok. 40.000-70.000 zł.
+
+7.5. Kanalizacja deszczowa
+
+  Zasada:
+  - Rury PVC fi 100-160 mm od rynien dachowych
+  - Odprowadzenie do studni chłonnej (na działce) lub
+    podłączenie do kanalizacji deszczowej miejskiej
+  - Studnia chłonna: prefabrykowana betonowa (fi 1,0 m,
+    głębokość 2-3 m) lub rozsączenie w gruncie
+  - Opcjonalnie: zbiornik retencyjny na deszczówkę
+    (do podlewania ogrodu, oszczędność wody)
+
+  Koszt: ~5.000-15.000 zł w zależności od opcji.
+
+
+================================================================================
+8. HURTOWNIE I DOSTAWCY NA ŚLĄSKU
+================================================================================
+
+8.1. Materiały budowlane ogólne
+
+  Hurtownia/Lokalizacja          | Specjalizacja               | Uwagi
+  -------------------------------|-----------------------------|-------------
+  PSB Profi Katowice             | Materiały budowlane ogólne  | Rabaty dla firm
+  PSB Profi Gliwice              | Materiały budowlane ogólne  | 5-15% upust
+  PSB Profi Bytom                | Materiały budowlane ogólne  | 5-15% upust
+  PSB Profi Rybnik               | Materiały budowlane ogólne  | 5-15% upust
+  Bricoman Sosnowiec             | Dyskont budowlany           | Najniższe ceny
+  Bricoman Gliwice               | Dyskont budowlany           | Najniższe ceny
+  Bricoman Tychy                 | Dyskont budowlany           | Najniższe ceny
+  Merkury Market Katowice        | Materiały budowlane         | Promocje hurtowe
+  Merkury Market Bielsko-Biała   | Materiały budowlane         | Promocje hurtowe
+  Castorama Katowice (Francuska) | Sieć handlowa               | Ostatnia szansa
+  Obi Katowice/Gliwice           | Sieć handlowa               | Dla mniejszych ilości
+
+8.2. Dostawcy specjalistyczni
+
+  Dostawca/Lokalizacja           | Specjalizacja               | Uwagi
+  -------------------------------|-----------------------------|-------------
+  SOLBET dystrybucja             | Gazobeton                   | Fabryka Ożarów/Radom
+  (transport na Śląsk)           |                             | Transport ~15-20 zł/m²
+  Stalprofil Dąbrowa Górnicza    | Stal zbrojeniowa            | Ceny hurtowe stali
+  Huta Pokój Ruda Śląska         | Stal zbrojeniowa            | Dla budownictwa
+  Huta Katowice (Dąbrowa Górn.)  | Stal zbrojeniowa            | Duże ilości
+  Instal-Konsorcjum Katowice     | Instalacje wod-kan, CO      | Rabat 5-10%
+  TIM Kolbuszowa (dystr. Śląsk)  | Materiały elektryczne       | Wysyłka 24h
+  Eltron Katowice                | Materiały elektryczne       | Dla firm
+  Elektroskandia Katowice        | Materiały elektryczne       | Profesjonalna
+  KAN (Uponor) dystrybucja       | Rury PEX, CO               | Systemy instalacyjne
+  Termet (Złotoryja/dystrybucja) | Kotły gazowe, grzejniki    | Polski producent
+
+8.3. Materiały z odzysku i outlet
+
+  Punkt sprzedaży                | Lokalizacja                 | Uwagi
+  -------------------------------|-----------------------------|-------------
+  Outlet Budowlany Tychy         | Materiały z wyprzedaży      | Do 50% taniej
+  Odzysk Budowlany Dąbrowa Górn. | Materiały powystawowe       | Okna, drzwi, armatura
+  Giełda Budowlana Sosnowiec     | Używane materiały           | Okazje, negocjacje
+  Grupy OLASH (Gliwice, Katowice)| Przedmioty komisionowe      | Stolarstwo, okna
+  Klocki.pl Magazyn Katowice     | Materiały po likwidacjach   | Często okna PCV
+
+  UWAGA: Zakupy z odzysku wymagają:
+  - Bieżącego monitorowania ofert (codziennie)
+  - Możliwości szybkiego transportu
+  - Weryfikacji jakości materiałów
+  - Oszczędności rzędu 30-60% w stosunku do nowych materiałów
+
+8.4. Logistyka i transport
+
+  - Transport własny (najem busa/częściowy): ok. 200-400 zł/dzień
+  - Transport zlecony (firma transportowa): ok. 1,50-3,00 zł/km
+  - Wynajem wózka widłowego: ok. 150-250 zł/dzień
+  - Dźwig budowlany (HDS): ok. 300-500 zł za rozładunek
+  - Magazynowanie: ok. 10-20 zł/m²/miesiąc (hala magazynowa)
+
+
+================================================================================
+9. ALTERNATYWNE TANIE BUDOWNICTWO
+================================================================================
+
+9.1. Konstrukcja szkieletowa drewniana
+
+  Technologia:       Lekki szkielet drewniany (LSD) z drewna KVH C24,
+                     wypełniony wełną mineralną lub styropianem,
+                     wykończony płytami OSB/GK od wewnątrz
+  Koszt pod klucz:   ~3.000-3.800 zł/m²
+  Koszt stan surowy: ~1.800-2.400 zł/m²
+  Czas budowy:       3-4 miesiące (szkielet + dach w 2-3 tygodnie)
+  Powierzchnia:      Możliwy budynek 2-kondygnacyjny 12 mieszkań
+
+  ZALETY:
+  - Tańszy o 10-20% w porównaniu z tradycyjnym
+  - Szybszy montaż (prefabrykacja ścian w hali)
+  - Lepsza izolacyjność cieplna (przy odpowiednim wypełnieniu)
+  - Lżejsza konstrukcja (mniejsze fundamenty)
+  - Ekologiczny (drewno, materiał odnawialny)
+
+  WADY:
+  - Gorsza akustyka (przenoszenie dźwięków między mieszkaniami)
+  - Niższa bezwładność cieplna (szybciej się wychładza/nagrzewa)
+  - Konieczność impregnacji przeciwogniowej (F30/F60)
+  - Większe ryzyko korozji biologicznej (grzyby, owady)
+  - Problemy z kredytowaniem (banki ostrożniej podchodzą do
+    budownictwa drewnianego)
+  - Mniejsza dostępność wykonawców na Śląsku
+  - Wyższe koszty ubezpieczenia
+
+  KOSZTORYS SZKIELETOWY (12 mieszkań, pod klucz):
+  - Konstrukcja drewniana: ~350.000-450.000 zł
+  - Izolacja (wełna mineralna 20cm): ~60.000-80.000 zł
+  - Płyty OSB + GK: ~80.000-110.000 zł
+  - Dach (blacha trapezowa): ~35.000-45.000 zł
+  - Okna + drzwi: ~30.000-40.000 zł
+  - Instalacje (wod-kan, CO, elek.): ~80.000-120.000 zł
+  - Wykończenie wnętrz: ~120.000-180.000 zł
+  - Robocizna: ~500.000-650.000 zł
+  RAZEM: ~1.255.000-1.675.000 zł
+  Na mieszkanie: ~105.000-140.000 zł (stan surowy)
+  Na mieszkanie: ~210.000-280.000 zł (pod klucz)
+
+9.2. Kontenery mieszkalne
+
+  Technologia:       Modyfikowane kontenery morskie 40-stopowe
+                     (12,0 x 2,4 x 2,6 m) łączone po 2 na mieszkanie
+  Koszt mieszkania:  ~80.000-130.000 zł (za ~60 m²)
+  Koszt za m²:       ~1.350-2.200 zł/m²
+  Czas realizacji:   2-3 miesiące (łącznie z wykończeniem)
+  Powierzchnia:      2 x kontenery 40' = ok. 28 m² (małe)
+                     lub 3 x kontenery = ok. 42 m² (średnie)
+                     Dla 60 m²: 2 kontenery 40' + 1 kontener 20'
+
+  DOSTAWCY NA ŚLĄSKU:
+  - Container Camp Bytom — modyfikowane kontenery mieszkalne
+  - Moduł System Katowice — domy kontenerowe
+  - KONTENER POLSKA — dystrybucja
+  - Mobimar — kontenery mieszkalne
+  - Adaptacje kontenerów (mniejsze firmy, branża stoczniowa)
+
+  ZALETY:
+  - NAJNIŻSZY KOSZT (nawet 50% taniej niż tradycyjny)
+  - Szybki montaż (gotowe moduły)
+  - Możliwość rozbudowy/przebudowy
+  - Możliwość relokacji (przestawienie na inną działkę)
+  - Pełna prefabrykacja (kontrola jakości w hali)
+
+  WADY:
+  - GORSZY STANDARD (mniejsza wysokość pomieszczeń: 2,4-2,6 m)
+  - Problemy z izolacją akustyczną i termiczną (mostki)
+  - Gorszy odbiór społeczny ("mieszkania kontenerowe")
+  - Problemy z kredytem hipotecznym (banki nie chcą finansować)
+  - Trudności w uzyskaniu pozwolenia na budowę
+    (kontenery traktowane jako tymczasowe)
+  - Mniejsza trwałość (10-20 lat vs 50+ dla murowanych)
+  - Wysoka cena transportu (kontener z portu/magazynu)
+
+9.3. Prefabrykaty betonowe
+
+  Technologia:       Ściany i stropy z żelbetowych prefabrykatów
+                     (płyty ścienne, płyty stropowe kanałowe)
+  Koszt pod klucz:   ~3.500-4.500 zł/m²
+  Czas montażu:      1-2 miesiące (szkielet budynku)
+  Dostawcy na Śląsku: Pekabex, Atlas Ward, Mostostal Zabrze
+
+  ZALETY:
+  - Bardzo szybki montaż (dom w 2-3 miesiące)
+  - Wysoka jakość (kontrola fabryczna)
+  - Dobra izolacja akustyczna
+  - Trwałość (jak tradycyjna technologia)
+  - Możliwość uzyskania kredytu
+
+  WADY:
+  - Wyższy koszt niż tradycyjny (o 10-20%)
+  - Konieczność dźwigu (wynajem)
+  - Ograniczona swoboda aranżacji
+  - Wyższe koszty transportu prefabrykatów
+
+9.4. Budowa ze słomy / bloków słomianych
+
+  Technologia:       Ściany z prasowanych bloków słomy
+                     (baloty 90x45x35 cm), tynk gliniany/gliniany
+  Koszt ściany:      ~100-150 zł/m² (materiał + robocizna)
+  Koszt pod klucz:   ~2.500-3.500 zł/m² (rzadko spotykane)
+  Izolacyjność:      lambda = 0,038-0,052 W/mK (bardzo dobra)
+
+  ZALETY:
+  - Bardzo niski koszt materiału ścian
+  - Doskonała izolacyjność cieplna (pasywne ogrzewanie)
+  - Ekologiczne (materiał naturalny, odnawialny)
+  - Dobra akustyka
+
+  WADY:
+  - TRUDNOŚCI Z POZWOLENIEM NA BUDOWĘ (brak norm technicznych)
+  - Problemy z kredytem i ubezpieczeniem
+  - Wysokie ryzyko zawilgocenia przy błędach wykonania
+  - Konieczność dużego okapu dachu (minimum 80 cm)
+  - Mało wykonawców na Śląsku
+
+9.5. Porównanie kosztów na mieszkanie (~60 m²)
+
+  Technologia                  | Stan surowy     | Pod klucz
+  ------------------------------|-----------------|---------------
+  Tradycyjna (gazobeton)       | ~92.000-108.000 | ~183.000-217.000
+  Szkielet drewniany           | ~105.000-140.000| ~210.000-280.000
+  Kontenery                   | N/D (gotowe)    | ~80.000-130.000
+  Prefabrykaty betonowe        | ~120.000-150.000| ~210.000-270.000
+  Słoma                        | ~70.000-90.000  | ~150.000-210.000
+
+  WNIOSEK: Technologia tradycyjna z gazobetonu SOLBET pozostaje
+  najkorzystniejsza w segmencie ekonomicznym. Kontenery są najtańsze,
+  ale wiążą się z ryzykiem regulacyjnym i społecznym. Szkielet
+  drewniany jest realną alternatywą, ale wymaga starannego wykonania
+  i lepszej izolacji akustycznej.
+
+
+================================================================================
+10. WNIOSKI I REKOMENDACJE
+================================================================================
+
+10.1. Podsumowanie kosztów
+
+  Wariant A (stan surowy zamknięty):
+  - Koszt całkowity 12 mieszkań: ~1.100.000 - 1.300.000 zł
+  - Koszt 1 mieszkania (~60 m²):  ~92.000 - 108.000 zł
+  - Koszt za m² PU:               ~1.530 - 1.800 zł/m²
+
+  Wariant B (pod klucz, ekonomiczny):
+  - Koszt całkowity 12 mieszkań: ~2.200.000 - 2.600.000 zł
+  - Koszt 1 mieszkania (~60 m²): ~183.000 - 217.000 zł
+  - Koszt za m² PU:              ~3.050 - 3.617 zł/m²
+
+10.2. Najtańsza technologia na Śląsku
+
+  Rekomendowany zestaw materiałów i technologii dla budownictwa
+  ekonomicznego na Śląsku:
+
+    Element           | Rekomendacja            | Koszt/m² jednostka
+    ------------------|-------------------------|--------------------
+    Ściany            | Gazobeton SOLBET 24cm   | 46 zł/m²
+    Strop             | Teriva (belki+pustaki)  | 65 zł/m² + nadbeton
+    Dach              | Blacha trapezowa T-18   | 22 zł/m² (materiał)
+    Fundamenty        | Ławy fundamentowe       | 90-135 zł/mb
+    Okna              | PCV 5-komorowe          | 550 zł/szt. (120x150)
+    Izolacja          | Styropian EPS 70 15cm   | 155 zł/m³
+    Tynki wewn.       | Gips maszynowy          | 12 zł/m² (materiał)
+    Podłogi           | Panele laminowane       | 20 zł/m²
+    Ogrzewanie        | Gaz kondensacyjny       | ~40.000-50.000 zł/bud.
+    Wentylacja        | Grawitacyjna            | ~5.000-8.000 zł/bud.
+
+10.3. Potencjalna cena sprzedaży (Śląsk)
+
+  Stan surowy zamknięty:
+    ~200.000 - 280.000 zł za mieszkanie ~60 m²
+    (zależne od lokalizacji, np. Bytom: ~180.000-220.000,
+     Katowice obrzeża: ~250.000-300.000)
+
+  Pod klucz (ekonomiczny):
+    ~280.000 - 380.000 zł za mieszkanie ~60 m²
+    (Bytom: ~240.000-300.000, Katowice: ~350.000-420.000)
+
+10.4. Potencjalny zysk
+
+  Wariant B (pod klucz):
+    Koszt:            ~183.000 - 217.000 zł/mieszkanie
+    Cena sprzedaży:   ~280.000 - 380.000 zł/mieszkanie
+    Marża brutto:     ~63.000 - 163.000 zł/mieszkanie
+    Marża %:          15-30% (w zależności od lokalizacji)
+
+  Dla 12 mieszkań:
+    Przychód:         ~3.360.000 - 4.560.000 zł
+    Koszt:            ~2.200.000 - 2.600.000 zł
+    ZYSK BRUTTO:      ~760.000 - 1.960.000 zł
+    Zysk netto (po CIT 19%): ~615.000 - 1.587.000 zł
+    (przy założeniu CIT 19% i braku innych kosztów)
+
+  Wariant A (stan surowy):
+    Koszt:            ~92.000 - 108.000 zł/mieszkanie
+    Cena sprzedaży:   ~200.000 - 280.000 zł/mieszkanie
+    Marża brutto:     ~92.000 - 172.000 zł/mieszkanie
+    Marża %:          25-50%
+
+10.5. Rekomendacje strategiczne
+
+  1.  PODSTAWOWA: Budowa 12 mieszkań w technologii tradycyjnej
+      z gazobetonu SOLBET w wariancie stan surowy zamknięty.
+      To najbezpieczniejsza opcja pod kątem kosztów i ryzyka.
+
+  2.  OPCJA ROZSZERZONA: Budowa pod klucz w standardzie ekonomicznym
+      z wykończeniem podstawowym. Wyższy nakład kapitałowy, ale wyższa
+      cena sprzedaży i gotowy produkt dla nabywcy indywidualnego.
+
+  3.  OGRZEWANIE: Zdecydowanie gaz kondensacyjny jako najtańszy
+      w instalacji. Przy większym budżecie — pompa ciepła dla
+      obniżenia kosztów eksploatacji.
+
+  4.  ZAKUPY: Hurtowe zakupy materiałów z negocjacją rabatu 5-15%.
+      Wykorzystać Bricoman i PSB Profi jako podstawowych dostawców.
+      Rozważyć wyprzedaże i outlet budowlany.
+
+  5.  ROBOCIZNA: System gospodarczy (własny nadzór + bezpośredni
+      podwykonawcy) zamiast generalnego wykonawcy — oszczędność
+      ~250.000-350.000 zł (15-25% kosztów robocizny).
+
+  6.  ALTERNATYWA KONTENEROWA: Rozważenie dla projektu pilotażowego
+      z 2-3 mieszkań (test rynku), ale nie dla głównego projektu
+      12 mieszkań.
+
+  7.  LOKALIZACJA: Bytom, Ruda Śląska, Zabrze, Sosnowiec — niskie
+      ceny gruntów, popyt na tanie mieszkania, dobra komunikacja
+      z Katowicami.
+
+10.6. Czynniki ryzyka
+
+  - Wzrost cen materiałów budowlanych (zmienność rynku)
+  - Wzrost stawek robocizny (niedobór wykwalifikowanych pracowników)
+  - Problemy z dostępnością działek budowlanych na Śląsku
+  - Biurokracja (pozwolenia, uzgodnienia, odbiory techniczne)
+  - Ryzyko wykonawcze (błędy na etapie budowy)
+  - Ryzyko rynkowe (zmiana popytu, konkurencja)
+  - Ryzyko kredytowe (brak finansowania dla nabywców)
+
+10.7. Słowo końcowe
+
+  Projekt budowy 12 tanich mieszkań na Śląsku jest realny do
+  wykonania w budżecie 2,2-2,6 mln zł (pod klucz) lub 1,1-1,3 mln zł
+  (stan surowy). Technologia gazobetonu SOLBET w połączeniu ze
+  stropem Teriva, blachą trapezową i ogrzewaniem gazowym stanowi
+  optymalny zestaw technologiczny minimalizujący koszty budowy przy
+  zachowaniu akceptowalnej jakości.
+
+  Potencjalna marża 15-30% czyni projekt atrakcyjnym dla Orzeł Holdings,
+  szczególnie w segmencie mieszkań dla klientów o niższych dochodach
+  — grupy, która na Śląsku systematycznie rośnie.
+
+  Dokument przygotowany na podstawie analizy rynku budowlanego
+  województwa śląskiego, cen hurtowni i stawek robocizny z okresu
+  I/II kwartału 2026 roku.
+
+================================================================================
+  KONIEC DOKUMENTU
+  Kompleksowa Analiza Inwestycyjna — Tanie Budownictwo Mieszkaniowe
+  dla Orzeł Holdings
+  Opracowano: Maj 2026
+================================================================================
