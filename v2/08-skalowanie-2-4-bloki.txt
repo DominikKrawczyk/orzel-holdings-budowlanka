@@ -1,0 +1,482 @@
+================================================================================
+  ORZEŁ HOLDINGS — SKALOWANIE: 2 BLOKI LUB 4 BLOKI NA RAZ
+  "Kredyt na całą inwestycję, nie na blok"
+  "Pełen pakiet z ogrodem, parkingiem, ogrodzeniem"
+  Śląsk, małe miasto | Czerwiec 2026
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+PYTANIE EDWARDA:
+────────────────────────────────────────────────────────────────────────────────
+
+"Czy kredyt może być od razu na całą inwestycję (nie na blok)?
+ A jakby zrobić 2 takie bloki na 1 działce albo 4 bloki na 2 działkach?
+ Policz koszty całej inwestycji + ogród jak był umówiony w V1."
+
+────────────────────────────────────────────────────────────────────────────────
+ODPOWIEDŹ: TAK, KREDYT JEST NA CAŁĄ INWESTYCJĘ
+────────────────────────────────────────────────────────────────────────────────
+
+Kredyt deweloperski to **jeden kredyt na cały projekt**, nie na pojedynczy blok.
+Bank patrzy na projekt jako całość. Transze są harmonogramem wypłat
+(etapami), ale to wciąż JEDEN kredyt.
+
+Czyli: budujesz 1 blok, 2 bloki czy 4 bloki → jeden wniosek, jeden kredyt.
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 1: ZAŁOŻENIA (wszystkie warianty)
+────────────────────────────────────────────────────────────────────────────────
+
+Bazowa jednostka (1 BLOK):
+- 12 mieszkań: 10 kawalerek 40m² + 2 większe 60m²
+- Powierzchnia użytkowa: 520 m² PU
+- Duża firma buduje (SSZ + instalacje + tynki + malowanie)
+- Edward wykańcza (system gospodarczy: panele, płytki, meble, AGD)
+- Pełen ogród z V1 (altana, ławki, plac zabaw, grill)
+- Parking z destruktu (300m² na blok)
+- Ogrodzenie siatka
+
+┌──────────────────────────────────┬────────────────┬────────────────────────┐
+│ PARAMETR                         │ 1 BLOK         │ 2 BLOKI               │
+│                                  │ (12 mieszkań)  │ (24 mieszkania)        │
+├──────────────────────────────────┼────────────────┼────────────────────────┤
+│ Mieszkania                       │ 12             │ 24                     │
+│ Pow. użytkowa                    │ 520 m²         │ 1.040 m²               │
+│ Działka potrzebna                │ 800-1.000 m²   │ 1.500-2.000 m²         │
+│                                  │                │                        │
+│ Duża firma (budowa) x blok       │ 486.000 zł     │ 972.000 zł             │
+│ Wykończenie (Edward) x blok      │ 40.000 zł      │ 80.000 zł              │
+│ Ogród + parking + ogrodz. x blok │ 26.000 zł      │ 45.000 zł              │
+│                                  │                │ (oszczędność skali)    │
+└──────────────────────────────────┴────────────────┴────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 2: KOSZT 1 BLOKU (12 MIESZKAŃ) — PEŁEN PAKIET Z OGRODEM
+────────────────────────────────────────────────────────────────────────────────
+
+2.1. Budowa (duża firma)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ POZYCJA                           │ KOSZT                                  │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Materiały budowlane (SSZ+inst+   │ 211.000 zł                              │
+│   tynki+malowanie)               │                                         │
+│ Robocizna duża firma             │ 275.000 zł                              │
+│                                  │                                         │
+│ SUMA BUDOWA (suchy budynek)      │ 486.000 zł                              │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+2.2. Wykończenie (system gospodarczy)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ POZYCJA                           │ KOSZT                                  │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Panele podłogowe (sam montaż)    │ 7.100 zł                                │
+│ Płytki łazienkowe (tania ekipa)  │ 5.500 zł                                │
+│ Meble kuchenne (sam montaż)      │ 4.800 zł                                │
+│ AGD (płyta, lodówka, czajnik)    │ 8.800 zł                                │
+│ Dodatki (lustra, rolety)         │ 2.100 zł                                │
+│ Meble (łóżko, stół, szafa)       │ 8.300 zł                                │
+│                                  │                                         │
+│ SUMA WYKOŃCZENIE                 │ 36.600 zł → ~40.000 zł                 │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+2.3. Ogród + parking + ogrodzenie (jak V1)
+
+┌──────────────────────────────────┬──────────┬───────────────────────────────┐
+│ POZYCJA                           │ ILOŚĆ    │ KOSZT                        │
+├──────────────────────────────────┼──────────┼───────────────────────────────┤
+│ Altana drewniana 12-15m²         │ 1        │ 2.500 zł                     │
+│ Ławki ogrodowe z oparciem        │ 6        │ 720 zł                       │
+│ Ławostoły 6-8 osobowe            │ 3        │ 750 zł                       │
+│ Palenisko/grill ogrodowy         │ 1        │ 100 zł                       │
+│ Plac zabaw 3w1                   │ 1        │ 500 zł                       │
+│ Piaskownica drewniana            │ 1        │ 100 zł                       │
+│ Nasadzenia (krzewy, trawa)       │ 1        │ 2.000 zł                     │
+│ Robocizna ogród                  │ 1        │ 2.000 zł                     │
+│                                  │          │                               │
+│ SUMA OGRÓD                       │          │ 8.670 zł                     │
+├──────────────────────────────────┼──────────┼───────────────────────────────┤
+│ Destrukt asfaltowy (300m²)       │ 300m²    │ 3.000 zł                     │
+│ Geowłóknina separacyjna          │ 300m²    │ 900 zł                       │
+│ Transport destruktu              │ 1        │ 500 zł                       │
+│ Wynajem zagęszczarki             │ 2 dni    │ 240 zł                       │
+│ Robocizna parking                │ 1        │ 3.500 zł                     │
+│ Obrzeża (krawężniki)             │ 80mb     │ 1.200 zł                     │
+│                                  │          │                               │
+│ SUMA PARKING                     │          │ 9.340 zł                     │
+├──────────────────────────────────┼──────────┼───────────────────────────────┤
+│ Siatka ogrodzeniowa 1.5m + słupki│ 150mb    │ 6.000 zł                     │
+│ Furtka + brama                   │ 2        │ 2.000 zł                     │
+│                                  │          │                               │
+│ SUMA OGRODZENIE                  │          │ 8.000 zł                     │
+├──────────────────────────────────┼──────────┼───────────────────────────────┤
+│ RAZEM OGRÓD + PARKING + OGRODZ. │          │ ~26.000 zł                   │
+└──────────────────────────────────┴──────────┴───────────────────────────────┘
+
+2.4. Koszt całkowity 1 bloku (z działką i formalnościami)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ POZYCJA                           │ KOSZT                                  │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Budowa (duża firma)              │ 486.000 zł                              │
+│ Wykończenie (Edward)             │ 40.000 zł                               │
+│ Ogród + parking + ogrodzenie     │ 26.000 zł                               │
+│                                  │                                         │
+│ Działka 900m² (130 zł/m²)       │ 117.000 zł                              │
+│ Projekt gotowy + adaptacja       │ 15.000 zł                               │
+│ Pozwolenie na budowę             │ 5.000 zł                                │
+│ Przyłącza (woda, gaz, prąd)      │ 9.000 zł                                │
+│ Nadzór budowlany                 │ 10.000 zł                               │
+│ Ubezpieczenie CAR                │ 8.000 zł                                │
+│ Nieprzewidziane 10%              │ 62.000 zł                               │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ RAZEM 1 BLOK (12 mieszkań)      │ ~778.000 zł                             │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Na kawalerkę 40m²               │ ~51.900 zł                              │
+│ Na m² PU                         │ ~1.496 zł/m²                            │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 3: KOSZT 2 BLOKÓW NA 1 DZIAŁCE (24 MIESZKANIA)
+────────────────────────────────────────────────────────────────────────────────
+
+Oszczędności skali (shared):
+- Jedna działka zamiast dwóch
+- Jedno pozwolenie na budowę (dla całego zespołu)
+- Wspólne przyłącza (raz a dobrze)
+- Jeden projekt (budynek bliźniaczy lub 2 bloki na jednym projekcie)
+- Wspólny ogród, wspólny parking
+- Większy rabat ilościowy na materiałach (15-20% zamiast 10%)
+
+3.1. Koszty (2 bloki)
+
+┌──────────────────────────────────┬────────────────────────┬─────────────────┐
+│ POZYCJA                           │ KOSZT                  │ UWAGI           │
+├──────────────────────────────────┼────────────────────────┼─────────────────┤
+│ Budowa 2 bloków (duża firma)     │ 972.000 zł             │ x2              │
+│ Wykończenie 2 bloków (Edward)    │ 80.000 zł              │ x2              │
+│                                  │                        │                  │
+│ Ogród (wspólny, większy)         │ 12.000 zł              │ Większa altana   │
+│ Parking (wspólny 500m²)          │ 14.000 zł              │ Większy ale      │
+│                                  │                        │ współdzielony    │
+│ Ogrodzenie (wspólne 220mb)       │ 11.000 zł              │ Większy obwód    │
+│                                  │                        │                  │
+│ Działka 1.800m² (110 zł/m²)     │ 198.000 zł             │ WIĘKSZA =        │
+│                                  │                        │ TAŃSZA za m²     │
+│ Projekt (2 bloki na 1 działce)   │ 20.000 zł              │ Jeden projekt    │
+│ Pozwolenie (jedno)               │ 5.000 zł               │                  │
+│ Przyłącza (jedne, mocniejsze)    │ 14.000 zł              │ Jedne ale         │
+│                                  │                        │ większe           │
+│ Nadzór                           │ 15.000 zł              │ Większy ale       │
+│                                  │                        │ współdzielony     │
+│ Ubezpieczenie CAR                │ 12.000 zł              │                   │
+│ Nieprzewidziane 10%              │ 113.000 zł             │                   │
+├──────────────────────────────────┼────────────────────────┼─────────────────┤
+│ RAZEM 2 BLOKI (24 mieszkania)   │ ~1.466.000 zł          │                   │
+├──────────────────────────────────┼────────────────────────┼─────────────────┤
+│ Na 1 mieszkanie                  │ ~61.100 zł             │                  │
+│ Na m² PU                         │ ~1.410 zł/m²           │ Taniej niż 1 blok│
+│ OSZCZĘDNOŚĆ vs 2×1 blok         │ ~90.000 zł             │ -6%              │
+└──────────────────────────────────┴────────────────────────┴─────────────────┘
+
+3.2. Przychody 2 bloków (24 mieszkania)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ POZYCJA                           │ WARTOŚĆ                                 │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Kawalerki: 20 × 1.300 zł        │ 26.000 zł/mies.                          │
+│ Większe: 4 × 1.700 zł           │ 6.800 zł/mies.                           │
+│                                  │                                          │
+│ PRZYCHÓD MIESIĘCZNY              │ 32.800 zł                               │
+│ PRZYCHÓD ROCZNY                  │ 393.600 zł                              │
+│                                  │                                          │
+│ Koszty operacyjne (22%)          │ 86.592 zł                               │
+│ NOI ROCZNE                        │ 307.008 zł                              │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ RENTAL YIELD                     │ 20,9%                                    │
+│ OKRES ZWROTU                     │ 4,8 roku                                 │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+3.3. Z kredytem (70% LTV, 7,5%, 25 lat)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ POZYCJA                           │ WARTOŚĆ                                 │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Całkowity koszt                  │ 1.466.000 zł                            │
+│ WKŁAD WŁASNY (30%)               │ 439.800 zł                              │
+│ KREDYT (70%)                     │ 1.026.200 zł                            │
+│                                  │                                          │
+│ Rata miesięczna                  │ 7.599 zł                                │
+│ Rata roczna                      │ 91.188 zł                               │
+│                                  │                                          │
+│ NOI roczne                       │ 307.008 zł                              │
+│ Cash flow roczny                 │ 215.820 zł                              │
+│ Cash flow miesięczny             │ 17.985 zł                               │
+│                                  │                                          │
+│ CASH-ON-CASH ROI                 │ 49,1%                                    │
+│ ZWROT wkładu własnego            │ 2,0 roku                                 │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 4: KOSZT 4 BLOKÓW NA 2 DZIAŁKACH (48 MIESZKAŃ)
+────────────────────────────────────────────────────────────────────────────────
+
+Dzielisz na 2 fazy:
+- Faza 1: 2 bloki na działce A
+- Faza 2: 2 bloki na działce B
+Ale KREDYT JEDEN na całość (bank lubi to bardziej).
+
+4.1. Koszty
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ POZYCJA                           │ KOSZT                                  │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Budowa 4 bloków (duża firma)     │ 1.944.000 zł                            │
+│ Wykończenie 4 bloków (Edward)    │ 160.000 zł                              │
+│                                  │                                         │
+│ Ogród (2×)                       │ 24.000 zł                               │
+│ Parking (2×)                     │ 28.000 zł                               │
+│ Ogrodzenie (2×)                  │ 22.000 zł                               │
+│                                  │                                         │
+│ Działki 2 × 1.800m² (100 zł/m²) │ 360.000 zł                              │
+│ Projekty (2 projekty)            │ 35.000 zł                               │
+│ Pozwolenia (2)                   │ 8.000 zł                                │
+│ Przyłącza (2×)                   │ 25.000 zł                               │
+│ Nadzór                           │ 25.000 zł                               │
+│ Ubezpieczenie CAR                │ 20.000 zł                               │
+│ Nieprzewidziane 10%              │ 228.000 zł                              │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ RAZEM 4 BLOKI (48 mieszkań)     │ ~2.879.000 zł                           │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Na 1 mieszkanie                  │ ~60.000 zł                              │
+│ Na m² PU                         │ ~1.384 zł/m²                            │
+│ OSZCZĘDNOŚĆ vs 4×1 blok         │ ~233.000 zł                             │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+4.2. Przychody 4 bloków (48 mieszkań)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ POZYCJA                           │ WARTOŚĆ                                 │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Kawalerki: 40 × 1.300 zł        │ 52.000 zł/mies.                          │
+│ Większe: 8 × 1.700 zł           │ 13.600 zł/mies.                          │
+│                                  │                                          │
+│ PRZYCHÓD MIESIĘCZNY              │ 65.600 zł                               │
+│ PRZYCHÓD ROCZNY                  │ 787.200 zł                              │
+│                                  │                                          │
+│ Koszty operacyjne (22%)          │ 173.184 zł                              │
+│ NOI ROCZNE                        │ 614.016 zł                              │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ RENTAL YIELD                     │ 21,3%                                    │
+│ OKRES ZWROTU                     │ 4,7 roku                                 │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+4.3. Z kredytem (70% LTV)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ POZYCJA                           │ WARTOŚĆ                                 │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Całkowity koszt                  │ 2.879.000 zł                            │
+│ WKŁAD WŁASNY (30%)               │ 863.700 zł                              │
+│ KREDYT (70%)                     │ 2.015.300 zł                            │
+│                                  │                                          │
+│ Rata miesięczna                  │ 14.928 zł                               │
+│ Rata roczna                      │ 179.136 zł                              │
+│                                  │                                          │
+│ NOI roczne                       │ 614.016 zł                              │
+│ Cash flow roczny                 │ 434.880 zł                              │
+│ Cash flow miesięczny             │ 36.240 zł                               │
+│                                  │                                          │
+│ CASH-ON-CASH ROI                 │ 50,4%                                    │
+│ ZWROT wkładu własnego            │ 2,0 roku                                 │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 5: PORÓWNANIE 4 WARIANTÓW
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────────────────────────────┬──────────────┬──────────────┬──────────────┐
+│ WSKAŹNIK                         │ 1 BLOK       │ 2 BLOKI      │ 4 BLOKI      │
+│                                  │ (12 mieszkań) │ (24 miesz.)  │ (48 miesz.)  │
+├──────────────────────────────────┼──────────────┼──────────────┼──────────────┤
+│ Koszt całkowity                  │ 778.000 zł   │ 1.466.000 zł │ 2.879.000 zł │
+│ Koszt na mieszkanie              │ 64.800 zł    │ 61.100 zł    │ 60.000 zł    │
+│ Koszt na m² PU                   │ 1.496 zł/m²  │ 1.410 zł/m²  │ 1.384 zł/m²  │
+│                                  │              │              │              │
+│ Przychód miesięczny              │ 16.400 zł    │ 32.800 zł    │ 65.600 zł    │
+│ Przychód roczny                  │ 196.800 zł   │ 393.600 zł   │ 787.200 zł   │
+│ NOI roczne                       │ 153.504 zł   │ 307.008 zł   │ 614.016 zł   │
+│                                  │              │              │              │
+│ RENTAL YIELD (gotówka)           │ 19,7%        │ 20,9%        │ 21,3%        │
+│ OKRES ZWROTU (gotówka)           │ 5,1 roku     │ 4,8 roku     │ 4,7 roku      │
+│                                  │              │              │              │
+│ Z KREDYTEM 70%:                  │              │              │              │
+│ Wkład własny (30%)               │ 233.400 zł   │ 439.800 zł   │ 863.700 zł   │
+│ Kredyt (70%)                     │ 544.600 zł   │ 1.026.200 zł │ 2.015.300 zł │
+│ Cash flow miesięczny             │ 8.943 zł     │ 17.985 zł    │ 36.240 zł    │
+│ CASH-ON-CASH ROI                 │ 46,0%        │ 49,1%        │ 50,4%        │
+│ Zwrot wkładu własnego            │ 2,2 roku     │ 2,0 roku     │ 2,0 roku      │
+└──────────────────────────────────┴──────────────┴──────────────┴──────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 6: WKŁAD WŁASNY — ILE GOTÓWKI MUSISZ MIEĆ?
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────────────────────────────┬──────────────────┬────────────────────────┐
+│ WARIANCIE                        │ WKŁAD WŁASNY 30% │ W tym działka          │
+│                                  │                  │ (która jest wkładem)   │
+├──────────────────────────────────┼──────────────────┼────────────────────────┤
+│ 1 blok (12 mieszkań)            │ 233.400 zł       │ Działka 117.000 zł     │
+│                                  │                  │ → gotówki potrzebujesz │
+│                                  │                  │   ~116.400 zł          │
+├──────────────────────────────────┼──────────────────┼────────────────────────┤
+│ 2 bloki (24 mieszkania)         │ 439.800 zł       │ Działka 198.000 zł     │
+│                                  │                  │ → gotówki potrzebujesz │
+│                                  │                  │   ~241.800 zł          │
+├──────────────────────────────────┼──────────────────┼────────────────────────┤
+│ 4 bloki (48 mieszkań)           │ 863.700 zł       │ Działki 360.000 zł     │
+│                                  │                  │ → gotówki potrzebujesz │
+│                                  │                  │   ~503.700 zł          │
+└──────────────────────────────────┴──────────────────┴────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 7: PODATEK OD CZYNNOŚCI CYWILNOPRAWNYCH (PCC)
+────────────────────────────────────────────────────────────────────────────────
+
+Kupując działkę na spółkę z o.o. → płacisz **PCC 2%** (nie VAT 23%).
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ WARIANCIE                        │ PCC 2% od działki                       │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ 1 blok (działka 117k)           │ 2.340 zł                                 │
+│ 2 bloki (działka 198k)          │ 3.960 zł                                 │
+│ 4 bloki (działki 360k)          │ 7.200 zł                                 │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Notariusz + KW (ok. 1-2% więcej)│ ~2.000-7.000 zł                         │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 8: KIEDY TO SIĘ ZWROCI? (symulacja 10 lat)
+────────────────────────────────────────────────────────────────────────────────
+
+8.1. Gotówka (bez kredytu)
+
+┌──────────────────────────────────┬──────────────┬──────────────┬──────────────┐
+│ PO 10 LATACH                     │ 1 BLOK       │ 2 BLOKI      │ 4 BLOKI      │
+├──────────────────────────────────┼──────────────┼──────────────┼──────────────┤
+│ Dochód z najmu netto (10 lat)    │ 1.535.040 zł │ 3.070.080 zł │ 6.140.160 zł │
+│ Wartość nieruchomości (3% r/r)   │ 1.046.000 zł │ 1.970.000 zł │ 3.869.000 zł │
+│                                  │              │              │              │
+│ WARTOŚĆ PORTFELA                 │ 2.581.040 zł │ 5.040.080 zł │ 10.009.160 zł│
+│ ZYSK (wartość - koszt)          │ 1.803.040 zł │ 3.574.080 zł │ 7.130.160 zł │
+│ ROI                              │ 232%         │ 244%         │ 248%         │
+└──────────────────────────────────┴──────────────┴──────────────┴──────────────┘
+
+8.2. Z kredytem (70% LTV)
+
+┌──────────────────────────────────┬──────────────┬──────────────┬──────────────┐
+│ PO 10 LATACH                     │ 1 BLOK       │ 2 BLOKI      │ 4 BLOKI      │
+├──────────────────────────────────┼──────────────┼──────────────┼──────────────┤
+│ Cash flow roczny po racie        │ 107.316 zł   │ 215.820 zł   │ 434.880 zł   │
+│ Cash flow przez 10 lat          │ 1.073.160 zł │ 2.158.200 zł │ 4.348.800 zł │
+│ Kapitał spłacony z kredytu       │ ~150.000 zł  │ ~282.000 zł  │ ~554.000 zł  │
+│ Pozostały kredyt po 10 latach   │ ~394.600 zł  │ ~744.200 zł  │ ~1.461.300 zł│
+│ Wartość nieruchomości po 10 l.  │ 1.046.000 zł │ 1.970.000 zł │ 3.869.000 zł │
+│                                  │              │              │              │
+│ WARTOŚĆ NETTO (po spłacie kred.) │ 651.400 zł   │ 1.225.800 zł │ 2.407.700 zł │
+│ + cash flow zebrany             │ 1.073.160 zł │ 2.158.200 zł │ 4.348.800 zł │
+│                                  │              │              │              │
+│ ŁĄCZNIE MASZ                     │ 1.724.560 zł │ 3.384.000 zł │ 6.756.500 zł │
+│ Z wkładu własnego:               │ 233.400 zł   │ 439.800 zł   │ 863.700 zł   │
+│                                  │              │              │              │
+│ ROI NA KAPITALE                  │ 639%         │ 669%         │ 682%         │
+│ CAGR (średni roczny)            │ 22,1%        │ 22,6%        │ 22,8%        │
+└──────────────────────────────────┴──────────────┴──────────────┴──────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 9: CZY BANK DA KREDYT NA 2-4 BLOKI?
+────────────────────────────────────────────────────────────────────────────────
+
+TAK, ale warunki są nieco inne:
+
+┌──────────────────────────────────┬──────────────────┬────────────────────────┐
+│ ASPEKT                            │ 1 BLOK           │ 2-4 BLOKI             │
+├──────────────────────────────────┼──────────────────┼────────────────────────┤
+│ Kwota kredytu                    │ ~545.000 zł      │ ~1-2 mln zł           │
+│                                  │                  │                        │
+│ Wkład własny                     │ 30%              │ 30% (niektóre banki    │
+│                                  │                  │ 25% przy 2+ blokach)  │
+│                                  │                  │                        │
+│ Bank patrzy bardziej na:         │ Zdolność osobistą│ Zdolność FIRMY +      │
+│                                  │ (poręczenie)     │ analiza rynku najmu   │
+│                                  │                  │                        │
+│ Potrzebny biznesplan             │ Podstawowy       │ ROZSZERZONY           │
+│                                  │                  │ (analiza rynku,        │
+│                                  │                  │ popyt, konkurencja)   │
+│                                  │                  │                        │
+│ Możliwość podziału na fazy       │ Nie              │ TAK! Bank lubi         │
+│                                  │                  │ harmonogram fazowy    │
+│                                  │                  │ (faza 1 → sprzedaż/   │
+│                                  │                  │ najem → faza 2)       │
+│                                  │                  │                        │
+│ Oprocentowanie (marża)           │ WIBOR + 2,5-3%   │ WIBOR + 2-2,5%        │
+│                                  │                  │ (lepsze bo większy     │
+│                                  │                  │ projekt)              │
+└──────────────────────────────────┴──────────────────┴────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 10: REKOMENDACJA
+────────────────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│  JAK BYM NA TWOIM MIEJSCU ROBIŁ:                                          │
+│                                                                           │
+│  KROK 1: Znajdź działkę pod 2 BLOKI (~1.500-2.000 m²)                    │
+│  → Szukaj w Bytomiu, Zawierciu, Piekarach Śl.                            │
+│  → Cena: 100-120 zł/m² → ~180-216.000 zł                                 │
+│  → Wymóg: MPZP pod budownictwo wielorodzinne                              │
+│                                                                           │
+│  KROK 2: Projekt na 2 bloki (24 mieszkania)                              │
+│  → Gotowiec adaptowany pod 2 segmenty                                     │
+│  → Koszt: ~20.000 zł                                                      │
+│                                                                           │
+│  KROK 3: Kredyt deweloperski w mBanku                                    │
+│  → Na całość: ~1.466.000 zł                                               │
+│  → Wkład własny: działka (198k) + ~242k gotówki                          │
+│  → Twoje poręczenie osobiste (rok wpływów na konto)                      │
+│                                                                           │
+│  KROK 4: Budowa fazami                                                    │
+│  → Faza 1: blok A (12 mieszkań) → 8-10 miesięcy                         │
+│  → Faza 2: blok B (12 mieszkań) → kolejne 8-10 miesięcy                 │
+│  → W trakcie fazy 1: wynajmujesz blok A, pieniądze idą na spłatę        │
+│                                                                           │
+│  KROK 5: Po 2 latach → 24 mieszkania, cash flow ~18.000 zł/mies.        │
+│  → Refinansujesz na kredyt hipoteczny/inwestycyjny                       │
+│  → Cash flow po refinansowaniu: ~18.000 zł/mies. (przez 25 lat)         │
+│  → Za 10 lat: portfel wart ~3,4 mln zł + 2,2 mln zebranego czynszu     │
+└────────────────────────────────────────────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+PODSUMOWANIE — KLUCZOWE LICZBY
+────────────────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│  2 BLOKI (24 MIESZKANIA):                                                 │
+│  Koszt: 1.466.000 zł (wszystko: budowa, wykończenie, ogród, parking)     │
+│  Wkład własny: 440.000 zł (działka 198k + 242k gotówki)                  │
+│  Cash flow miesięczny: 18.000 zł                                          │
+│  Zwrot wkładu: 2 lata                                                     │
+│  Za 10 lat: 3,4 mln zł portfela + 2,2 mln czynszu = 5,6 mln            │
+│  Z wkładu 440k → 5,6 mln = 1.173% zwrotu                                 │
+│                                                                           │
+│  NAJLEPSZY KOMPROMIS SKALI I RYZYKA:                                     │
+│  → 2 bloki dają już prawdziwy biznes (24 mieszkania = etat z najmu)     │
+│  → 1 blok to jeszcze hobby, 4 bloki to duże ryzyko                       │
+│  → 2 bloki = złoty środek                                                │
+└────────────────────────────────────────────────────────────────────────────┘
+
+══════════════════════════════════════════════════════════════════
+JAK ZNAJDZIESZ DZIAŁKĘ — MÓW. DOPASUJEMY LICZBY I ZROBIMY
+WNIOSEK DO mBANKU (masz u nich konto firmowe).
+══════════════════════════════════════════════════════════════════

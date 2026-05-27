@@ -1,0 +1,90 @@
+Lp;Etap;Rodzaj_robocizny;Jednostka;Ilość_jedn;DUŻE_FIRMY_cena_jedn;DUŻE_FIRMY_razem;MAŁE_EKIPY_cena_jedn;MAŁE_EKIPY_razem;SYSTEM_GOSP_cena_jedn;SYSTEM_GOSP_razem;Uwagi
+;;;;;;;;;;;
+;;PORÓWNANIE KOSZTÓW ROBOCIZNY NA ŚLĄSKU (maj/czerwiec 2026);;;;;;;;
+;;Wszystkie ceny w PLN brutto (z VAT 8% na robociznę);;;;;;;;
+;;Budynek 12 mieszkań (10 x 40m2 + 2 x 60m2) = 520m2 PU;;;;;;;;
+;;Technologia: gazobeton SOLBET + strop Teriva + dach blacha trapezowa;;;;;;;;
+;;;;;;;;;;;
+;;=== 1. STAN SUROWY ZAMKNIĘTY (SSZ) ===;;;;;;;;
+;;;;;;;;;;;
+1;SSZ;Fundamenty - ławy żelbetowe (robocizna);ryczałt;160 mb;18.000,00 zł;18.000,00 zł;14.000,00 zł;14.000,00 zł;10.000,00 zł;10.000,00 zł;Duże firmy: najdroższe
+2;SSZ;Murowanie ścian z gazobetonu (robocizna);ryczałt;520 m2;35.000,00 zł;35.000,00 zł;25.000,00 zł;25.000,00 zł;18.000,00 zł;18.000,00 zł;Małe ekipy: 2-3 murarzy
+3;SSZ;Strop Teriva (robocizna - montaż + betonowanie);ryczałt;520 m2;22.000,00 zł;22.000,00 zł;16.000,00 zł;16.000,00 zł;12.000,00 zł;12.000,00 zł;System gosp.: wynajęcie na 3-4 dni
+4;SSZ;Więźba dachowa (robocizna);ryczałt;220 m2;15.000,00 zł;15.000,00 zł;11.000,00 zł;11.000,00 zł;8.000,00 zł;8.000,00 zł;Cieśla z OLX
+5;SSZ;Pokrycie dachu blachą trapezową (robocizna);ryczałt;220 m2;10.000,00 zł;10.000,00 zł;7.000,00 zł;7.000,00 zł;5.000,00 zł;5.000,00 zł;
+6;SSZ;Montaż okien + drzwi zewnętrznych (robocizna);ryczałt;38 szt;5.000,00 zł;5.000,00 zł;3.500,00 zł;3.500,00 zł;2.500,00 zł;2.500,00 zł;
+7;SSZ;Ocieplenie styropianem + tynk zewnętrzny (robocizna);ryczałt;450 m2;28.000,00 zł;28.000,00 zł;20.000,00 zł;20.000,00 zł;14.000,00 zł;14.000,00 zł;Robocizna z materiałem docieplenia
+;;;;;;;;;;;
+;;RAZEM STAN SUROWY ZAMKNIĘTY;;;;;133.000,00 zł;;96.500,00 zł;;69.500,00 zł;RÓŻNICA: duże vs gosp. = 63.500 zł (47% taniej!)
+;;;;;;;;;;;
+;;=== 2. INSTALACJE ===;;;;;;;;
+;;;;;;;;;;;
+8;INSTALACJE;Hydraulika wod-kan (robocizna + montaż armatury);ryczałt;12 mieszkań;22.000,00 zł;22.000,00 zł;17.000,00 zł;17.000,00 zł;14.000,00 zł;14.000,00 zł;Duże firmy: 2-3 tyg
+9;INSTALACJE;CO + piec gazowy (robocizna + montaż);ryczałt;12 mieszkań;18.000,00 zł;18.000,00 zł;14.000,00 zł;14.000,00 zł;10.000,00 zł;10.000,00 zł;Potrzebny uprawniony gazownik
+10;INSTALACJE;Elektryka (robocizna + montaż rozdzielnicy);ryczałt;12 mieszkań;20.000,00 zł;20.000,00 zł;15.000,00 zł;15.000,00 zł;12.000,00 zł;12.000,00 zł;Potrzebne uprawnienia SEP
+;;;;;;;;;;;
+;;RAZEM INSTALACJE;;;;;60.000,00 zł;;46.000,00 zł;;36.000,00 zł;RÓŻNICA: duże vs gosp. = 24.000 zł (40% taniej!)
+;;;;;;;;;;;
+;;=== 3. TYNKI ===;;;;;;;;
+;;;;;;;;;;;
+11;TYNKI;Tynki gipsowe maszynowe (robocizna);m2;1700 m2;28,00 zł;47.600,00 zł;22,00 zł;37.400,00 zł;13,00 zł;22.100,00 zł;DUŻA RÓŻNICA - maszynowe wydajne
+12;TYNKI;Wylewka samopoziomująca (robocizna);m2;450 m2;15,00 zł;6.750,00 zł;12,00 zł;5.400,00 zł;4.000,00 zł;4.000,00 zł;ryczałt dla gosp.
+13;TYNKI;Narożniki + listwy (robocizna);kpl;1;2.000,00 zł;2.000,00 zł;1.500,00 zł;1.500,00 zł;1.000,00 zł;1.000,00 zł;wliczone w ryczałt gosp.
+;;;;;;;;;;;
+;;RAZEM TYNKI;;;;;56.350,00 zł;;44.300,00 zł;;27.100,00 zł;RÓŻNICA: duże vs gosp. = 29.250 zł (52% taniej!)
+;;;;;;;;;;;
+;;=== 4. MALOWANIE ===;;;;;;;;
+;;;;;;;;;;;
+14;MALOWANIE;Malowanie ścian farbą emulsyjną 2x (robocizna);m2;1700 m2;12,00 zł;20.400,00 zł;9,00 zł;15.300,00 zł;6,00 zł;10.200,00 zł;Duże firmy: drogie ale szybkie
+15;MALOWANIE;Gruntowanie pod malowanie (robocizna);kpl;1;2.000,00 zł;2.000,00 zł;1.500,00 zł;1.500,00 zł;800,00 zł;800,00 zł;
+16;MALOWANIE;Przygotowanie powierzchni (szlifowanie, uzupełnianie);kpl;1;3.000,00 zł;3.000,00 zł;2.000,00 zł;2.000,00 zł;1.000,00 zł;1.000,00 zł;
+;;;;;;;;;;;
+;;RAZEM MALOWANIE;;;;;25.400,00 zł;;18.800,00 zł;;12.000,00 zł;RÓŻNICA: duże vs gosp. = 13.400 zł (53% taniej!)
+;;;;;;;;;;;
+;;=== PODSUMOWANIE ROBOCIZNY (4 ETAPY) ===;;;;;;;;
+;;;;;;;;;;;
+;;;;;DUŻE FIRMY;MAŁE EKIPY;SYSTEM GOSP.;;;
+;;SSZ (robocizna);;133.000,00 zł;96.500,00 zł;69.500,00 zł;OSZCZĘDNOŚĆ gosp. vs duże: 63.500 zł
+;;Instalacje (robocizna);;60.000,00 zł;46.000,00 zł;36.000,00 zł;OSZCZĘDNOŚĆ gosp. vs duże: 24.000 zł
+;;Tynki (robocizna);;56.350,00 zł;44.300,00 zł;27.100,00 zł;OSZCZĘDNOŚĆ gosp. vs duże: 29.250 zł
+;;Malowanie (robocizna);;25.400,00 zł;18.800,00 zł;12.000,00 zł;OSZCZĘDNOŚĆ gosp. vs duże: 13.400 zł
+;;;;;;;;;;;
+;;RAZEM ROBOCIZNA (brutto):;;274.750,00 zł;205.600,00 zł;144.600,00 zł;OSZCZĘDNOŚĆ gosp. vs duże: 130.150 zł (-47%)
+;;;;;;;;;;;
+;;Czas realizacji (szac.):;2-3 mies;3-5 mies;4-7 mies;;Gospodarczy trwa dłużej
+;;;;;;;;;;;
+;;=== KOMENTARZ DO WARIANTÓW ===;;;;;;;;
+;;;;;;;;;;;
+;;1. DUŻE FIRMY (generalni wykonawcy):;;;;;;;;
+;;   - Cena: ~275.000 zł za robociznę za 4 etapy;;;;;;;;
+;;   - Zalety: szybko (2-3 mies.), gwarancja, pełen nadzór;;;;;;;;
+;;   - Wady: najdroższe, marża 8-15% na podwykonawców;;;;;;;;
+;;   - Na Śląsku: ZBYCH BUD (Bytom), DOMBUD (Katowice), MURBUD (Gliwice);;;;;;;;
+;;   - Zakres ceny za SSZ z materiałami: 2.200-2.800 zł/m2 PU;;;;;;;;
+;;;;;;;;;;;
+;;2. MAŁE EKIPY (sprawdzone zespoły budowlane):;;;;;;;;
+;;   - Cena: ~206.000 zł za robociznę za 4 etapy;;;;;;;;
+;;   - Zalety: dobry kompromis cena/jakość, często bez VAT;;;;;;;;
+;;   - Wady: mogą być opóźnienia, mniejsza gwarancja;;;;;;;;
+;;   - Na Śląsku: BUD-TANIO (Rybnik), EKIPA ŚLĄSK (Sosnowiec);;;;;;;;
+;;   - Zakres ceny za SSZ z materiałami: 1.700-2.100 zł/m2 PU;;;;;;;;
+;;;;;;;;;;;
+;;3. SYSTEM GOSPODARCZY (samodzielne zatrudnianie fachowców):;;;;;;;;
+;;   - Cena: ~145.000 zł za robociznę za 4 etapy;;;;;;;;
+;;   - Zalety: NAJTAŃSZE, bez marż pośredników;;;;;;;;
+;;   - Wady: wymaga NADZORU i czasu inwestora, ryzyko opóźnień;;;;;;;;
+;;   - Gdzie szukać: OLX Śląsk, polecenia na FB "Budowa Śląsk";;;;;;;;
+;;   - Zakres ceny za SSZ z materiałami: 1.400-1.700 zł/m2 PU;;;;;;;;
+;;;;;;;;;;;
+;;GDZIE SZUKAĆ TANICH EKIP NA ŚLĄSKU:;;;;;;;;
+;;- OLX.pl → budowa/remonty → filtr: Śląskie;;;;;;;;
+;;- Facebook grupy: "Budowa i remont Śląsk", "Ekipy budowlane Katowice";;;;;;;;
+;;- Oferteo.pl → wyślij zapytanie do 5 ekip;;;;;;;;
+;;- Fixly.pl → porównaj oferty wykonawców;;;;;;;;
+;;- Lokalne składy budowlane (PSB Profi, Bricoman) → mają tablice z ogłoszeniami;;;;;;;;
+;;- Polecenia od znajomych i sąsiadów (najlepsze źródło);;;;;;;;
+;;- Targowiska budowlane: Giełda Materiałów w Sosnowcu, Giełda w Katowicach;;;;;;;;
+;;REKOMENDACJA: system gospodarczy + małe ekipy mieszane;;;;;;;;
+;;SSZ + TYNKI = system gospodarczy (największe oszczędności - 47-52%);;;;;;;;
+;;INSTALACJE = małe ekipy (wymagają uprawnień);;;;;;;;
+;;MALOWANIE = system gospodarczy (najprostsze);;;;;;;;

@@ -1,0 +1,277 @@
+================================================================================
+  ORZEŁ HOLDINGS — KALKULACJA V2: DUŻA FIRMA + SYSTEM GOSPODARCZY NA WYKOŃCZENIE
+  "Duża firma robi stan surowy + instalacje + tynki + malowanie"
+  "Ty robisz wykończenie (panele, kafelki, meble, AGD)"
+  Śląsk, małe miasto | Czerwiec 2026
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 1: KOSZT BUDOWY Z DUŻĄ FIRMĄ (SSZ + instalacje + tynki + malowanie)
+────────────────────────────────────────────────────────────────────────────────
+
+1.1. Materiały (takie same, niezależnie kto buduje)
+
+┌──────────────────────────────────┬────────────┐
+│ Kategoria materiałów             │ Koszt      │
+├──────────────────────────────────┼────────────┤
+│ Stan zero + ściany + strop       │ 78.000 zł  │
+│ Dach + pokrycie                  │ 27.000 zł  │
+│ Okna + drzwi                     │ 27.000 zł  │
+│ Izolacja + elewacja              │ 17.000 zł  │
+│ Instalacje wod-kan               │ 10.000 zł  │
+│ CO + piec gazowy                 │ 12.000 zł  │
+│ Elektryka                        │ 7.000 zł   │
+│ Tynki + wylewki                  │ 6.000 zł   │
+│ Malowanie + materiały pomocn.    │ 23.000 zł  │
+├──────────────────────────────────┼────────────┤
+│ SUMA MATERIAŁÓW BRUTTO           │ ~211.000 zł│
+└──────────────────────────────────┴────────────┘
+
+1.2. Robocizna — DUŻA FIRMA (generalny wykonawca)
+
+┌──────────────────────────────────┬────────────┬─────────────────────────────┐
+│ Etap                             │ Koszt      │ Uwagi                       │
+├──────────────────────────────────┼────────────┼─────────────────────────────┤
+│ Stan surowy zamknięty            │ 133.000 zł │ Fundamenty + mury + strop   │
+│                                  │            │ + dach + okna + ocieplenie  │
+│ Instalacje (wod-kan, CO, elektr.)│ 60.000 zł  │ Wszystkie instalacje        │
+│ Tynki (maszynowe + wylewki)      │ 56.350 zł  │ Tynki na ściany + sufity    │
+│ Malowanie (emulsja 2x)           │ 25.400 zł  │ Farba biała, 2 warstwy     │
+├──────────────────────────────────┼────────────┼─────────────────────────────┤
+│ RAZEM ROBOCIZNA (duża firma)     │ 274.750 zł │ Wszystko w jednej fakturze  │
+└──────────────────────────────────┴────────────┴─────────────────────────────┘
+
+1.3. Koszt budowy z dużą firmą (sama budowa)
+
+┌──────────────────────────────────┬────────────┐
+│ Pozycja                          │ Koszt      │
+├──────────────────────────────────┼────────────┤
+│ Materiały brutto                 │ 211.000 zł │
+│ Robocizna duża firma brutto      │ 275.000 zł │
+│                                  │            │
+│ SUMA BUDOWA (bez działki)        │ 486.000 zł │
+└──────────────────────────────────┴────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 2: KOSZTY DODATKOWE (działka + formalności)
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────────────────────────────┬────────────┬─────────────────────────────┐
+│ Pozycja                          │ Koszt      │ Uwagi                       │
+├──────────────────────────────────┼────────────┼─────────────────────────────┤
+│ Działka 800m² (małe miasto)      │ 130.000 zł │ Bytom, Zawiercie, Piekary   │
+│ Projekt gotowy z adaptacją       │ 12.000 zł  │ gotoweprojekty.pl           │
+│ Pozwolenie na budowę + WZ       │ 5.000 zł   │ Opłaty urzędowe             │
+│ Przyłącze wody/kanalizacji       │ 5.000 zł   │ Jeśli w ulicy               │
+│ Przyłącze gazu                   │ 4.000 zł   │ PSG                         │
+│ Przyłącze energii (Tauron)       │ 0 zł       │ Do 50kW gratis              │
+│ Nadzór (kierownik budowy)        │ 5.000 zł   │ Mniej bo duża firma sama    │
+│ Ubezpieczenie budowy CAR         │ 8.000 zł   │ Więcej bo duży kontrakt     │
+│ Nieprzewidziane 10%              │ 49.000 zł  │ Wyższa rezerwa (duża firma) │
+├──────────────────────────────────┼────────────┼─────────────────────────────┤
+│ RAZEM DODATKOWE                  │ 218.000 zł │                             │
+└──────────────────────────────────┴────────────┴─────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 3: KOSZT WYKOŃCZENIA (SYSTEM GOSPODARCZY — TY ROBISZ)
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────────────────────────────────────┬──────┬──────────┬──────────┬──────────────┐
+│ Pozycja                                  │ Ilość│ Cena/szt │ Razem    │ Uwagi        │
+├──────────────────────────────────────────┼──────┼──────────┼──────────┼──────────────┤
+│ Panele laminowane 7mm (najtańsze)        │340m² │ 14 zł/m² │ 4.760 zł │ Montaż SAM    │
+│ Listwy + podkład                         │  kpl │ 2.370 zł │ 2.370 zł │               │
+│ Płytki łazienkowe (ściana + podłoga)     │120m² │ 16 zł/m² │ 1.920 zł │ Najtańsze     │
+│ Klej + fuga + narzędzia                  │  kpl │ 600 zł   │ 600 zł   │               │
+│ Montaż płytek (TANIA EKIPA)              │120m² │ 25 zł/m² │ 3.000 zł │ Zamiast sam   │
+│ Zestaw kuchenny (szafka + blat + zlew)   │  12  │ 400 zł   │ 4.800 zł │ Montaż SAM    │
+│ Płyta indukcyjna 2-polowa                │  12  │ 150 zł   │ 1.800 zł │               │
+│ Lodówka mała 90L                         │  12  │ 450 zł   │ 5.400 zł │               │
+│ Czajnik                                  │  12  │ 30 zł    │ 360 zł   │               │
+│ Piekarnik mały (tylko 6 większych)       │   6  │ 200 zł   │ 1.200 zł │               │
+│ Lustra + wieszaki + półki łazienkowe     │  12  │ 80 zł    │ 960 zł   │               │
+│ Rolety okienne najtańsze                 │  36  │ 15 zł    │ 540 zł   │               │
+│ Kosze na śmieci + wycieraczki            │  12  │ 20 zł    │ 240 zł   │               │
+├──────────────────────────────────────────┼──────┼──────────┼──────────┼──────────────┤
+│ RAZEM WYKOŃCZENIE (MIN)                  │      │          │ 27.950 zł│ ~28.000 zł   │
+├──────────────────────────────────────────┼──────┼──────────┼──────────┼──────────────┤
+│ Opcjonalnie meble: łóżko, stół, szafa   │  10  │  830 zł  │ 8.300 zł │               │
+│ RAZEM WYKOŃCZENIE (Z MEBLAMI)           │      │          │ 36.250 zł│ ~40.000 zł   │
+└──────────────────────────────────────────┴──────┴──────────┴──────────┴──────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 4: CAŁKOWITY KOSZT INWESTYCJI — 3 WARIANTY
+────────────────────────────────────────────────────────────────────────────────
+
+┌───────────────────────────────────────────┬──────────────┬─────────────────────┐
+│ WARIANCIE                                │ DUŻA FIRMA + │ DUŻA FIRMA +        │
+│                                          │ WYKOŃCZENIE  │ WYKOŃCZENIE Z       │
+│                                          │ MIN (bez meb.)│ MEBLAMI             │
+├───────────────────────────────────────────┼──────────────┼─────────────────────┤
+│ Budowa (materiały + robocizna duża firma)│ 486.000 zł   │ 486.000 zł          │
+│ Działka                                  │ 130.000 zł   │ 130.000 zł          │
+│ Formalności (projekt, pozw., przyłącza)  │ 26.000 zł    │ 26.000 zł           │
+│ Nadzór + ubezpieczenie                   │ 13.000 zł    │ 13.000 zł           │
+│ Nieprzewidziane 10%                      │ 49.000 zł    │ 49.000 zł           │
+│ WYKOŃCZENIE (system gospodarczy)         │ 28.000 zł    │ 40.000 zł           │
+├───────────────────────────────────────────┼──────────────┼─────────────────────┤
+│ CAŁKOWITY KOSZT                           │ 732.000 zł   │ 744.000 zł          │
+├───────────────────────────────────────────┼──────────────┼─────────────────────┤
+│ Koszt na kawalerkę 40m²                  │ 48.800 zł    │ 49.600 zł           │
+│ Koszt na większe 60m²                    │ 73.200 zł    │ 74.400 zł           │
+│ Koszt na m² PU                           │ 1.408 zł/m²  │ 1.431 zł/m²         │
+└───────────────────────────────────────────┴──────────────┴─────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 5: PRZYCHODY Z NAJMU
+────────────────────────────────────────────────────────────────────────────────
+
+5.1. Stawki (małe miasto śląskie)
+
+┌──────────────────────┬──────────────────────┬────────────────────────────┐
+│ TYP                  │ WYKOŃCZONE MIN       │ WYKOŃCZONE Z MEBLAMI     │
+│                      │ (bez mebli)          │ (gotowe do zamieszkania)  │
+├──────────────────────┼──────────────────────┼────────────────────────────┤
+│ Kawalerka 40m²       │ 1.100 zł/mies.       │ 1.300 zł/mies.            │
+│ Większe 60m²         │ 1.500 zł/mies.       │ 1.700 zł/mies.            │
+└──────────────────────┴──────────────────────┴────────────────────────────┘
+
+5.2. Przychód miesięczny
+
+WARIANT MIN:   10×1.100 + 2×1.500 = 14.000 zł/mies. = 168.000 zł/rok
+WARIANT MEBLE: 10×1.300 + 2×1.700 = 16.400 zł/mies. = 196.800 zł/rok
+
+5.3. Koszty operacyjne (roczne)
+
+┌───────────────────────────────────┬────────────────┬────────────────────┐
+│ Koszt                             │ MIN            │ Z MEBLAMI          │
+├───────────────────────────────────┼────────────────┼────────────────────┤
+│ Pustostany 6%                     │ 10.080 zł      │ 11.808 zł          │
+│ Zarządzanie 5%                    │ 8.400 zł       │ 9.840 zł           │
+│ Podatek od nieruchomości          │ 3.000 zł       │ 3.000 zł           │
+│ Ubezpieczenie                     │ 1.500 zł       │ 1.500 zł           │
+│ Media wspólne                     │ 3.600 zł       │ 3.600 zł           │
+│ Konserwacja i naprawy 8%          │ 13.440 zł      │ 15.744 zł          │
+├───────────────────────────────────┼────────────────┼────────────────────┤
+│ RAZEM KOSZTY                      │ 40.020 zł      │ 45.492 zł          │
+└───────────────────────────────────┴────────────────┴────────────────────┘
+
+5.4. Dochód netto roczny (NOI)
+
+MIN:    168.000 - 40.020 = 127.980 zł/rok
+MEBLE:  196.800 - 45.492 = 151.308 zł/rok
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 6: ROI — GOTÓWKA (bez kredytu)
+────────────────────────────────────────────────────────────────────────────────
+
+┌─────────────────────────────────────┬──────────────────┬──────────────────┐
+│ WSKAŹNIK                            │ MIN              │ Z MEBLAMI         │
+├─────────────────────────────────────┼──────────────────┼──────────────────┤
+│ Całkowity koszt                     │ 732.000 zł       │ 744.000 zł        │
+│ Dochód netto roczny                 │ 127.980 zł       │ 151.308 zł        │
+│                                     │                  │                   │
+│ RENTAL YIELD                        │ 17,5%            │ 20,3%             │
+│ OKRES ZWROTU                        │ 5,7 roku         │ 4,9 roku          │
+│                                     │                  │                   │
+│ Dochód miesięczny netto             │ 10.665 zł        │ 12.609 zł         │
+└─────────────────────────────────────┴──────────────────┴──────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 7: ROI — Z KREDYTEM (70% LTV)
+────────────────────────────────────────────────────────────────────────────────
+
+Zakładam:
+- Kredyt: 70% wartości inwestycji
+- Oprocentowanie: 7,5% (WIBOR 3M 5,5% + 2% marża)
+- Okres: 25 lat
+
+┌───────────────────────────────────────────┬────────────────┬────────────────┐
+│ Pozycja                                   │ MIN            │ Z MEBLAMI      │
+├───────────────────────────────────────────┼────────────────┼────────────────┤
+│ Całkowity koszt                           │ 732.000 zł     │ 744.000 zł     │
+│ WKŁAD WŁASNY (30%)                        │ 219.600 zł     │ 223.200 zł     │
+│ KREDYT (70%)                              │ 512.400 zł     │ 520.800 zł     │
+│                                           │                │                │
+│ Rata miesięczna (7,5%, 25 lat)            │ 3.795 zł       │ 3.857 zł       │
+│ Rata roczna                               │ 45.540 zł      │ 46.284 zł      │
+│                                           │                │                │
+│ NOI roczne                                │ 127.980 zł     │ 151.308 zł     │
+│ Cash flow roczny (NOI - rata)             │ 82.440 zł      │ 105.024 zł     │
+│ Cash flow miesięczny                      │ 6.870 zł       │ 8.752 zł       │
+│                                           │                │                │
+│ CASH-ON-CASH ROI (cash flow / wkład)      │ 37,5%          │ 47,0%          │
+│ OKRES ZWROTU wkładu własnego              │ 2,7 roku       │ 2,1 roku       │
+└───────────────────────────────────────────┴────────────────┴────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 8: PORÓWNANIE 3 STRATEGII
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────────────────────────────────────┬────────────────┬────────────────┬────────────────┐
+│ WSKAŹNIK                                 │ SYSTEM GOSP.   │ DUŻA FIRMA +   │ DUŻA FIRMA     │
+│                                          │ (na wszystkim) │ WYKOŃCZENIE    │ (na wszystkim) │
+├──────────────────────────────────────────┼────────────────┼────────────────┼────────────────┤
+│ Koszt całkowity                          │ ~589.000 zł    │ ~744.000 zł    │ ~976.000 zł    │
+│ (z działką i wykończeniem)               │                │                │ (pod klucz V1) │
+│                                          │                │                │                │
+│ Koszt na kawalerkę                       │ ~39.000 zł     │ ~49.600 zł     │ ~65.000 zł     │
+│                                          │                │                │                │
+│ RENTAL YIELD (bez kredytu)              │ 25,7%          │ 20,3%          │ 13,0%          │
+│ OKRES ZWROTU                             │ 3,9 roku       │ 4,9 roku       │ 7,7 roku       │
+│                                          │                │                │                │
+│ Z KREDYTEM:                              │                │                │                │
+│ Cash flow miesięczny po racie            │ 9.559 zł       │ 8.752 zł       │ 5.572 zł       │
+│ Cash-on-cash ROI                         │ 64,8%          │ 47,0%          │ 22,7%          │
+│ Zwrot wkładu własnego                    │ 1,5 roku       │ 2,1 roku       │ 4,4 roku       │
+│                                          │                │                │                │
+│ TWOJA PRACA                              │ DUŻO (sam      │ ŚREDNIO        │ MAŁO           │
+│                                          │ ogarniasz      │ (tylko          │ (oddajesz      │
+│                                          │ wszystko)      │ wykończenie)   │ klucz firmie)  │
+└──────────────────────────────────────────┴────────────────┴────────────────┴────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 9: PODSUMOWANIE
+────────────────────────────────────────────────────────────────────────────────
+
+Twój wybór (duża firma + ty wykańczasz) to ZŁOTY ŚRODEK:
+
+✅ **Nie musisz ogarniać budowy** — duża firma robi SSZ + instalacje + tynki + malowanie
+✅ **Oszczędzasz na wykończeniu** (robisz sam + tanie ekipy) → 30-40k zamiast 80-100k
+✅ **Koszt całkowity: ~732-744k** (zamiast 976k w V1)
+✅ **Rental yield: 17,5-20,3%** (wciąż 2x lepiej niż rynek)
+✅ **Z kredytem: cash flow 6.870-8.752 zł/mies. czystego**
+✅ **Zwrot wkładu własnego w 2-3 lata**
+✅ **Kawalerka kosztuje Cię 49k, a możesz ją wynająć za 1.300 zł/mies.**
+
+────────────────────────────────────────────────────────────────────────────────
+NAJWAŻNIEJSZE LICZBY:
+────────────────────────────────────────────────────────────────────────────────
+
+| Koszt całkowity | 732.000 - 744.000 zł |
+| Rental yield | 17,5% - 20,3% |
+| Cash flow mies. (kredyt) | 6.870 - 8.752 zł |
+| Cash-on-cash ROI | 37,5% - 47,0% |
+| Kawalerka koszt | 49.000 zł |
+| Kawalerka czynsz | 1.300 zł/mies. |
+| Zwrot wkładu własnego | 2,1 - 2,7 roku |
+
+────────────────────────────────────────────────────────────────────────────────
+PORÓWNANIE: Twój wybór vs gdybyś wynajmował za gotówkę
+────────────────────────────────────────────────────────────────────────────────
+
+Mieszkanie 40m² w Bytomiu/Zawierciu: ~180.000-220.000 zł (rynek wtórny)
+   → Czynsz: 1.200-1.500 zł/mies.
+   → Rental yield: 7-9%
+   → Zwrot: 12-15 lat
+
+TWÓJ PROJEKT (kawalerka 40m²): 49.000 zł kosztu
+   → Czynsz: 1.300 zł/mies.
+   → Rental yield: 20%
+   → Zwrot: 5 lat
+
+**Twój koszt jest 4x niższy niż kupno gotowego mieszkania!**
+
+────────────────────────────────────────────────────────────────────────────────
+JAK ZNAJDZIESZ DZIAŁKĘ — MÓW, PRZELICZYMY NA TWOJĄ LOKALIZACJĘ!
+────────────────────────────────────────────────────────────────────────────────

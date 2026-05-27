@@ -1,0 +1,397 @@
+================================================================================
+  ORZEŁ HOLDINGS — KALKULACJA ROI PO TANIM WYKOŃCZENIU (V2+)
+  "Rób samemu, tanie ekipy, najtańsze materiały"
+  Śląsk, małe miasto | Czerwiec 2026
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 1: CO JUŻ MASZ W V2 (co jest już wliczone w ~540k)
+────────────────────────────────────────────────────────────────────────────────
+
+✅ STAN SUROWY ZAMKNIĘTY:
+   - Fundamenty + ściany + strop + dach + okna + drzwi
+   - Ocieplenie + tynk zewnętrzny
+
+✅ INSTALACJE:
+   - Hydraulika (rury, piony)
+   - CO (piec gazowy, grzejniki, rury)
+   - Elektryka (kable, gniazdka, rozdzielnica, LEDy)
+
+✅ TYNKI + WYLEWKI:
+   - Tynki gipsowe maszynowe na ściany i sufity
+   - Wylewka samopoziomująca na podłogi
+
+✅ MALOWANIE:
+   - Ściany białe farbą emulsyjną (2 warstwy)
+
+✅ ARMUTARA PODSTAWOWA (już w kosztorysie):
+   - WC kompakt 12 szt. ✓
+   - Umywalka ceramiczna 12 szt. ✓
+   - Bateria umywalkowa 12 szt. ✓
+   - Brodzik + bateria prysznicowa 12 szt. ✓
+   - Zawory, syfony, armatura drobna ✓
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 2: CO MUSISZ DOKUPIĆ I ZROBIĆ (tanie wykończenie samemu)
+────────────────────────────────────────────────────────────────────────────────
+
+2.1. Panele podłogowe (NAJTAŃSZE, montaż własny)
+
+┌──────────────────────────────┬──────┬──────────┬──────────┬─────────────────┐
+│ Pozycja                      │ Ilość│ Cena/szt │ Razem    │ Uwagi           │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ Panele laminowane 7mm        │340m² │ 14 zł/m² │ 4.760 zł │ Bricoman marka  │
+│ (klasa 21, najtańsze)       │      │          │          │ własna ~13/m²   │
+│ Listwy progowe + przypodłog. │ 450mb│  3 zł/mb │ 1.350 zł │ plastikowe      │
+│ Podkład pod panele (pianka)  │340m² │  3 zł/m² │ 1.020 zł │ najtańszy 2mm   │
+│ Montaż (ROBISZ SAM)          │   —  │   0 zł   │   0 zł   │ Oszczędność     │
+│                              │      │          │          │ ~2.000-3.000 zł │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ RAZEM PANELE                 │      │          │ 7.130 zł │                 │
+└──────────────────────────────┴──────┴──────────┴──────────┴─────────────────┘
+
+2.2. Płytki łazienkowe (NAJTAŃSZE, tania ekipa lub sam)
+
+┌──────────────────────────────┬──────┬──────────┬──────────┬─────────────────┐
+│ Pozycja                      │ Ilość│ Cena/szt │ Razem    │ Uwagi           │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ Płytki ścienne biały połysk  │ 80m² │ 14 zł/m² │ 1.120 zł │ Bricoman najtań-│
+│ 25x40 (łazienka ~7m²/szt)   │      │          │          │ sze ~12/m²      │
+│ Płytki podłogowe gres 30x30  │ 40m² │ 18 zł/m² │ 720 zł   │ Castorama       │
+│ Klej + fuga + krzyżyki      │ 12kpl│ 40 zł/kpl│ 480 zł   │                   │
+│ Montaż (TANIA EKIPA lub sam) │120m² │ 25 zł/m² │ 3.000 zł │ lub sam = 0 zł  │
+│ Cięcie płytek + narzędzia   │   —  │ 200 zł   │ 200 zł   │                    │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ RAZEM PŁYTKI                 │      │          │ 5.520 zł │ lub 2.520 zł    │
+│                              │      │          │          │ (jak sam zrobisz)│
+└──────────────────────────────┴──────┴──────────┴──────────┴─────────────────┘
+
+2.3. Meble kuchenne (NAJTAŃSZE ZESTAWY)
+
+┌──────────────────────────────┬──────┬──────────┬──────────┬─────────────────┐
+│ Pozycja                      │ Ilość│ Cena/szt │ Razem    │ Uwagi           │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ Zestaw kuchenny (szafka pod- │  12  │ 400 zł   │ 4.800 zł │ IKEA METOD      │
+│ stawowa + blat + zlewozmywak│      │          │          │ najprostszy lub │
+│ + bateria kuchenna)          │      │          │          │ Bricoman zestaw │
+│ Montaż (SAM)                 │ 12   │   0 zł   │   0 zł   │ oszczędność     │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ RAZEM MEBLE KUCHENNE         │      │          │ 4.800 zł │                 │
+└──────────────────────────────┴──────┴──────────┴──────────┴─────────────────┘
+
+2.4. AGD (NAJTAŃSZE, tylko to co niezbędne)
+
+┌──────────────────────────────┬──────┬──────────┬──────────┬─────────────────┐
+│ Pozycja                      │ Ilość│ Cena/szt │ Razem    │ Uwagi           │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ Płyta indukcyjna 2-polowa    │  12  │ 150 zł   │ 1.800 zł │ Media Markt     │
+│ Lodówka mała 90L             │  12  │ 450 zł   │ 5.400 zł │ Biedronka/Carrefour|
+│ Czajnik bezprzewodowy        │  12  │  30 zł   │  360 zł │                   │
+│ Mały piekarnik (opcjonalnie) │   6  │ 200 zł   │ 1.200 zł │ tylko dla więk- │
+│                              │      │          │          │ szych mieszkań   │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ RAZEM AGD                    │      │          │ 8.760 zł │                 │
+└──────────────────────────────┴──────┴──────────┴──────────┴─────────────────┘
+
+2.5. Wyposażenie łazienki + dodatki
+
+┌──────────────────────────────┬──────┬──────────┬──────────┬─────────────────┐
+│ Pozycja                      │ Ilość│ Cena/szt │ Razem    │ Uwagi           │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ Lustro łazienkowe 40x60      │  12  │  35 zł   │  420 zł  │ Castorama       │
+│ Wieszak + uchwyt na ręczniki │  12  │  25 zł   │  300 zł  │                   │
+│ Półka łazienkowa             │  12  │  20 zł   │  240 zł  │                   │
+│ Zasłona prysznicowa + karnisz│  12  │  30 zł   │  360 zł  │                   │
+│ Roleta okienna (najtańsza)   │  36  │  15 zł   │  540 zł  │ tylko okna duże  │
+│ Wycieraczka przed wejściem   │  12  │  10 zł   │  120 zł  │                   │
+│ Kosz na śmieci               │  12  │  10 zł   │  120 zł  │                   │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ RAZEM DODATKI                │      │          │ 2.100 zł │                 │
+└──────────────────────────────┴──────┴──────────┴──────────┴─────────────────┘
+
+2.6. Opcjonalnie: meble do pokoju (pod najem)
+
+┌──────────────────────────────┬──────┬──────────┬──────────┬─────────────────┐
+│ Pozycja                      │ Ilość│ Cena/szt │ Razem    │ Uwagi           │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ Łóżko (stelaż + materac)     │  10  │ 300 zł   │ 3.000 zł │ najtańsze z IKEA│
+│ Stół + 2 krzesła             │  10  │ 200 zł   │ 2.000 zł │ składane        │
+│ Szafa IKEA (najprostsza)     │  10  │ 250 zł   │ 2.500 zł │                   │
+│ Biurko (małe)                │  10  │  80 zł   │  800 zł  │                   │
+├──────────────────────────────┼──────┼──────────┼──────────┼─────────────────┤
+│ RAZEM MEBLE (opcjonalnie)    │  10  │          │ 8.300 zł │ Można skipnąć   │
+└──────────────────────────────┴──────┴──────────┴──────────┴─────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+2.7. PODSUMOWANIE KOSZTU WYKOŃCZENIA
+────────────────────────────────────────────────────────────────────────────────
+
+┌───────────────────────────────────────────┬──────────────┬──────────────────┐
+│ KATEGORIA                                 │ WARIANT MIN  │ WARIANT Z MEBLAMI│
+│                                           │ (bez mebli)  │ (pod najem)      │
+├───────────────────────────────────────────┼──────────────┼──────────────────┤
+│ Panele podłogowe (sam montaż)             │ 7.130 zł     │ 7.130 zł         │
+│ Płytki łazienkowe (tania ekipa 25/m²)     │ 5.520 zł     │ 5.520 zł         │
+│ Meble kuchenne (sam montaż)               │ 4.800 zł     │ 4.800 zł         │
+│ AGD                                       │ 8.760 zł     │ 8.760 zł         │
+│ Dodatki (lustra, rolety, wieszaki)        │ 2.100 zł     │ 2.100 zł         │
+│ Meble do pokoju (łóżko, stół, szafa)      │ —            │ 8.300 zł         │
+├───────────────────────────────────────────┼──────────────┼──────────────────┤
+│ RAZEM WYKOŃCZENIE                         │ ~28.310 zł   │ ~36.610 zł       │
+│ RAZEM ZAOKRĄGLONE                         │ ~30.000 zł   │ ~40.000 zł       │
+└───────────────────────────────────────────┴──────────────┴──────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 3: CAŁKOWITY KOSZT INWESTYCJI (V2 + WYKOŃCZENIE)
+────────────────────────────────────────────────────────────────────────────────
+
+┌───────────────────────────────────────────┬──────────────┬──────────────────┐
+│ POZYCJA                                   │ WARIANT MIN  │ WARIANT Z MEBLAMI│
+├───────────────────────────────────────────┼──────────────┼──────────────────┤
+│ V2 (budowa SSZ+inst+tynki+mal)           │ ~353.000 zł  │ ~353.000 zł      │
+│ Działka (800m² małe miasto)               │ ~130.000 zł  │ ~130.000 zł      │
+│ Projekt + pozwolenia + przyłącza           │ ~26.000 zł   │ ~26.000 zł       │
+│ Nadzór + ubezpieczenie                     │ ~15.000 zł   │ ~15.000 zł       │
+│ Nieprzewidziane 8%                         │ ~25.000 zł   │ ~25.000 zł       │
+│ WYKOŃCZENIE (tanie, samodzielne)           │ ~30.000 zł   │ ~40.000 zł       │
+├───────────────────────────────────────────┼──────────────┼──────────────────┤
+│ CAŁKOWITY KOSZT INWESTYCJI                │ ~579.000 zł  │ ~589.000 zł      │
+├───────────────────────────────────────────┼──────────────┼──────────────────┤
+│ Koszt na kawalerkę (40m²)                │ ~38.600 zł   │ ~39.300 zł       │
+│ Koszt na większe (60m²)                  │ ~58.000 zł   │ ~59.000 zł       │
+└───────────────────────────────────────────┴──────────────┴──────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 4: PRZYCHODY Z NAJMU (małe miasto Śląsk, czerwiec 2026)
+────────────────────────────────────────────────────────────────────────────────
+
+4.1. Stawki najmu (małe miasto śląskie — Bytom, Zawiercie, Piekary Śl.)
+
+┌──────────────────────┬────────────────┬──────────────────┬──────────────────┐
+│ TYP MIESZKANIA       │ STAN SUROWY    │ PO WYKOŃCZENIU   │ PO WYKOŃCZENIU   │
+│                      │ (surowe ściany)│ (MIN, bez mebli) │ (Z MEBLAMI)      │
+├──────────────────────┼────────────────┼──────────────────┼──────────────────┤
+│ Kawalerka 40m²       │ 800-900 zł/mc │ 1.100-1.300 zł/mc│ 1.300-1.500 zł/mc│
+│ Mieszkanie 60m²      │ 1.200-1.400   │ 1.500-1.800      │ 1.700-2.000      │
+└──────────────────────┴────────────────┴──────────────────┴──────────────────┘
+
+Przyjmuję stawki KONSERWATYWNE (pesymistyczne):
+- Kawalerka po wykończeniu min: 1.100 zł/mies.
+- Kawalerka z meblami: 1.300 zł/mies.
+- Większe z meblami: 1.700 zł/mies.
+
+4.2. Miesięczny przychód
+
+WARIANT MIN (bez mebli, ale wykończone):
+  10 kawalerek × 1.100 zł = 11.000 zł
+  2 większe × 1.500 zł    =  3.000 zł
+  ─────────────────────────────
+  RAZEM MIESIĘCZNIE:        14.000 zł
+  RAZEM ROCZNIE:           168.000 zł
+
+WARIANT Z MEBLAMI:
+  10 kawalerek × 1.300 zł = 13.000 zł
+  2 większe × 1.700 zł    =  3.400 zł
+  ─────────────────────────────
+  RAZEM MIESIĘCZNIE:        16.400 zł
+  RAZEM ROCZNIE:           196.800 zł
+
+4.3. Koszty operacyjne (ROCZNIE)
+
+┌───────────────────────────────────┬─────────────────┬─────────────────────┐
+│ KOSZT                             │ WARIANT MIN     │ WARIANT Z MEBLAMI   │
+├───────────────────────────────────┼─────────────────┼─────────────────────┤
+│ Pustostany (średnio 6% rocznie)   │ 10.080 zł       │ 11.808 zł           │
+│ Koszty zarządzania (5%)           │ 8.400 zł        │ 9.840 zł            │
+│ Podatek od nieruchomości          │ 3.000 zł        │ 3.000 zł            │
+│ Ubezpieczenie nieruchomości       │ 1.500 zł        │ 1.500 zł            │
+│ Media wspólne (śmieci, woda)      │ 3.600 zł        │ 3.600 zł            │
+│ Konserwacja i naprawy (8%)        │ 13.440 zł       │ 15.744 zł           │
+├───────────────────────────────────┼─────────────────┼─────────────────────┤
+│ RAZEM KOSZTY OPERACYJNE           │ ~40.020 zł      │ ~45.492 zł          │
+│ ~% przychodu                      │ ~24%            │ ~23%                │
+└───────────────────────────────────┴─────────────────┴─────────────────────┘
+
+4.4. Dochód operacyjny netto (NOI)
+
+WARIANT MIN:    168.000 - 40.020 = 127.980 zł/rok
+WARIANT Z MEBLAMI: 196.800 - 45.492 = 151.308 zł/rok
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 5: ANALIZA ROI (RENTOWNOŚĆ INWESTYCJI)
+────────────────────────────────────────────────────────────────────────────────
+
+5.1. ROI podstawowy (bez kredytu, gotówka)
+
+┌─────────────────────────────────────┬──────────────────┬──────────────────┐
+│ WSKAŹNIK                            │ WARIANT MIN      │ WARIANT Z MEBLAMI│
+├─────────────────────────────────────┼──────────────────┼──────────────────┤
+│ Całkowita inwestycja                │ ~579.000 zł      │ ~589.000 zł      │
+│ Roczny dochód netto (NOI)           │ 127.980 zł       │ 151.308 zł       │
+│                                     │                  │                  │
+│ RENTAL YIELD (NOI / Inwestycja)     │ 22,1%            │ 25,7%            │
+│ OKRES ZWROTU (Invest / NOI)         │ 4,5 roku         │ 3,9 roku         │
+│                                     │                  │                  │
+│ Miesięczny dochód netto             │ 10.665 zł        │ 12.609 zł        │
+│ Dochód na kawalerkę/mies. netto     │ 889 zł           │ 1.051 zł         │
+└─────────────────────────────────────┴──────────────────┴──────────────────┘
+
+⚠ TO SĄ WYJĄTKOWO WYSOKIE STÓPKI ZWROTU!
+   Norma na rynku mieszkaniowym w PL: 5-8% (Warszawa), 8-12% (mniejsze miasta).
+   Tutaj: 22-26% bo:
+   - Budujesz sam (zamiast kupować gotowiec)
+   - System gospodarczy (oszczędność 47% na robociźnie)
+   - Tanie wykończenie samemu
+   - Tania działka (małe miasto)
+
+5.2. ROI z dźwignią finansową (kredyt 70% LTV)
+
+Zakładam:
+- Wkład własny: 30% = ~177.000 zł
+- Kredyt: 70% = ~412.000 zł
+- Oprocentowanie: WIBOR 3M (~5,5%) + marża 2% = 7,5%
+- Okres: 25 lat
+- Rata miesięczna: ~3.050 zł (kredyt 412k, 7,5%, 25 lat)
+
+┌─────────────────────────────────────┬──────────────────┬──────────────────┐
+│ WSKAŹNIK                            │ WARIANT MIN      │ WARIANT Z MEBLAMI│
+├─────────────────────────────────────┼──────────────────┼──────────────────┤
+│ Wkład własny (30%)                  │ ~177.000 zł      │ ~177.000 zł      │
+│ NOI roczne                          │ 127.980 zł       │ 151.308 zł       │
+│ Rata kredytu roczna (12 × 3.050)    │ 36.600 zł        │ 36.600 zł        │
+│                                     │                  │                  │
+│ Cash flow po kredycie (roczny)      │ 91.380 zł        │ 114.708 zł       │
+│ Cash flow miesięczny                │ 7.615 zł         │ 9.559 zł         │
+│                                     │                  │                  │
+│ CASH-ON-CASH ROI (CF / wkład własny)│ 51,6%            │ 64,8%            │
+│ OKRES ZWROTU wkładu własnego        │ 1,9 roku         │ 1,5 roku         │
+└─────────────────────────────────────┴──────────────────┴──────────────────┘
+
+⚠ DŹWIGNIA FINANSOWA:
+   - Wkładasz 177k własne
+   - Po spłacie kredytu zostaje Ci 7.615-9.559 zł/mies. CZYSTEGO
+   - Zwrot wkładu własnego w 1,5-2 lata!
+   - Po 25 latach masz 12 mieszkań wartych ~3-4 mln zł
+
+5.3. Portfel po 10 latach (aprecjacja 3% rocznie)
+
+┌─────────────────────────────────────┬──────────────────┬──────────────────┐
+│ WSKAŹNIK                            │ WARIANT MIN      │ WARIANT Z MEBLAMI│
+├─────────────────────────────────────┼──────────────────┼──────────────────┤
+│ Wartość nieruchomości dziś          │ 709.000 zł       │ 719.000 zł       │
+│                                     │ (579k+130k ziemia)│                  │
+│ Wartość po 10 latach (3% r/r)      │ ~959.000 zł      │ ~973.000 zł      │
+│ Skumulowany dochód z najmu (10 lat) │ 1.279.800 zł     │ 1.513.080 zł     │
+│ Skumulowany dochód NETTO po         │ 913.800 zł       │ 1.147.080 zł     │
+│ kosztach operacyjnych               │                  │                  │
+│                                     │                  │                  │
+│ ŁĄCZNIE PO 10 LATACH               │ ~1.872.800 zł    │ ~2.120.080 zł    │
+│ (wartość + dochód netto)            │                  │                  │
+│                                     │                  │                  │
+│ ROI NA KAPITALE WŁASNYM (177k)      │ ~958%            │ ~1.098%          │
+│ ŚREDNI ROCZNY ZWROT (CAGR)         │ ~26,3%           │ ~27,8%           │
+└─────────────────────────────────────┴──────────────────┴──────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 6: PORÓWNANIE — SPRZEDAŻ vs WYNAJEM
+────────────────────────────────────────────────────────────────────────────────
+
+6.1. Gdybyś sprzedał (zamiast wynajmować)
+
+┌───────────────────────────────────────────┬────────────────────────────────┐
+│ Cena sprzedaży za kawalerkę 40m²          │ 130.000 - 160.000 zł           │
+│ Cena sprzedaży za większe 60m²            │ 180.000 - 220.000 zł           │
+│                                           │                                │
+│ Przychód ze sprzedaży (10×145k+2×200k)   │ 1.850.000 zł                   │
+│ Koszt inwestycji                          │ ~589.000 zł                    │
+│ ZYSK BRUTTO                               │ 1.261.000 zł                   │
+│ MARŻA                                     │ 214%                           │
+│                                           │                                │
+│ CIT (19% spółka)                          │ 239.590 zł                     │
+│ ZYSK NETTO                                │ 1.021.410 zł                   │
+│ ROI NETTO                                 │ 173%                           │
+└───────────────────────────────────────────┴────────────────────────────────┘
+
+6.2. Porównanie: WYNAJEM vs SPRZEDAŻ (po 10 latach)
+
+┌──────────────────────────────┬──────────────────┬──────────────────┐
+│                              │ WYNAJEM (z mebl.)│ SPRZEDAŻ         │
+├──────────────────────────────┼──────────────────┼──────────────────┤
+│ Całkowity zysk               │ ~1.531.080 zł    │ ~1.021.410 zł    │
+│ Miesięcznie (średnio)        │ ~12.759 zł       │ (jednorazowo)    │
+│ Ryzyko                       │ niskie-średnie   │ niskie           │
+│ Praca                         │ ciągła           │ jednorazowa      │
+│ Skalowalność (następny projekt)│ dochód pasywny  │ kapitał na nowy  │
+│ Podatek                       │ ryczałt 8,5%     │ CIT 19%          │
+└──────────────────────────────┴──────────────────┴──────────────────┘
+
+REKOMENDACJA: WYNAJEM daje więcej po 10 latach (+50% zysku)
+              i zapewnia stały dochód pasywny do życia.
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 7: PODATKI (optymalizacja)
+────────────────────────────────────────────────────────────────────────────────
+
+Jako spółka z o.o. (Orzeł Holdings):
+
+PRZYCHODY Z NAJMU → opodatkowane CIT 19%
+  - Możesz wybrać estoński CIT (ryczałt od dochodów spółek)
+  - 0% podatku jeśli zyski zostają w spółce (na rozwój, kolejne inwestycje)
+  - 10% dopiero przy wypłacie dywidendy
+
+ALTERNATYWA: Najem prywatny (poza spółką)
+  - Ryczałt 8,5% do 100.000 zł przychodu, potem 12,5%
+  - Prostsze rozliczenia
+  - Ale: brak ochrony majątkowej spółki
+
+REKOMENDACJA: Mieszkania na spółkę z estońskim CIT
+  - 0% podatku dopóki reinwestujesz zyski
+  - Możesz zrobić drugi taki projekt za 3-4 lata z środków z pierwszego
+
+────────────────────────────────────────────────────────────────────────────────
+CZĘŚĆ 8: PODSUMOWANIE — NAJWAŻNIEJSZE LICZBY
+────────────────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│  LICZBA                     │ WARTOŚĆ                                      │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Koszt V2 (budowa)           │ ~353.000 zł                                  │
+│ Działka                     │ ~130.000 zł                                  │
+│ Tanie wykończenie           │ ~30.000 - 40.000 zł                         │
+│                              │                                              │
+│ CAŁKOWITY KOSZT             │ ~579.000 - 589.000 zł                       │
+│                              │                                              │
+│ Przychód z najmu mies.      │ 14.000 - 16.400 zł                          │
+│ Dochód netto mies.          │ 10.665 - 12.609 zł                          │
+│ RENTAL YIELD                │ 22,1% - 25,7% (!!!                          │
+│ OKRES ZWROTU                │ 3,9 - 4,5 roku                               │
+│                              │                                              │
+│ Z kredytem 70%:             │                                              │
+│   Cash flow mies.           │ 7.615 - 9.559 zł                            │
+│   Cash-on-cash ROI          │ 51,6% - 64,8%                               │
+│   Zwrot wkładu w            │ 1,5 - 1,9 roku                              │
+│                              │                                              │
+│ WARTOŚĆ PORTFELA PO 10 LATACH│ ~2.000.000 - 2.100.000 zł                  │
+│ Z WKŁADU WŁASNEGO 177.000 ZŁ│ ~1.100% zwrotu (CAGR 27% rocznie)          │
+└────────────────────────────────────────────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+WNIOSEK: TO SIĘ OPŁA BARDZO!
+────────────────────────────────────────────────────────────────────────────────
+
+- Nawet w wariancie MIN (bez mebli, małe miasto): ~22% rental yield
+- Z kredytem: prawie 65% zwrotu na wkładzie własnym
+- Zwrot całej inwestycji w 4 lata
+- Po 10 latach masz ~2 mln zł portfela z wkładu 177k
+- To JEDNA Z NAJLEPSZYCH INWESTYCJI na rynku — bo budujesz sam+tanio
+
+⚠ UWAGA: to zakłada że:
+1. Znajdziesz działkę w dobrej cenie (100-150 zł/m²)
+2. System gospodarczy (poświęcisz czas na nadzór)
+3. Sam zrobisz część wykończenia (panele, meble)
+4. Stawki najmu nie spadną drastycznie
+5. Nieruchomość nie będzie stać pusta (pustostany <10%)
+
+────────────────────────────────────────────────────────────────────────────────
+JAK ZNAJDZIESZ DZIAŁKĘ — MÓW, DOPASUJEMY LICZBY DO KONKRETNEJ LOKALIZACJI!
+────────────────────────────────────────────────────────────────────────────────

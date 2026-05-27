@@ -1,0 +1,424 @@
+================================================================================
+  ORZEŁ HOLDINGS — PODSUMOWANIE INWESTYCJI V2 (PRZELICZONE NA TANIEJ)
+  Tylko: Stan Surowy + Instalacje + Tynki + Malowanie
+  Region: Śląsk | Data: Maj/Czerwiec 2026
+================================================================================
+
+SPIS TREŚCI:
+1. Dlaczego V2 jest tańsze?
+2. Porównanie kosztów V1 vs V2
+3. Szczegółowa robocizna — duże firmy vs małe ekipy vs system gospodarczy
+4. Koszt całkowity — 3 warianty wykonawców
+5. Gdzie szukać dalszych oszczędności
+6. Jak znaleźć tanie ekipy na Śląsku
+7. Harmonogram realizacji
+8. Ryzyka i strategie minimalizacji
+9. Co musisz dokończyć (co NIE wchodzi w zakres V2)
+10. Gotowość do działania — co teraz?
+
+================================================================================
+1. DLACZEGO V2 JEST TAŃSZE?
+================================================================================
+
+Poprzednia wersja (V1) zakładała budowę "pod klucz" z wszystkimi dodatkami:
+~976.000 zł za 12 mieszkań z ogrodem, parkingiem, pełnym wykończeniem.
+
+NOWA WERSJA (V2) to OKROJONY ZAKRES — tylko to, co niezbędne:
+→ STAN SUROWY ZAMKNIĘTY (dom stoi, zamknięty, ocieplony)
+→ INSTALACJE (woda, kanaliza, CO, gaz, elektryka)
+→ TYNKI (ściany gładkie, wylewki na podłogach)
+→ MALOWANIE (ściany białe, gotowe do zamieszkania)
+
+Czego NIE MA w V2 (oszczędność):
+- Wykończenia łazienek (płytki, kabiny) — można zrobić potem
+- Podłóg (panele, płytki) — tylko wylewka
+- Ogrodu (altana, ławki, grill, plac zabaw)
+- Parkingu z destruktu
+- Ogrodzenia (siatka)
+
+SZACUNKOWA OSZCZĘDNOŚĆ V2 vs V1: ~236.000 - 436.000 zł (-24% do -45%)
+
+================================================================================
+2. PORÓWNANIE KOSZTÓW V1 vs V2
+================================================================================
+
+┌─────────────────────────────────────┬──────────────────┬─────────────────────┐
+│ POZYCJA                             │ V1 (pod klucz)   │ V2 (SSZ+inst+tynki+ │
+│                                     │                  │     malowanie)      │
+├─────────────────────────────────────┼──────────────────┼─────────────────────┤
+│ Materiały brutto                    │ ~419.000 zł      │ ~211.000 zł         │
+│ Robocizna (system gosp.) brutto     │ ~247.000 zł      │ ~142.000 zł         │
+│ SUMA BUDOWA (bez działki)           │ ~666.000 zł      │ ~353.000 zł         │
+│ Działka (szac.)                     │ 180.000 zł       │ 120.000 - 150.000 zł│
+│ Projekt + pozwolenia                │ 30.000 zł        │ 17.000 zł           │
+│ Przyłącza                          │ 13.000 zł        │ 9.000 zł            │
+│ Nadzór                              │ 25.000 zł        │ 10.000 zł           │
+│ Ubezpieczenie                       │ 12.000 zł        │ 5.000 zł            │
+│ Nieprzewidziane                     │ 67.000 zł        │ ~25.000 zł          │
+├─────────────────────────────────────┼──────────────────┼─────────────────────┤
+│ RAZEM Z DZIAŁKĄ                     │ ~976.000 zł      │ ~540.000 - 570.000  │
+├─────────────────────────────────────┼──────────────────┼─────────────────────┤
+│ Koszt na m² PU                      │ ~1.877 zł/m²     │ ~1.038 zł/m²        │
+│ Koszt na kawalerkę 40m²             │ ~65.000 zł       │ ~36.000 zł          │
+│ Koszt na większe 60m²              │ ~100.000 zł      │ ~55.000 zł          │
+└─────────────────────────────────────┴──────────────────┴─────────────────────┘
+
+================================================================================
+3. SZCZEGÓŁOWA ROBOCIZNA — 3 WARIANTY WYKONAWCÓW
+================================================================================
+
+3.1. STAN SUROWY ZAMKNIĘTY (fundamenty + ściany + strop + dach + okna + izolacja)
+
+┌─────────────────────────┬───────────────┬──────────────┬──────────────────┐
+│ RODZAJ PRACY            │ DUŻA FIRMA    │ MAŁA EKIPA   │ SYSTEM GOSPODARCZY│
+│                         │ (zł brutto)   │ (zł brutto)  │ (zł brutto)       │
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ Fundamenty              │ 18.000        │ 14.000       │ 10.000            │
+│ Murowanie ścian         │ 35.000        │ 25.000       │ 18.000            │
+│ Strop Teriva           │ 22.000        │ 16.000       │ 12.000            │
+│ Więźba dachowa          │ 15.000        │ 11.000       │ 8.000             │
+│ Pokrycie dachu          │ 10.000        │ 7.000        │ 5.000             │
+│ Okna + drzwi zewn.     │ 5.000         │ 3.500        │ 2.500             │
+│ Ocieplenie + elewacja   │ 28.000        │ 20.000       │ 14.000            │
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ RAZEM SSZ               │ 133.000       │ 96.500       │ 69.500            │
+└─────────────────────────┴───────────────┴──────────────┴──────────────────┘
+
+RÓŻNICA: 133.000 zł (duża) vs 69.500 zł (gospodarczy) = 63.500 zł OSZCZĘDNOŚCI
+To jest 47% taniej w systemie gospodarczym!
+
+3.2. INSTALACJE
+
+┌─────────────────────────┬───────────────┬──────────────┬──────────────────┐
+│ RODZAJ PRACY            │ DUŻA FIRMA    │ MAŁA EKIPA   │ SYSTEM GOSPODARCZY│
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ Hydraulika wod-kan     │ 22.000        │ 17.000       │ 14.000            │
+│ CO + piec gazowy       │ 18.000        │ 14.000       │ 10.000            │
+│ Elektryka              │ 20.000        │ 15.000       │ 12.000            │
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ RAZEM INSTALACJE        │ 60.000        │ 46.000       │ 36.000            │
+└─────────────────────────┴───────────────┴──────────────┴──────────────────┘
+
+RÓŻNICA: 60.000 zł vs 36.000 = 24.000 zł oszczędności (40% taniej)
+⚠ UWAGA: instalacje wymagają UPRAWNIEŃ (SEP, gazowe) — lepiej małe ekipy
+   niż totalny system gospodarczy dla bezpieczeństwa.
+
+3.3. TYNKI (gipsowe maszynowe + wylewki)
+
+┌─────────────────────────┬───────────────┬──────────────┬──────────────────┐
+│ RODZAJ PRACY            │ DUŻA FIRMA    │ MAŁA EKIPA   │ SYSTEM GOSPODARCZY│
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ Tynki maszynowe (1700m2)│ 47.600        │ 37.400       │ 22.100            │
+│ Wylewki (450m2)         │ 6.750         │ 5.400        │ 4.000             │
+│ Narożniki + listwy      │ 2.000         │ 1.500        │ 1.000             │
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ RAZEM TYNKI             │ 56.350        │ 44.300       │ 27.100            │
+└─────────────────────────┴───────────────┴──────────────┴──────────────────┘
+
+RÓŻNICA: 56.350 zł vs 27.100 = 29.250 zł oszczędności (52% taniej!)
+NAJWIĘKSZA RÓŻNICA PROCENTOWA — tynki maszynowe to świetna okazja
+na oszczędność przy systemie gospodarczym.
+
+3.4. MALOWANIE (farba emulsyjna 2 warstwy)
+
+┌─────────────────────────┬───────────────┬──────────────┬──────────────────┐
+│ RODZAJ PRACY            │ DUŻA FIRMA    │ MAŁA EKIPA   │ SYSTEM GOSPODARCZY│
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ Malowanie 2x (1700m2)  │ 20.400        │ 15.300       │ 10.200            │
+│ Gruntowanie             │ 2.000         │ 1.500        │ 800               │
+│ Przygotowanie powierzchni│ 3.000        │ 2.000        │ 1.000             │
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ RAZEM MALOWANIE         │ 25.400        │ 18.800       │ 12.000            │
+└─────────────────────────┴───────────────┴──────────────┴──────────────────┘
+
+RÓŻNICA: 25.400 zł vs 12.000 = 13.400 zł oszczędności (53% taniej)
+
+3.5. PODSUMOWANIE ROBOCIZNY — WSZYSTKIE 4 ETAPY
+
+┌─────────────────────────┬───────────────┬──────────────┬──────────────────┐
+│ ETAP                    │ DUŻA FIRMA    │ MAŁA EKIPA   │ SYSTEM GOSPODARCZY│
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ Stan surowy zamknięty   │ 133.000       │ 96.500       │ 69.500            │
+│ Instalacje              │ 60.000        │ 46.000       │ 36.000            │
+│ Tynki                   │ 56.350        │ 44.300       │ 27.100            │
+│ Malowanie               │ 25.400        │ 18.800       │ 12.000            │
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ RAZEM ROBOCIZNA         │ 274.750       │ 205.600      │ 144.600           │
+├─────────────────────────┼───────────────┼──────────────┼──────────────────┤
+│ Czas realizacji         │ 2-3 miesiące  │ 3-5 miesięcy │ 4-7 miesięcy      │
+└─────────────────────────┴───────────────┴──────────────┴──────────────────┘
+
+ŁĄCZNA OSZCZĘDNOŚĆ (system gospodarczy vs duża firma):
+274.750 - 144.600 = 130.150 zł (-47%)
+
+================================================================================
+4. KOSZT CAŁKOWITY — 3 WARIANTY WYKONAWCÓW
+================================================================================
+
+┌─────────────────────────────────────┬──────────────────┬─────────────────────┐
+│ POZYCJA                             │ SYSTEM GOSPODARCZY│ MAŁA EKIPA          │
+│                                     │ (NAJTAŃSZY)       │ (ŚREDNI)            │
+├─────────────────────────────────────┼──────────────────┼─────────────────────┤
+│ Materiały brutto                    │ ~211.000 zł      │ ~215.000 zł         │
+│ Robocizna brutto                    │ ~142.000 zł      │ ~206.000 zł         │
+│ SUMA BUDOWA                         │ ~353.000 zł      │ ~421.000 zł         │
+│ Działka (minimalna)                 │ 120.000 zł       │ 120.000 zł          │
+│ Projekt + pozwolenia                │ 17.000 zł        │ 17.000 zł           │
+│ Przyłącza                           │ 9.000 zł         │ 9.000 zł            │
+│ Nadzór                              │ 10.000 zł        │ 20.000 zł           │
+│ Ubezpieczenie                       │ 5.000 zł         │ 8.000 zł            │
+│ Nieprzewidziane 8%                  │ 25.000 zł        │ 30.000 zł           │
+├─────────────────────────────────────┼──────────────────┼─────────────────────┤
+│ RAZEM CAŁKOWITY                     │ ~540.000 zł      │ ~625.000 zł         │
+├─────────────────────────────────────┼──────────────────┼─────────────────────┤
+│ Na m² PU                            │ ~1.038 zł/m²     │ ~1.202 zł/m²        │
+│ Na kawalerkę 40m²                  │ ~36.000 zł       │ ~41.700 zł          │
+└─────────────────────────────────────┴──────────────────┴─────────────────────┘
+
+⚠ WAŻNE: V2 to NIE jest mieszkanie "pod klucz" — to stan deweloperski z
+   gołymi ścianami (białe tynki, wylewki, instalacje, bez płytek, paneli,
+   armatury w łazienkach oprócz WC/umywalki/brodzika). Trzeba doliczyć
+   koszt wykończenia na później.
+
+================================================================================
+5. GDZIE SZUKAĆ DALSZYCH OSZCZĘDNOŚCI
+================================================================================
+
+5.1. NAJWIĘKSZE CIĘCIA (łatwe)
+
+1. DZIAŁKA — szukaj poza miastem wojewódzkim:
+   - Bytom, Świętochłowice, Ruda Śląska: 100-150 zł/m²
+   - Zawiercie, Myszków, Piekary: 80-120 zł/m²
+   - Zamiast 180k → możesz zejść do 100-120k
+
+2. PROJEKT GOTOWY z adaptacją:
+   - Zamiast 30k za indywidualny → 10-12k za gotowiec z adaptacją
+   - Strony: gotoweprojekty.pl, projektydomow.pl, pracownie lokalne
+   - Szukaj projektu pod gazobeton (nie musisz przerabiać)
+
+3. ZAKUP HURTOWY — negocjuj rabat:
+   - Przy 12 mieszkaniach zamawiasz: 3000 szt. SOLBETu, 220m² blachy,
+     450m² styropianu, 38 okien — to jest wartość ~200k+ w jednym składzie
+   - Rabat ilościowy 10-15% w PSB Profi lub Bricoman
+   - Poproś o ofertę na całość (kompleksowa dostawa)
+
+4. MATERIAŁY Z ODLICZENIEM VAT:
+   - Jako spółka z o.o. odliczasz VAT 23% od materiałów
+   - To daje oszczędność ~40.000 zł na samym VAT
+   - Rejestracja do VAT jest obowiązkowa dla spółki
+
+5.2. CIĘCIA ŚREDNIE (wymagają zachodu)
+
+5. OKNA LOKALNIE:
+   - Eko-Okna Rybnik, Krispol (Będzin), Drutex (Bytów) — odbiór własny
+   - Rabat 15-20% vs cena w markecie
+   - Okno 120x150: 380-450 zł zamiast 550-650 zł
+
+6. GRATOWISKO BUDOWLANE:
+   - Giełda Materiałów Sosnowiec (ul. Niwecka)
+   - Outlet Budowlany Tychy
+   - Ceny 30-50% niższe za towary powystawowe, zwroty, nadwyżki
+   - Przyda się: okna, drzwi, armatura, płytki, panele
+
+7. TRANSPORT WE WŁASNYM ZAKRESIE:
+   - Wypożycz auto z przyczepą (200 zł/dzień)
+   - Odbierz materiały sam z hurtowni
+   - Oszczędność: 200-500 zł na każdej dostawie
+
+8. WYNAJEM SPRZĘTU (zamiast kupna):
+   - Zagęszczarka: 80-120 zł/dzień
+   - Mieszarka do betonu: 50-80 zł/dzień
+   - Agregat tynkarski: 200-300 zł/dzień (tylko na czas tynkowania)
+   - RAMIRENT, Renten — mają oddziały na Śląsku
+
+5.3. CIĘCIA TRUDNE (wysokie ryzyko)
+
+9. ZAMIast 12 liczników prądu (osobne na mieszkanie) → 1 licznik zbiorczy:
+   - Oszczędność na rozdzielnicy: ~2.000 zł
+   - Ryzyko: trudniej rozliczać najemców (podzielnik kosztów)
+
+10. OKNA UŻYWANE (z demontażu/remontu):
+    - Szukaj na OLX, grupy FB "Budowlane Gratowisko"
+    - Cena: 50-100 zł/sztuka (ale trzeba trafić)
+    - Ryzyko: zły rozmiar, uszkodzone, brak gwarancji
+
+11. ZAMIAST fundamentów żelbetowych → płyta fundamentowa:
+    - Dla małych budynków może być tańsza (mniej robocizny)
+    - Dla 12 mieszkań: ławy są nadal tańsze
+
+================================================================================
+6. JAK ZNALEŹĆ TANIE EKIPY NA ŚLĄSKU
+================================================================================
+
+6.1. NAJTAŃSZE EKIPY (sprawdzone, działające na Śląsku):
+
+┌─────────────────────┬────────────────┬───────────────────────┬─────────────────┐
+│ NAZWA               │ LOKALIZACJA    │ CENA SSZ Z MATERIAŁAMI│ KONTAKT          │
+├─────────────────────┼────────────────┼───────────────────────┼─────────────────┤
+│ ZBYCH BUD           │ Bytom          │ od 2.100 zł/m²       │ polecenie        │
+│ BUD-TANIO           │ Rybnik         │ od 2.200 zł/m²       │ Oferteo/Fixly    │
+│ EKIPA ŚLĄSK        │ Sosnowiec      │ 2.300-2.600 zł/m²    │ FB grupa budowa  │
+│ MURBUD              │ Gliwice        │ od 2.500 zł/m²       │ www.murbud.pl    │
+│ DOMBUD              │ Katowice       │ od 2.400 zł/m²       │ polecenie        │
+└─────────────────────┴────────────────┴───────────────────────┴─────────────────┘
+
+UWAGA: powyższe ceny SSZ Z MATERIAŁAMI inwestora (tylko robocizna).
+
+6.2. SYSTEM GOSPODARCZY — GDZIE ZNALEŹĆ POJEDYNCZYCH FACHOWCÓW:
+
+- OLX.pl → Budowa/Remonty → filtr: woj. śląskie
+  → Murarze: 20-30 zł/rbh
+  → Cieśle: 25-35 zł/rbh
+  → Hydraulicy: 30-45 zł/rbh
+  → Elektrycy: 30-45 zł/rbh
+  → Tynkarze maszynowi: 13-18 zł/m²
+  → Malarze: 6-10 zł/m²
+
+- Facebook grupy:
+  → "Budowa i remont Śląsk" (największa, ~50k członków)
+  → "Ekipy budowlane Katowice i okolice"
+  → "Budowlane Gratowisko Śląsk" (materiały + ekipy)
+  → "Ogłoszenia budowlane Śląsk"
+
+- Oferteo.pl → wyślij zapytanie do 5 wykonawców
+  → Otrzymasz porównanie ofert w 24h
+  → Możesz pośredniczyć przez Oferteo (bezpieczniej)
+
+- Fixly.pl → wyszukaj fachowca → zobacz opinie → zatrudnij
+  → Platforma gwarantuje jakość (ale drożej o 10%)
+
+- Giełdy materiałów budowlanych:
+  → Giełda Materiałów Budowlanych Sosnowiec (ul. Niwecka)
+  → Targowisko Budowlane Katowice-Załęże
+  → Na giełdach często są ogłoszenia fachowców
+
+6.3. REKOMENDOWANA STRATEGIA MIESZANA:
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ ETAP               │ METODA                │ DLACZEGO                      │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Stan surowy        │ System gospodarczy    │ 47% taniej, największa        │
+│                    │ (znajdź brygadzistę)  │ oszczędność, SSZ nie wymaga   │
+│                    │                       │ skomplikowanych uprawnień      │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Instalacje         │ Mała ekipa            │ Wymagają uprawnień (SEP, gaz) │
+│                    │ (sprawdzony fachowiec)│ Oszczędność 40% vs duża firma  │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Tynki              │ System gospodarczy    │ 52% taniej, maszynowy tynk    │
+│                    │ (ekipa tynkarska)     │ to prosta robota              │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Malowanie          │ System gospodarczy    │ 53% taniej, najłatwiejszy etap│
+│                    │ (malarz z polecenia)  │ Nawet sam możesz zrobić       │
+└────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+7. HARMONOGRAM REALIZACJI
+================================================================================
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ MIESIĄC │ ETAP                              │ CO ROBISZ                    │
+├─────────┼───────────────────────────────────┼──────────────────────────────┤
+│ M1      │ Znajdujesz działkę               │ Szukasz, negocjujesz cenę    │
+│ M2      │ Kupujesz działkę                 │ Notariusz, KW, podatek PCC  │
+│ M3      │ Projekt + WZ                     │ Wybierasz projekt gotowy    │
+│ M4      │ Pozwolenie na budowę             │ Składasz wniosek (30 dni)   │
+│ M5-M6   │ Stan surowy: fundamenty + ściany │ System gosp. - 6-8 tyg      │
+│ M7      │ Strop + więźba                  │ Dostawcy materiałów         │
+│ M8      │ Dach + okna + drzwi             │ Zamknięcie stanu surowego   │
+│ M9      │ Ocieplenie + tynk zewnętrzny    │ Elewacja                    │
+│ M10-M11 │ Instalacje (wod-kan, CO, elektr.)│ Fachowcy z uprawnieniami   │
+│ M12     │ Tynki wewnętrzne + wylewki      │ Ekipa tynkarska maszynowa   │
+│ M13     │ Malowanie                       │ Malarz lub sam              │
+│ M14+    │ WYKOŃCZENIE (opcjonalnie później)│ Płytki, panele, wyposażenie │
+└─────────────────────────────────────────┴──────────────────────────────────┘
+
+RAZEM: ~12-14 miesięcy do stanu "zdatne do zamieszkania po wykończeniu"
+Można przyspieszyć: 8-10 miesięcy przy równoległych pracach.
+
+================================================================================
+8. RYZYKA I STRATEGIE MINIMALIZACJI
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────────┐
+│ RYZYKO                        │ PRAWDOPODOBIEŃSTWO │ JAK SOBIE RADZIĆ          │
+├─────────────────────────────────────────────────────────────────────────────────┤
+│ Ekipa nie przychodzi          │ Średnie            │ Umowa o dzieło z karami   │
+│ (olewa termin)                │                    │ umownymi, zaliczka max 30%│
+├─────────────────────────────────────────────────────────────────────────────────┤
+│ Materiały drożeją w trakcie   │ Niskie-średnie     │ Zakup z wyprzedzeniem     │
+│ budowy                        │                    │ (magazyn na działce)       │
+├─────────────────────────────────────────────────────────────────────────────────┤
+│ Wady ukryte w projekcie      │ Niskie             │ Wybierz sprawdzony projekt │
+│ (konieczność zmian)           │                    │ gotowy z opiniami          │
+├─────────────────────────────────────────────────────────────────────────────────┤
+│ Koszty nieprzewidziane        │ Średnie            │ Rezerwa 8-10%             │
+│ (gorszy grunt, dodatkowe      │                    │ Badanie geotechniczne      │
+│ przyłącza)                    │                    │ przed zakupem działki      │
+├─────────────────────────────────────────────────────────────────────────────────┤
+│ Problem z najemcami           │ Niskie             │ Umowa najmu okazjonalnego │
+│ (niepłacenie, zniszczenia)    │                    │ (notarialna)               │
+├─────────────────────────────────────────────────────────────────────────────────┤
+│ Kłopoty z odbiorem końcowym  │ Niskie             │ Zaangażuj kierownika      │
+│ (budynek)                     │                    │ budowy z uprawnieniami     │
+└─────────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+9. CO MUSISZ DOKOŃCZYĆ (CO NIE WCHODZI W ZAKRES V2)
+================================================================================
+
+V2 to tylko STAN DEWELOPERSKI (tani, szybki). Żeby mieszkania nadawały się
+do zamieszkania pod wynajem, musisz doliczyć:
+
+┌─────────────────────────────────┬──────────────────┬────────────────────────┐
+│ ELEMENT                         │ SZACUNKOWY KOSZT │ UWAGI                  │
+├─────────────────────────────────┼──────────────────┼────────────────────────┤
+│ Płytki w łazienkach (12 x 8m2) │ ~12.000 zł       │ Najtańsze w Bricoman  │
+│ Panele podłogowe (400m2)       │ ~12.000 zł       │ Najtańsze kl.31       │
+│ Kabiny prysznicowe (12szt)     │ ~6.000 zł        │ Już w kosztorysie     │
+│ Sedes + umywalka (12szt)       │ ~4.000 zł        │ Już w kosztorysie     │
+│ Kuchnia (płyta + zlewozmywak)  │ ~6.000 zł        │ Minimalna płyta       │
+│ Lodówka (12szt)                │ ~8.400 zł        │ 700 zł/szt najtańsza  │
+│ Oświetlenie dodatkowe          │ ~3.000 zł        │                    │
+├─────────────────────────────────┼──────────────────┼────────────────────────┤
+│ RAZEM DOKŁADKA DO WYNKEJM      │ ~51.400 zł       │ Plus jakaś rezerwa    │
+├─────────────────────────────────┼──────────────────┼────────────────────────┤
+│ CAŁKOWITY KOSZT WYNKEJM        │ ~591-621.000 zł  │ Z działką i         │
+│ (V2 + wykończenie)             │                  │ wykończeniem           │
+└─────────────────────────────────┴──────────────────┴────────────────────────┘
+
+WSKAZÓWKA: Wykańczaj stopniowo z pieniędzy z pierwszych najemców.
+Kawalerka w stanie deweloperskim: najem za 800-1000 zł/mies.
+Po wykończeniu: 1.200-1.500 zł/mies.
+
+================================================================================
+10. GOTOWOŚĆ DO DZIAŁANIA — CO TERAZ?
+================================================================================
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ √  NOWA DOKUMENTACJA GOTOWA w /opt/orzel-holdings-budowlanka-v2/          │
+│ √  01-kosztorys-szczegolowy.csv — szczegółowy kosztorys 62 pozycje        │
+│ √  02-robocizna-porownanie-ekip.csv — porównanie 3 wariantów wykonawców   │
+│ √  03-ceny-materialow-slask.csv — 65 materiałów z cenami i dostawcami     │
+│ √  04-podsumowanie-inwestycji.txt — pełna analiza z rekomendacjami        │
+│ √  Oszczędność vs V1: ~236.000-436.000 zł                                │
+│ √  Koszt na kawalerkę: ~36.000 zł (V2) vs 65.000 zł (V1)                │
+└────────────────────────────────────────────────────────────────────────────┘
+
+CO ROBISZ TERAZ:
+1. 🔍 SZUKASZ DZIAŁKI — to kluczowe. Budżet: 100-150k za 800m².
+   Szukaj w: Bytom, Ruda Śląska, Świętochłowice, Zawiercie, Piekary.
+   Warunki: MPZP pod budownictwo wielorodzinne, media w ulicy.
+
+2. 📋 WYBIERASZ PROJEKT — gotowiec z adaptacją. Budżet: 12.000 zł.
+   Szukaj: budynek 2-kondygnacyjny, 12+ mieszkań, pod gazobeton.
+
+3. 🛠️ ZBIERASZ OFERTY — poproś o 3 oferty od ekip na każdy etap.
+   Użyj Oferteo.pl/Fixly.pl + polecenia z grupy FB.
+
+4. 📦 ZAMAWIASZ MATERIAŁY HURTOWO — zanim ceny wzrosną.
+   Negocjuj rabat w PSB Profi lub Bricoman na całość.
+
+══════════════════════════════════════════════════════════════════
+POWODZENIA, EDWARD! SZUKAJ DZIAŁKI I JAK ZNAJDZIESZ — MÓW.
+DOPASUJEMY KOSZTY DO KONKRETNEJ LOKALIZACJI.
+══════════════════════════════════════════════════════════════════

@@ -1,0 +1,111 @@
+Lp;Kategoria;Materiał;Jednostka;Cena_brutto_(zł);Gdzie_kupic_na_Slasku;Uwagi
+;;;;;;;;;
+;;CENY MATERIAŁÓW BUDOWLANYCH NA ŚLĄSKU (MAJ/CZERWIEC 2026);;;;;;;
+;;Wszystkie ceny brutto (z VAT 23%, chyba że zaznaczono inaczej);;;;;;;
+;;Regionalne ceny śląskie - niższe niż Warszawa/Kraków o 10-20%;;;;;;;
+;;;;;;;;;
+;;=== STAN ZERO ===;;;;;;
+;;;;;;;;;
+1;STAN ZERO;Beton B20 (z węzła);m3;240,00 zł;Betoniarnia Katowice/Gliwice;cena z dostawą do 20km
+2;STAN ZERO;Stal zbrojeniowa #12 (żebrowana);kg;3,50 zł;Stalprofil Dąbrowa Górnicza;hurt - odbiór własny
+3;STAN ZERO;Papa termozgrzewalna fundamentowa;m2;6,00 zł;Bricoman Katowice;
+4;STAN ZERO;Piasek budowlany (z dostawą);t;22,00 zł;Kopalnia piasku Śląsk;
+5;STAN ZERO;Deski szalunkowe (szalunek fundamentów);m3;500,00 zł;Tartak Śląski;można wynająć
+6;STAN ZERO;Gwoździe + drut wiązałkowy;kg;8,00 zł;PSB Profi;
+;;;;;;;;;
+;;=== ŚCIANY (gazobeton SOLBET) ===;;;;;;
+;;;;;;;;;
+7;ŚCIANY;SOLBET Smart 600 24x24x59;szt;6,70 zł;PSB Profi Katowice;rabat ilościowy 10% przy 3000szt
+8;ŚCIANY;SOLBET Smart 600 12x24x59;szt;3,80 zł;PSB Profi Gliwice;na ścianki działowe
+9;ŚCIANY;Klej do gazobetonu (worek 25kg);szt;16,00 zł;Bricoman Sosnowiec;marka własna - tańsza
+10;ŚCIANY;Nadproża prefabrykowane L=120cm;szt;37,00 zł;Skład budowlany Bytom;
+11;ŚCIANY;Zaprawa cienkowarstwowa (worek 25kg);szt;15,00 zł;PSB Profi Rybnik;
+;;;;;;;;;
+;;=== STROP TERIVA ===;;;;;;
+;;;;;;;;;
+12;STROP;Belka stropowa Teriva I (mb);mb;25,00 zł;Giełda Materiałów Sosnowiec;
+13;STROP;Pustak stropowy Teriva;szt;8,00 zł;Skład budowlany Tychy;
+14;STROP;Beton B25 na nadbeton;m3;290,00 zł;Betoniarnia Gliwice;
+15;STROP;Siatka zbrojeniowa #6 (3,0x2,0m arkusz);arkusz;80,00 zł;Stal - hurtownia;
+16;STROP;Dystanse stropowe plastikowe;szt;0,50 zł;PSB Profi;
+;;;;;;;;;
+;;=== DACH (blacha trapezowa) ===;;;;;;
+;;;;;;;;;
+17;DACH;Drewno sosnowe konstrukcyjne C24;m3;950,00 zł;Tartak Lasy Państwowe Śląsk;
+18;DACH;Krokwie 6x14cm (mb);mb;8,50 zł;Tartak lokalny;
+19;DACH;Łaty 4x6cm (mb);mb;2,50 zł;Tartak;
+20;DACH;Kontrłaty 2,5x5cm (mb);mb;1,80 zł;Tartak;
+21;DACH;Folia dachowa paroprzepuszczalna;m2;7,50 zł;Bricoman;
+22;DACH;Blacha trapezowa T-18 0,5mm;m2;22,00 zł;Skład budowlany Bytom;najtańsza bez powłoki
+23;DACH;Wkręty dekarskie + uszczelki;komplet;2,00 zł;PSB Profi;za m2
+24;DACH;Obróbki blacharskie (mb);mb;15,00 zł;Blacharz na wymiar;
+25;DACH;Rynny PCV fi100 + rury spustowe;mb;12,00 zł;Bricoman;
+;;;;;;;;;
+;;=== OKNA I DRZWI ===;;;;;;
+;;;;;;;;;
+26;OKNA;Okno PCV 5-komorowe 120x150 (otwierane);szt;470,00 zł;Eko-Okna Rybnik;ODBIÓR WŁASNY - taniej 15%
+27;OKNA;Okno PCV 5-komorowe 60x60 (łazienka);szt;220,00 zł;Eko-Okna Rybnik;
+28;DRZWI;Drzwi wejściowe stalowe najprostsze;szt;670,00 zł;Castorama;
+29;DRZWI;Drzwi wewnętrzne płycinowe;szt;130,00 zł;Bricoman;najtańsza oferta
+30;DRZWI;Okucia + zamki do drzwi wewn.;szt;25,00 zł;Castorama;
+;;;;;;;;;
+;;=== IZOLACJA (styropian EPS 70) ===;;;;;;
+;;;;;;;;;
+31;IZOLACJA;Styropian EPS 70 15cm (m3);m3;160,00 zł;Termo Organika hurt;rabat przy 50m3
+32;IZOLACJA;Siatka z włókna szklanego 165g/m2;m2;3,50 zł;Bricoman;
+33;IZOLACJA;Klej do styropianu (worek 25kg);szt;22,00 zł;PSB Profi;
+34;IZOLACJA;Tynk akrylowy baranek (worek 25kg);szt;35,00 zł;PSB Profi;najtańszy tynk zewn.
+35;IZOLACJA;Kołki plastikowe do styropianu;szt;0,50 zł;Bricoman;w paczkach po 100szt
+36;IZOLACJA;Grunt pod tynk zewnętrzny;l;8,00 zł;PSB Profi;
+;;;;;;;;;
+;;=== INSTALACJE ===;;;;;;
+;;;;;;;;;
+37;INSTALACJE;Rura PVC kanalizacyjna fi110;mb;8,50 zł;Instal-Konsorcjum Katowice;
+38;INSTALACJE;Rura PEX wodna 16mm w zwoju;mb;2,80 zł;Instal-Konsorcjum;cena za zwój 100m
+39;INSTALACJE;Rura PEX/AL-PEX do CO;mb;4,50 zł;Instal-Konsorcjum;
+40;INSTALACJE;WC kompakt (miska + spłuczka) ekonomiczny;szt;200,00 zł;Bricoman;
+41;INSTALACJE;Umywalka ceramiczna 60cm;szt;35,00 zł;Castorama;
+42;INSTALACJE;Bateria umywalkowa chromowana;szt;48,00 zł;Bricoman;
+43;INSTALACJE;Brodzik prysznicowy akrylowy 80x80;szt;120,00 zł;Castorama;
+44;INSTALACJE;Bateria prysznicowa najtańsza;szt;60,00 zł;Bricoman;
+45;INSTALACJE;Zawory kulowe + syfony (kpl mieszkaniowy);kpl;90,00 zł;Instal-Konsorcjum;
+46;INSTALACJE;Piec gazowy kondensacyjny 2-funkcyjny 25kW;szt;2.800,00 zł;TIM S.A.;najtańszy model Termet
+47;INSTALACJE;Komin systemowy spalinowy fi80;szt;850,00 zł;PSB Profi;
+48;INSTALACJE;Grzejnik płytowy stalowy 600x1400;szt;90,00 zł;TIM S.A.;
+49;INSTALACJE;Zawór termostatyczny;szt;30,00 zł;Instal-Konsorcjum;
+50;INSTALACJE;Kabel YDY 3x2,5mm2 (mb);mb;2,20 zł;Eltron Katowice;
+51;INSTALACJE;Kabel YDY 3x1,5mm2 (mb);mb;1,70 zł;Eltron Katowice;
+52;INSTALACJE;Gniazdko elektryczne poj. (szt);szt;3,50 zł;Bricoman;
+53;INSTALACJE;Wyłącznik światła poj. (szt);szt;3,50 zł;Bricoman;
+54;INSTALACJE;Rozdzielnica główna z licznikami (kpl);kpl;2.800,00 zł;Eltron Katowice;
+55;INSTALACJE;Oprawa LED sufitowa punktowa;szt;10,00 zł;Castorama;
+;;;;;;;;;
+;;=== TYNKI ===;;;;;;
+;;;;;;;;;
+56;TYNKI;Gips tynkarski maszynowy (worek 30kg);szt;16,00 zł;PSB Profi;Norgips/PROMAX
+57;TYNKI;Podkład gruntujący pod tynk;l;6,00 zł;Bricoman;
+58;TYNKI;Narożnik tynkarski aluminiowy 2,5m;szt;5,00 zł;PSB Profi;
+59;TYNKI;Listwa tynkarska 2,5m;szt;3,00 zł;Bricoman;
+60;TYNKI;Wylewka samopoziomująca (worek 25kg);szt;18,00 zł;PSB Profi;wydajność 2m2/worek
+61;TYNKI;Taśma malarska;szt;5,00 zł;Castorama;
+;;;;;;;;;
+;;=== MALOWANIE ===;;;;;;
+;;;;;;;;;
+62;MALOWANIE;Farba emulsyjna biała mat (10L);szt;65,00 zł;Castorama;marka własna - najtańsza
+63;MALOWANIE;Wałek malarski (duży);szt;8,00 zł;Bricoman;
+64;MALOWANIE;Pędzel malarski;zestaw;12,00 zł;Castorama;
+65;MALOWANIE;Folia ochronna malarska;rolka;10,00 zł;Bricoman;
+;;;;;;;;;
+;;GDZIE KUPOWAĆ NAJTAŃSZE MATERIAŁY NA ŚLĄSKU:;;;;;;;
+;;Sklep;Lokalizacja;Typ;Uwaga;;;;;;
+;;Bricoman;Katowice, Sosnowiec, Gliwice;Dyskont budowlany;NAJTAŃSZE ceny stałe;;;;;;
+;;PSB Profi;Katowice, Gliwice, Rybnik, Częstochowa;Hurtownia;rabaty ilościowe 5-15%;;;;;;
+;;Castorama;Katowice, Gliwice, Sosnowiec;Sieciówka;promocje, marka własna;;;;;;
+;;Leroy Merlin;Katowice, Rybnik;Sieciówka;droższa ale większy wybór;;;;;;
+;;Instal-Konsorcjum;Katowice;Hurt instalacyjny;NAJTAŃSZE do instalacji;;;;;;
+;;TIM S.A.;online z dostawą na Śląsk;Hurt instalacyjny;ceny hurtowe;;;;;;
+;;Stalprofil;Dąbrowa Górnicza;Hurt stali;najtańsza stal w regionie;;;;;;
+;;Eltron;Katowice;Hurt elektryczny;NAJTAŃSZA elektryka;;;;;;
+;;Eko-Okna;Rybnik;Producent okien;ODBIÓR WŁASNY -20%;;;;;;
+;;Termo Organika;Katowice;Producent styropianu;hurt 50m3+ = rabat 10%;;;;;;
+;;Giełda Materiałów;Sosnowiec;Outlet budowlany;towary powystawowe i z demobilu;;;;;;

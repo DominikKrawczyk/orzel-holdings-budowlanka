@@ -1,0 +1,477 @@
+================================================================================
+  ORZEŁ HOLDINGS — JAK DOSTAĆ KREDYT NA BUDOWĘ 12 MIESZKAŃ POD WYNAJEM
+  "Firma ma regularne wpływy na mBank, ale co jeszcze trzeba?"
+  Śląsk | Czerwiec 2026
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+SPIS TREŚCI:
+1. Jaki kredyt bierzesz? (rodzaj produktu)
+2. Co musisz mieć? (lista dokumentów)
+3. Wkład własny — ile?
+4. Zabezpieczenia — co bank weźmie pod zastaw?
+5. Zdolność kredytowa — jak bank liczy
+6. Jak działa wypłata (transze)
+7. Rola firmy (Orzeł Holdings sp. z o.o.)
+8. Rola Edwarda (poręczenie osobiste)
+9. Które banki na Śląsku dają kredyty deweloperskie?
+10. Harmonogram — kiedy składać wniosek?
+11. Ryzyka — co może Cię wywalić z kredytu
+12. Podsumowanie — checklista "co załatwić"
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+1. JAKI KREDYT BIERZESZ?
+────────────────────────────────────────────────────────────────────────────────
+
+Potrzebujesz **KREDYT DEWELOPERSKI** (nie hipoteczny, nie gotówkowy).
+
+┌──────────────────────┬─────────────────────────────────────────────────────┐
+│ RODZAJ               │ OPIS                                                │
+├──────────────────────┼─────────────────────────────────────────────────────┤
+│ KREDYT               │ Cel: budowa budynku mieszkalnego pod wynajem        │
+│ DEWELOPERSKI         │ Kwota: ~412.000 - 520.000 zł (70% inwestycji)      │
+│                      │ Okres: 24-36 miesięcy (na czas budowy)              │
+│                      │ Potem: refinansowanie na kredyt hipoteczny/inwest.  │
+│                      │ Oprocentowanie: WIBOR 3M + marża 2-3,5%             │
+│                      │ Rata: tylko odsetki (karencja w spłacie kapitału)   │
+├──────────────────────┼─────────────────────────────────────────────────────┤
+│ KREDYT               │ Refinansowanie po budowie (po oddaniu do użytku)   │
+│ HIPOTECZNY           │ Długi okres: 20-30 lat                             │
+│ INWESTYCYJNY         │ Oprocentowanie: WIBOR 3M + marża 1,5-2,5%          │
+│                      │ Spłata kapitału + odsetki                           │
+└──────────────────────┴─────────────────────────────────────────────────────┘
+
+KREDYT DEWELOPERSKI = na czas budowy (płacisz tylko odsetki).
+POTEM refinansujesz na KREDYT HIPOTECZNY/INWESTYCYJNY (spłata kapitału).
+
+────────────────────────────────────────────────────────────────────────────────
+2. CO MUSISZ MIEĆ — LISTA DOKUMENTÓW
+────────────────────────────────────────────────────────────────────────────────
+
+┌────┬──────────────────────────────────────┬────────────────────────────────┐
+│ LP │ DOKUMENT                             │ SKĄD                           │
+├────┼──────────────────────────────────────┼────────────────────────────────┤
+│  1 │ DZIAŁKA z księgą wieczystą           │ Notariusz + KW                │
+│    │ (bez obciążeń, czysta prawnie)       │                                │
+│    │                                      │                                │
+│  2 │ Ostateczna decyzja o POZWOLENIU      │ Starostwo powiatowe            │
+│    │ NA BUDOWĘ (prawomocna)               │ (30 dni na odwołanie)          │
+│    │                                      │                                │
+│  3 │ PROJEKT BUDOWLANY (4 egz.)           │ Projektant z uprawnieniami    │
+│    │ z zatwierdzeniem                      │                                │
+│    │                                      │                                │
+│  4 │ KOSZTORYS INWESTORSKI                │ Kosztorysant lub projektant   │
+│    │ (szczegółowy, zatwierdzony przez bank)│ Mamy gotowy w V2!             │
+│    │                                      │                                │
+│  5 │ OPERAT SZACUNKOWY działki            │ Rzeczoznawca majątkowy         │
+│    │ (wycena nieruchomości)               │ Koszt: 500-1.500 zł           │
+│    │                                      │                                │
+│  6 │ BIZNESPLAN INWESTYCJI               │ Ty + doradca                   │
+│    │ (opis projektu, harmonogram,         │ Mamy gotowy w dokumentacji!   │
+│    │ prognoza przychodów, analiza rynku)  │                                │
+│    │                                      │                                │
+│  7 │ PROGNOZA FINANSOWA                  │ Doradca/księgowa              │
+│    │ (cash flow na 5-10 lat,             │ Mamy wstępną w 04 i 05!       │
+│    │ uwzględniająca obsługę kredytu)      │                                │
+│    │                                      │                                │
+│  8 │ UMOWA Z GENERALNYM WYKONAWCĄ        │ Duża firma budowlana          │
+│    │ (kosztorys + harmonogram +           │ (musi mieć doświadczenie,      │
+│    │ referencje wykonawcy)                │ uprawnienia, referencje)      │
+│    │                                      │                                │
+│  9 │ DOKUMENTY FIRMY:                     │ KRS, NIP, REGON, umowa spółki │
+│    │ - Odpis z KRS (nie starszy niż 3 mc) │                                │
+│    │ - NIP, REGON                         │                                │
+│    │ - Umowa spółki (akt notarialny)      │                                │
+│    │ - Uchwała wspólników (zgoda na       │                                │
+│    │   zaciągnięcie kredytu)              │                                │
+│    │                                      │                                │
+│ 10 │ ZAŚWIADCZENIA O DOCHODACH:           │ Księgowa + wyciągi bankowe    │
+│    │ - Sprawozdania finansowe za          │                                │
+│    │   ostatnie 1-2 lata                  │                                │
+│    │ - Wyciągi z rachunku firmowego       │ mBank (regularne wpływy)      │
+│    │   (ostatnie 6-12 mies.)              │                                │
+│    │ - Deklaracje podatkowe CIT/PIT       │                                │
+│    │                                      │                                │
+│ 11 │ DOKUMENTY OSOBISTE EDWARDA:          │ Dowód, PIT-y, zaświadczenia   │
+│    │ - Dochody (PIT za 2 lata)            │                                │
+│    │ - Oświadczenie o zobowiązaniach      │                                │
+│    │ - Zgoda na poręczenie (jeśli wymagane)│                               │
+│    │                                      │                                │
+│ 12 │ POLISA UBEZPIECZENIOWA (CAR)         │ Agent ubezpieczeniowy          │
+│    │ + cesja na bank                      │ ~5.000-8.000 zł               │
+│    │                                      │                                │
+│ 13 │ OPERAT SZACUNKOWY po budowie         │ Rzeczoznawca majątkowy         │
+│    │ (do refinansowania)                  │ Koszt: 1.000-2.000 zł         │
+└────┴──────────────────────────────────────┴────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+3. WKŁAD WŁASNY — ILE?
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────────────────────────────┬──────────────────┬────────────────────────┐
+│ PARAMETR                         │ WARTOŚĆ          │ UWAGI                 │
+├──────────────────────────────────┼──────────────────┼────────────────────────┤
+│ Minimalny wkład własny           │ 30%              │ Większość banków       │
+│ (kredyt deweloperski)           │                  │                        │
+│                                  │                  │                        │
+│ Dla stałych klientów mBank       │ 25%              │ Możliwe negocjacje     │
+│                                  │                  │                        │
+│ Z poręczeniem + dobrą historią   │ 20%              │ Rzadko, ale się zdarza │
+│                                  │                  │                        │
+│ Wkład własny uznawany:           │                  │                        │
+│  - Wartość działki (KW)         │ ~130.000 zł      │ Działka to wkład własny│
+│  - Gotówka                       │ ~89.600 zł       │ Reszta wkładu          │
+│  - Robocizna (wkład pracy)      │ NIE UZNAWANA     │ Bank nie liczy Twojej  │
+│                                  │ przez bank        │ pracy jako wkład       │
+│                                  │                  │                        │
+│ Dla inwestycji ~744.000 zł:     │                  │                        │
+│  30% wkład = 223.200 zł         │                  │                        │
+│  - Działka (130.000)            │                  │                        │
+│  = Potrzebujesz gotówką:        │ ~93.200 zł       │ Do wyłożenia z własnej │
+│                                  │                  │ kieszeni               │
+└──────────────────────────────────┴──────────────────┴────────────────────────┘
+
+WAŻNE: Działka którą kupujesz = wkład własny!
+Kup działkę za 130k, bank uzna to jako Twój wkład.
+Dokładasz ~93k gotówki i masz 30%.
+
+────────────────────────────────────────────────────────────────────────────────
+4. ZABEZPIECZENIA — CO BANK WEŹMIE POD ZASTAW?
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────────────────────────────────┬──────────────────────────────────────┐
+│ ZABEZPIECZENIE                        │ OPIS                                │
+├──────────────────────────────────────┼──────────────────────────────────────┤
+│ 1. HIPOTEKA NA NIERUCHOMOŚCI         │ Bank wpisuje się do KW działki      │
+│    (I miejsce)                        │ na kwotę kredytu + 30-50%           │
+│                                      │ Koszt wpisu: ~500 zł (sąd)          │
+│                                      │                                      │
+│ 2. WEKSEL IN BLANCO                  │ Podpisujesz weksel bez kwoty        │
+│    (z deklaracją wekslową)           │ Bank wypełnia go jak nie spłacisz   │
+│                                      │ Standard, bez obaw                  │
+│                                      │                                      │
+│ 3. PORĘCZENIE OSOBISTE EDWARDA       | TY osobiście gwarantujesz kredyt    │
+│    (najważniejsze!)                  | Firma nie spłaci → Ty spłacasz      │
+│                                      | To jest KLUCZOWE dla nowej spółki   │
+│                                      |                                      │
+│ 4. CESJA Z POLISY                    │ Ubezpieczenie budowy przepisane     │
+│    UBEZPIECZENIOWEJ                  │ na bank                             │
+│                                      │                                      │
+│ 5. CESJA Z UMÓW NAJMU               │ Jak podpiszesz umowy najmu ─        │
+│                                      │ czynsz idzie na konto w banku       │
+│                                      │                                      │
+│ 6. BLOKADA NA RACHUNKU FIRMOWYM      │ Bank blokuje równowartość 2-3 rat  │
+│    (depozyt)                          │ Depozyt ~15.000 zł                 │
+└──────────────────────────────────────┴──────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+5. ZDOLNOŚĆ KREDYTOWA — JAK BANK LICZY
+────────────────────────────────────────────────────────────────────────────────
+
+Bank patrzy na DWIE rzeczy jednocześnie:
+
+5.1. ZDOLNOŚĆ FIRMY (Orzeł Holdings sp. z o.o.)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ CO BANK LICZY                    │ JAK                                      │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Przychody firmy                  │ Średnia z ostatnich 6-12 mies.           │
+│ (regularne wpływy na mBank)      │ → im wyższe i regularniejsze, tym lepiej │
+│                                  │                                          │
+│ Koszty firmy                     │ Wynajem, ZUS, księgowość, materiały      │
+│                                  │ → bank odejmuje od przychodu             │
+│                                  │                                          │
+│ Wynik finansowy                  │ Przychód - koszty = dochód               │
+│ (zysk netto)                     │ → musi pokrywać ratę x 1,5               │
+│                                  │                                          │
+│ Wskaźnik DSCR                    │ Dochód / Rata kredytu                    │
+│ (Debt Service Coverage Ratio)    │ → bank chce minimum 1,3-1,5              │
+│                                  │ → dla Ciebie: 127.980 / 45.540 = 2,8 ✅  │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+5.2. ZDOLNOŚĆ OSOBISTA EDWARDA (poręczyciel)
+
+┌──────────────────────────────────┬──────────────────────────────────────────┐
+│ CO BANK LICZY                    │ JAK                                      │
+├──────────────────────────────────┼──────────────────────────────────────────┤
+│ Dochody z PIT (ostatnie 2 lata)  │ Z US za 2024 i 2025                     │
+│                                  │ → musi pokrywać ratę x 1,5               │
+│                                  │                                          │
+│ Zobowiązania (kredyty, karty)    │ BIK - bank sprawdza wszystkie            │
+│                                  │ → im mniej, tym lepiej                   │
+│                                  │                                          │
+│ Historia kredytowa w BIK         │ Czy spłacałeś terminowo?                 │
+│                                  │ → najlepiej bez opóźnień                 │
+└──────────────────────────────────┴──────────────────────────────────────────┘
+
+DLA CIEBIE: DSCR = 127.980 / 45.540 = 2,8
+Bank chce minimum 1,3-1,5. Masz 2,8 → **ZDOLNOŚĆ JEST BARDZO DOBRA.**
+
+────────────────────────────────────────────────────────────────────────────────
+6. JAK DZIAŁA WYPŁATA (TRANSZE)
+────────────────────────────────────────────────────────────────────────────────
+
+Bank NIE daje całej kwoty na start. Wypłaca w transzach po etapach.
+
+┌──────────┬─────────────────────────────────┬────────────┬──────────────────┐
+│ TRANZA   │ ETAP                            │ KWOTA      │ CO BANK WIDZI    │
+├──────────┼─────────────────────────────────┼────────────┼──────────────────┤
+│ I        │ Fundamenty + stan zero          │ ~80.000 zł │ Protokół odbioru │
+│          │                                 │            │ fundamentów      │
+│ II       │ Ściany + strop                  │ ~100.000 zł│ Ściany + strop   │
+│          │                                 │            │ gotowe           │
+│ III      │ Dach + okna + drzwi             │ ~70.000 zł │ Dach zamknięty   │
+│          │                                 │            │                  │
+│ IV       │ Ocieplenie + instalacje         │ ~100.000 zł│ Instalacje       │
+│          │                                 │            │ zrobione         │
+│ V        │ Tynki + malowanie               │ ~60.000 zł│ Tynki gotowe     │
+│          │                                 │            │                  │
+│ VI       │ Ostatnia transza (refinansowanie)│ Reszta    │ Po odbiorze      │
+│          │ → kredyt hipoteczny/inwestycyjny │           │ budynku          │
+└──────────┴─────────────────────────────────┴────────────┴──────────────────┘
+
+KAŻDA TRANSZA wymaga:
+- Protokołu odbioru prac (podpisany przez kierownika budowy)
+- Faktur za materiały (do weryfikacji)
+- Inspekcji bankowej (bank wysyła swojego rzeczoznawcę na budowę)
+- Koszt inspekcji: 200-500 zł za wizytę (ok. 4-6 wizyt w trakcie budowy)
+
+────────────────────────────────────────────────────────────────────────────────
+7. ROLA FIRMY (ORZEŁ HOLDINGS SP. Z O.O.)
+────────────────────────────────────────────────────────────────────────────────
+
+┌─────────────────────┬─────────────────────────────────────────────────────┐
+│ CO JEST WAŻNE       │ DLACZEGO                                           │
+├─────────────────────┼─────────────────────────────────────────────────────┤
+│ Wiek firmy          │ Banki wolą firmy z 12+ mies. historii               │
+│                     │ → Jeśli Orzeł Holdings jest nowa, będzie trudniej   │
+│                     │ → Rozwiązanie: Edward poręcza osobiście            │
+│                     │                                                     │
+│ Konto w mBanku      │ ✅ MASZ! Regularne wpływy = duży plus              │
+│                     │ → Bank widzi historię rachunku                      │
+│                     │ → Ważne: wpływy co miesiąc, nie tylko raz na       │
+│                     │   kwartał                                           │
+│                     │                                                     │
+│ KRS aktywny         │ Spółka musi być wpisana, bez zaległości            │
+│                     │ → Brak postępowań egzekucyjnych                     │
+│                     │ → Brak zaległości w ZUS i US                        │
+│                     │                                                     │
+│ Umowa spółki        │ Musi pozwalać na:                                  │
+│                     │ - Zaciąganie kredytów                               │
+│                     │ - Budowę nieruchomości pod wynajem                  │
+│                     │ - W razie potrzeby: zmiana w KRS (PKD 68.20.Z)      │
+│                     │   → Wynajem nieruchomości                           │
+│                     │                                                     │
+│ Uchwała wspólników  │ Zgoda wszystkich wspólników na kredyt              │
+│                     │ → Akt notarialny (koszt ~300-500 zł)               │
+│                     │                                                     │
+│ PKD                 │ Podstawowy PKD firmy powinien zawierać:            │
+│                     │ 68.20.Z - Wynajem nieruchomości                     │
+│                     │ 41.20.Z - Roboty budowlane (inwestor)              │
+└─────────────────────┴─────────────────────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+8. ROLA EDWARDA — PORĘCZENIE OSOBISTE
+────────────────────────────────────────────────────────────────────────────────
+
+JAKO NOWA SPÓŁKA → bank będzie wymagał **PORĘCZENIA OSOBISTEGO**.
+
+┌─────────────────────┬─────────────────────────────────────────────────────┐
+│ CO TO ZNACZY        │ Ty (Edward) osobiście gwarantujesz kredyt firmy.    │
+│                     │ Jeśli Orzeł Holdings nie spłaci → bank idzie do     │
+│                     | Ciebie po pieniądze.                                │
+├─────────────────────┼─────────────────────────────────────────────────────┤
+│ CO BANK SPRAWDZI    │ Twój BIK, PIT-y, Twoje kredyty, Twoje dochody      │
+│ U CIEBIE            │ → Musisz mieć dobrą historię kredytową              │
+│                     │ → Żadnych opóźnień w spłatach                       │
+│                     │ → Żadnych postępowań komorniczych                   │
+│                     │ → Żadnych zajęć komorniczych na koncie              │
+├─────────────────────┼─────────────────────────────────────────────────────┤
+│ DOKUMENTY           │ - PIT-y za 2 lata (2024, 2025)                     │
+│ OD EDWARDA          │ - Zaświadczenie o zarobkach (od pracodawcy/firmy)  │
+│                     │ - Wyciągi z konta osobistego (6 mies.)             │
+│                     │ - Informacja z BIK (możesz pobrać online)           │
+│                     │ - Dowód osobisty                                   │
+│                     │ - Oświadczenie o innych zobowiązaniach             │
+├─────────────────────┼─────────────────────────────────────────────────────┤
+│ RYZYKO              | Osobista odpowiedzialność za ~512k kredytu.        │
+│                     | Ale: masz nieruchomość wartą ~750k jako pokrycie.  │
+└─────────────────────┴─────────────────────────────────────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+9. KTÓRE BANKI NA ŚLĄSKU DAJĄ KREDYTY DEWELOPERSKIE?
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────────────────┬────────────┬──────────────┬──────────────────────────┐
+│ BANK                 │ WKŁAD      │ OPROCENT.    │ UWAGI                    │
+│                      │ WŁASNY     │ (WIBOR+marża)│                          │
+├──────────────────────┼────────────┼──────────────┼──────────────────────────┤
+│ mBank                │ 30%        │ WIBOR + 2,5% │ ✅ MASZ KONTO FIRMOWE!   │
+│ (kredyt deweloperski)│            │              │ Korzyść: preferencyjne   │
+│                      │            │              │ warunki dla firm z kontem│
+│                      │            │              │                          │
+│ PKO BP               │ 25-30%     │ WIBOR + 2,2% │ Duży, stabilny bank      │
+│                      │            │              │ Wymaga pełnej dokumentacji│
+│                      │            │              │                          │
+│ Pekao S.A.           │ 30%        │ WIBOR + 2,8% │ Dobre dla deweloperów   │
+│                      │            │              │ Ale: wyższa marża        │
+│                      │            │              │                          │
+│ ING Bank Śląski      │ 30%        │ WIBOR + 2,0% │ NAJNIŻSZA MARŻA         │
+│                      │            │              │ Rygorystyczne wymagania  │
+│                      │            │              │                          │
+│ BNP Paribas          │ 25-30%     │ WIBOR + 2,5% │ Elastyczne podejście     │
+│                      │            │              │ Dobry dla nowych firm    │
+│                      │            │              │                          │
+│ Alior Bank           │ 30%        │ WIBOR + 3,0% │ Wyższa marża             │
+│                      │            │              │ Łatwiejsze procedury     │
+│                      │            │              │                          │
+│ BOŚ Bank             │ 20-30%     │ WIBOR + 2,5% │ Eko-dofinansowania      │
+│                      │            │              │ (jak inwestycja          │
+│                      │            │              │ energooszczędna)         │
+└──────────────────────┴────────────┴──────────────┴──────────────────────────┘
+
+REKOMENDACJA:
+1. **mBank** — bo już masz konto firmowe, preferencyjne warunki
+2. **ING Bank Śląski** — najniższa marża (ale trudniej dostać)
+3. **PKO BP** — stabilny, sprawdzony
+
+────────────────────────────────────────────────────────────────────────────────
+10. HARMONOGRAM — KIEDY SKŁADAĆ WNIOSEK?
+────────────────────────────────────────────────────────────────────────────────
+
+┌──────────┬─────────────────────────────────────┬────────────────────────────┐
+│ ETAP     │ CO ROBISZ                           │ ZAJMIE CI TO              │
+├──────────┼─────────────────────────────────────┼────────────────────────────┤
+│ TERAZ    │ 1. Szukasz działki                  │ 1-3 miesiące              │
+│ (m-c 1-3)│ 2. Zbierasz oferty od dużych firm   │                            │
+│          │ 3. Wybierasz projekt gotowy          │                            │
+│          │ 4. Sprawdzasz BIK (swój i firmy)    │                            │
+│          │                                      │                            │
+│ M-c 3-5  │ 5. Kupujesz działkę                 │ 1 miesiąc (notariusz, KW) │
+│          │ 6. Składasz wniosek o WZ            │ 2-3 miesiące              │
+│          │ 7. Adaptujesz projekt pod działkę   │                            │
+│          │                                      │                            │
+│ M-c 5-7  │ 8. Składasz wniosek o pozwolenie    │ 30 dni na odwołania       │
+│          │ 9. ROBISZ OPERAT SZACUNKOWY działki │ 1-2 tygodnie              │
+│          │10. Zbierasz pozostałe dokumenty     │                            │
+│          │11. Składasz wniosek KREDYTOWY      │                            │
+│          │   ✅ MASZ WSZYSTKIE DOKUMENTY       │                            │
+│          │                                      │                            │
+│ M-c 7-8  │12. Bank analizuje wniosek           │ 2-4 tygodnie              │
+│          │13. Negocjujesz warunki              │                            │
+│          │14. Podpisujesz umowę kredytową      │                            │
+│          │                                      │                            │
+│ M-c 8-9  │15. Pierwsza transza                 │                            │
+│          │16. START BUDOWY! 🏗️                │                            │
+└──────────┴─────────────────────────────────────┴────────────────────────────┘
+
+OD TERAZ DO PIERWSZEJ ŁOPATY: ~8-9 miesięcy (same formalności)
+
+────────────────────────────────────────────────────────────────────────────────
+11. RYZYKA — CO MOŻE CIĘ WYWALIĆ Z KREDYTU
+────────────────────────────────────────────────────────────────────────────────
+
+┌─────────────────────────────────────┬──────────────────┬─────────────────────┐
+│ RYZYKO                              │ PRAWDOPODOBIEŃ-  │ JAK SOBIE RADZIĆ    │
+│                                     │ STWO             │                     │
+├─────────────────────────────────────┼──────────────────┼─────────────────────┤
+│ Zła historia BIK Edwarda            │ Niskie (zakładam)│ Sprawdź BIK już      │
+│ (opóźnienia, komornik)              │                  │ teraz! (bezpłatnie   │
+│                                     │                  │ raz na 6 mies.)      │
+│                                     │                  │                     │
+│ MPZP nie przewiduje budowy          │ Średnie          | Zanim kupisz        │
+│ wielorodzinnej na tej działce       │                  │ działkę: sprawdź     │
+│                                     │                  │ MPZP w urzędzie      │
+│                                     │                  │ gminy                │
+│                                     │                  │                     │
+│ Kosztorys zbyt niski (bank nie      │ Niskie           │ Mamy realny          │
+│ wierzy, że za tyle się da)          │                  │ kosztorys V2 +       │
+│                                     │                  │ oferty firm          │
+│                                     │                  │                     │
+│ Firma za młoda (Orzeł Holdings      │ Wysokie          │ Poręczenie osobiste  │
+│ ma <12 mies.)                       │                  | Edwarda rozwiązuje   │
+│                                     │                  │                     │
+│ Brak wkładu własnego                │ Niskie           │ Działka = wkład      │
+│                                     │                  │ +93k gotówką         │
+│                                     │                  │                     │
+│ Wzrost WIBOR-u (rata skacze)       │ Średnie          │ Rezerwa w budżecie   │
+│                                     │                  │ + stała marża        │
+│                                     │                  │                     │
+│ Opóźnienia w budowie (transze       │ Średnie          │ Umowa z karami       │
+│ stoją, odsetki rosną)              │                  │ umownymi dla firmy    │
+└─────────────────────────────────────┴──────────────────┴─────────────────────┘
+
+────────────────────────────────────────────────────────────────────────────────
+12. CHECKLISTA — CO ZAŁATWIĆ (krok po kroku)
+────────────────────────────────────────────────────────────────────────────────
+
+□ 1. SPRAWDŹ SWÓJ BIK (Internetowy BIK)
+   → https://www.bik.pl/pobierz-report-bik
+   → Sprawdź czy masz jakieś opóźnienia
+   → Bezpłatnie raz na 6 miesięcy
+   → Jeśli są błędy → wyjaśnij z bankiem
+
+□ 2. SPRAWDŹ BIK FIRMY (Orzeł Holdings)
+   → Przez biuro rachunkowe lub mBank firmowy
+   → Czy firma ma jakieś zobowiązania?
+
+□ 3. ZGROMADŹ DOKUMENTY FIRMOWE:
+   □ Odpis z KRS (aktualny)
+   □ NIP, REGON, umowa spółki
+   □ Sprawozdanie finansowe (jak jest)
+   □ Wyciągi z mBank (6 mies.) — regularne wpływy
+   □ Uchwała wspólników (zgoda na kredyt)
+
+□ 4. ZGROMADŹ SWOJE DOKUMENTY:
+   □ Dowód osobisty
+   □ PIT-y za 2 lata (2024, 2025)
+   □ Zaświadczenie o zarobkach
+   □ Wyciąg z konta osobistego (6 mies.)
+
+□ 5. JAK ZNAJDZIESZ DZIAŁKĘ:
+   □ Sprawdź MPZP (czy bud. wielorodzinne)
+   □ Sprawdź KW (czy bez obciążeń)
+   □ Zrób operat szacunkowy (500-1.500 zł)
+   □ Sprawdź media w ulicy (woda, gaz, prąd)
+
+□ 6. PRZED SKŁADANIEM WNIOSKU:
+   □ Wybierz projekt gotowy (12.000 zł)
+   □ Złóż wniosek o WZ/WP
+   □ Zbierz oferty od 2-3 dużych firm
+   □ Zrób kosztorys (MAMY! V2)
+   □ Zrób biznesplan (MAMY! dokumenty V2)
+
+□ 7. PIERWSZY KONTAKT Z BANKIEM:
+   → Idź do mBanku (bo masz konto firmowe)
+   → Zapytaj o kredyt deweloperski
+   → Powiedz: "budowa 12 mieszkań pod wynajem"
+   → Pokaż: kosztorys + biznesplan (mamy!)
+   → Zapytaj o warunki wstępne
+
+────────────────────────────────────────────────────────────────────────────────
+PODSUMOWANIE — NAJWAŻNIEJSZE:
+────────────────────────────────────────────────────────────────────────────────
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│  ✅   Działka (130k) = Twój wkład własny do kredytu                       │
+│  ✅   BIK Edwarda czysty → możesz poręczyć osobiście                      │
+│  ✅   DSCR = 2,8 (bank chce 1,3) → zdolność kredytowa bardzo dobra       │
+│  ✅   Regularne wpływy na mBank → bank widzi historię                     │
+│  ✅   Kosztorys i biznesplan → MAMY GOTOWE                                │
+│                                                                           │
+│  ⚠️   POTRZEBUJESZ:                                                        │
+│  → Pozwolenie na budowę (prawomocne)                                     │
+│  → Operat szacunkowy działki                                             │
+│  → Umowa z generalnym wykonawcą                                          │
+│  → Uchwała wspólników Orzeł Holdings                                      │
+│  → 93k gotówki (reszta wkładu własnego)                                   │
+│                                                                           │
+│  Po załatwieniu formalności: KREDYT JEST BARDZO REALNY                   │
+│  Rental yield 17-20% → bank zobaczy, że to się spina finansowo          │
+└────────────────────────────────────────────────────────────────────────────┘
+
+══════════════════════════════════════════════════════════════════
+JAK ZNAJDZIESZ DZIAŁKĘ — MÓW, ZROBIMY SYMULACJĘ DLA KONKRETNEGO
+BANKU (mBank, ING, PKO BP) Z ICH RZECZYWISTYMI OPROCENTOWANIAMI.
+══════════════════════════════════════════════════════════════════

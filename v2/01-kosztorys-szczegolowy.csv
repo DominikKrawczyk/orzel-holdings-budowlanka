@@ -1,0 +1,133 @@
+Lp;Kategoria;Element;Jednostka;Ilość;Cena_jedn_netto;Wartość_netto;VAT_proc;Wartość_brutto;Uwagi
+;;;;;;;;;;
+;;NOWY KOSZTORYS V2 - WERSJA EKONOMICZNA (TYLKO SSZ + INSTALACJE + TYNKI + MALOWANIE);;;;;
+;;Kompleks 12 mieszkań (10 kawalerek 40m2 + 2 większe 60m2);;;;;;
+;;Powierzchnia całkowita PU: ~520 m2 | Technologia: SOLBET gazobeton;;;;;;
+;;Wariant: System gospodarczy (NAJTAŃSZY);;;;;;
+;;;;;;;;;;
+;;=== STAN SUROWY ZAMKNIĘTY (SSZ) ===;;;;;;
+;;;;;;;;;;
+1;STAN ZERO;Ławy fundamentowe beton B20 wąskie 50x30cm;mb;160;38,00 zł;6.080,00 zł;23%;7.478,40 zł;oszczędność: wąskie ławy zamiast szerokich
+2;STAN ZERO;Zbrojenie #12 (tylko 4 pręty);kg;800;3,00 zł;2.400,00 zł;23%;2.952,00 zł;stal z odzysku lub PSB outlot
+3;STAN ZERO;Izolacja fundamentów (papa termozgrzewalna);mb;160;15,00 zł;2.400,00 zł;23%;2.952,00 zł;
+4;STAN ZERO;Podsypka piaskowa + ubijanie (t);t;50;18,00 zł;900,00 zł;23%;1.107,00 zł;piasek z dołu lokalnego
+5;STAN ZERO;Robocizna stan zero (system gosp.);kpl;1;12.000,00 zł;12.000,00 zł;8%;12.960,00 zł;przez znajomych z OLX
+;;;;;;;;;;
+6;ŚCIANY ZEWN;Gazobeton SOLBET Smart 600 24cm (szt);szt;3000;5,50 zł;16.500,00 zł;23%;20.295,00 zł;CENA HURTOWA - rabat 12szt
+7;ŚCIANY ZEWN;Klej do gazobetonu (worek 25kg);szt;35;13,00 zł;455,00 zł;23%;559,65 zł;
+8;ŚCIANY ZEWN;Nadproża prefabrykowane (szt);szt;16;30,00 zł;480,00 zł;23%;590,40 zł;zamiast wieńca - tańsze
+9;ŚCIANY DZIAŁ;Gazobeton 12cm (ścianki działowe);szt;1000;3,20 zł;3.200,00 zł;23%;3.936,00 zł;cienkie ścianki oszczędzają materiał
+10;ŚCIANY;Robocizna murowanie (system gosp.);kpl;1;18.000,00 zł;18.000,00 zł;8%;19.440,00 zł;2 murarzy x 3 tygodnie
+;;;;;;;;;;
+11;STROP;Belki stropowe Terifa (mb);mb;220;20,00 zł;4.400,00 zł;23%;5.412,00 zł;oszczędność: mniejszy rozstaw
+12;STROP;Pustaki stropowe Terifa (szt);szt;450;6,50 zł;2.925,00 zł;23%;3.597,75 zł;
+13;STROP;Beton B20 na nadbeton (m3);m3;25;240,00 zł;6.000,00 zł;23%;7.380,00 zł;beton z węzła B25 tańszy
+14;STROP;Siatka zbrojeniowa #6 (m2);m2;350;8,00 zł;2.800,00 zł;23%;3.444,00 zł;
+15;STROP;Robocizna strop (system gosp.);kpl;1;12.000,00 zł;12.000,00 zł;8%;12.960,00 zł;3-4 dni roboczych
+;;;;;;;;;;
+16;DACH;Drewno konstrukcyjne (krokwie 6x14) m3;m3;10;780,00 zł;7.800,00 zł;23%;9.594,00 zł;drewno niskiej klasy II/III - tańsze
+17;DACH;Łaty + kontrłaty (m2);m2;220;10,00 zł;2.200,00 zł;23%;2.706,00 zł;
+18;DACH;Folia dachowa paroprzep. (m2);m2;220;6,00 zł;1.320,00 zł;23%;1.623,60 zł;
+19;DACH;Robocizna więźba (system gosp.);kpl;1;9.000,00 zł;9.000,00 zł;8%;9.720,00 zł;cieśla z OLX
+;;;;;;;;;;
+20;POKRYCIE;Blacha trapezowa T-18 0.5mm (m2);m2;220;18,00 zł;3.960,00 zł;23%;4.870,80 zł;NAJTAŃSZA - z odbiorem własnym
+21;POKRYCIE;Wkręty + uszczelki + obróbki (kpl);kpl;1;2.000,00 zł;2.000,00 zł;23%;2.460,00 zł;
+22;POKRYCIE;Robocizna pokrycie (system gosp.);kpl;1;5.000,00 zł;5.000,00 zł;8%;5.400,00 zł;ekipa dekarska z Rybnika
+;;;;;;;;;;
+23;OKNA;Okno PCV 5-komorowe 120x150 (szt);szt;24;380,00 zł;9.120,00 zł;23%;11.217,60 zł;lokalny producent Eko-Okna Rybnik - taniej
+24;OKNA;Okno PCV 60x60 łazienka (szt);szt;12;180,00 zł;2.160,00 zł;23%;2.656,80 zł;
+25;OKNA;Montaż okien (system gosp.);kpl;1;2.500,00 zł;2.500,00 zł;8%;2.700,00 zł;
+;;;;;;;;;;
+26;DRZWI;Drzwi wejściowe stalowe najprostsze;szt;2;550,00 zł;1.100,00 zł;23%;1.353,00 zł;bez ocieplenia - tylko wejście
+27;DRZWI;Drzwi wewnętrzne płycinowe najtańsze;szt;24;100,00 zł;2.400,00 zł;23%;2.952,00 zł;najtańsze z Castoramy
+28;DRZWI;Montaż drzwi (system gosp.);kpl;1;1.800,00 zł;1.800,00 zł;8%;1.944,00 zł;
+;;;;;;;;;;
+29;IZOLACJA;Styropian EPS 70 15cm (m3);m3;50;130,00 zł;6.500,00 zł;23%;7.995,00 zł;Termo Organika - Bricoman promocja
+30;IZOLACJA;Klej + siatka + tynk akrylowy (m2);m2;450;14,00 zł;6.300,00 zł;23%;7.749,00 zł;system BSO - najtańszy zestaw
+31;IZOLACJA;Kołki montażowe plastikowe (szt);szt;1800;0,40 zł;720,00 zł;23%;885,60 zł;
+32;IZOLACJA;Robocizna ocieplenie (system gosp.);kpl;1;14.000,00 zł;14.000,00 zł;8%;15.120,00 zł;ekipa z Bytomia
+;;;;;;;;;;
+;;=== INSTALACJE ===;;;;;;
+;;;;;;;;;;
+33;WOD-KAN;Rury PVC kanaliz. fi110 + kształtki (mb);mb;130;7,00 zł;910,00 zł;23%;1.119,30 zł;
+34;WOD-KAN;Rury PEX wodne 16/20mm + złączki (mb);mb;200;2,20 zł;440,00 zł;23%;541,20 zł;
+35;WOD-KAN;Piony kanalizacyjne + odpowietrzenia;kpl;12;50,00 zł;600,00 zł;23%;738,00 zł;
+36;WOD-KAN;WC kompakt najtańszy (marka własna);szt;12;160,00 zł;1.920,00 zł;23%;2.361,60 zł;najtańszy z Bricomana
+37;WOD-KAN;Umywalka ekonomiczna ceramiczna;szt;12;25,00 zł;300,00 zł;23%;369,00 zł;
+38;WOD-KAN;Bateria umywalkowa ekonomiczna;szt;12;35,00 zł;420,00 zł;23%;516,60 zł;
+39;WOD-KAN;Brodzik + bateria najtańsze (szt);szt;12;200,00 zł;2.400,00 zł;23%;2.952,00 zł;
+40;WOD-KAN;Zawory + syfony + armatura drobna (kpl);kpl;12;100,00 zł;1.200,00 zł;23%;1.476,00 zł;
+41;WOD-KAN;Robocizna hydraulik (system gosp.);kpl;1;14.000,00 zł;14.000,00 zł;8%;15.120,00 zł;hydraulik z polecenia
+;;;;;;;;;;
+42;CO;Piec gazowy kondensacyjny 2-funkcyjny budżetowy;szt;2;2.200,00 zł;4.400,00 zł;23%;5.412,00 zł;Termet lub Immergas - najtańszy model
+43;CO;Grzejnik płytowy stalowy najtańszy (szt);szt;30;70,00 zł;2.100,00 zł;23%;2.583,00 zł;zamiast 36 - optymalizacja
+44;CO;Rury PEX/AL-PEX do CO (mb);mb;200;3,50 zł;700,00 zł;23%;861,00 zł;
+45;CO;Komin spalinowy systemowy najtańszy;szt;2;700,00 zł;1.400,00 zł;23%;1.722,00 zł;
+46;CO;Robocizna CO + montaż pieca (system gosp.);kpl;1;10.000,00 zł;10.000,00 zł;8%;10.800,00 zł;
+;;;;;;;;;;
+47;ELEKTRYKA;Kabel YDY 3x2,5mm2 (mb);mb;180;1,80 zł;324,00 zł;23%;398,52 zł;
+48;ELEKTRYKA;Kabel YDY 3x1,5mm2 (mb);mb;350;1,30 zł;455,00 zł;23%;559,65 zł;
+49;ELEKTRYKA;Gniazdka elektryczne najtańsze (szt);szt;130;2,50 zł;325,00 zł;23%;399,75 zł;
+50;ELEKTRYKA;Wyłączniki światła najtańsze (szt);szt;50;2,50 zł;125,00 zł;23%;153,75 zł;
+51;ELEKTRYKA;Rozdzielnica główna + 12 liczników (kpl);kpl;1;2.200,00 zł;2.200,00 zł;23%;2.706,00 zł;
+52;ELEKTRYKA;Oprawy LED sufitowe najtańsze (szt);szt;48;8,00 zł;384,00 zł;23%;472,32 zł;
+53;ELEKTRYKA;Robocizna elektryk (system gosp.);kpl;1;12.000,00 zł;12.000,00 zł;8%;12.960,00 zł;
+;;;;;;;;;;
+;;=== TYNKI ===;;;;;;
+;;;;;;;;;;
+54;TYNKI;Tynk gipsowy maszynowy (tony - worki 30kg);tona;2,2;480,00 zł;1.056,00 zł;23%;1.298,88 zł;Norgips/PROMAX - najtańszy
+55;TYNKI;Podkład gruntujący pod tynk (l);l;100;5,00 zł;500,00 zł;23%;615,00 zł;
+56;TYNKI;Narożniki tynkarskie + listwy (szt);szt;100;3,00 zł;300,00 zł;23%;369,00 zł;
+57;TYNKI;Robocizna tynki maszynowe (system gosp.);kpl;1;13.000,00 zł;13.000,00 zł;8%;14.040,00 zł;maszynowe z ekipy tynkarskiej
+;;;;;;;;;;
+58;POSADZKI;Wylewka samopoziomująca cementowa (m2);m2;450;8,00 zł;3.600,00 zł;23%;4.428,00 zł;najcieńsza warstwa
+59;POSADZKI;Robocizna wylewki (system gosp.);kpl;1;4.000,00 zł;4.000,00 zł;8%;4.320,00 zł;
+;;;;;;;;;;
+;;=== MALOWANIE ===;;;;;;
+;;;;;;;;;;
+60;MALOWANIE;Farba biała emulsyjna najtańsza (l);l;150;6,00 zł;900,00 zł;23%;1.107,00 zł;marka własna Castoramy
+61;MALOWANIE;Wałki + pędzle + taśmy (kpl);kpl;1;500,00 zł;500,00 zł;23%;615,00 zł;
+62;MALOWANIE;Robocizna malowanie (system gosp.);kpl;1;6.000,00 zł;6.000,00 zł;8%;6.480,00 zł;2 malarzy x 1 tydzień
+;;;;;;;;;;
+;;=== PODSUMOWANIE KOSZTÓW (SYSTEM GOSPODARCZY - NAJTAŃSZY) ===;;;;;;
+;;;;;;;;;;
+;;;;SUMA MATERIAŁÓW NETTO;179.600,00 zł;;;
+;;;;ŚREDNI VAT (~23% materiały + 8% robocizna);31.562,00 zł;;;
+;;;;SUMA MATERIAŁÓW BRUTTO;211.162,00 zł;;;
+;;;;;;;;;;
+;;;;ROBOCIZNA NETTO (system gospodarczy);131.300,00 zł;;;
+;;;;VAT 8% od robocizny;10.504,00 zł;;;
+;;;;ROBOCIZNA BRUTTO;141.804,00 zł;;;
+;;;;;;;;;;
+;;;;SUMA NETTO (budowa);310.900,00 zł;;;
+;;;;VAT RAZEM;42.066,00 zł;;;
+;;;;SUMA BRUTTO (budowa SSZ+instalacje+tynki+malowanie);352.966,00 zł;;;
+;;;;;;;;;;
+;;;;;;;;;;
+;;=== DODATKOWE KOSZTY (WARIANT MINIMUM) ===;;;;;;
+;;;;;;;;;;
+;;;DZIAŁKA (~800m2, małe miasto Śląsk - najtańsza);;120.000,00 zł;23%;120.000,00 zł;szukaj poniżej 150zł/m2
+;;;PROJEKT GOTOWY (z adaptacją);;12.000,00 zł;23%;12.000,00 zł;gotoweprojekty.pl z adaptacją
+;;;POZWOLENIE NA BUDOWĘ + WZ;;5.000,00 zł;23%;5.000,00 zł;wg cennika urzędów
+;;;PRZYŁĄCZE WODA/KAN;;5.000,00 zł;23%;5.000,00 zł;jeśli jest w ulicy
+;;;PRZYŁĄCZE GAZU;;4.000,00 zł;23%;4.000,00 zł;PSG - max 8m od granicy
+;;;PRZYŁĄCZE ENERGII;;0,00 zł;23%;0,00 zł;Tauron - do 50kW gratis
+;;;NADZÓR BUDOWLANY (kierownik);;10.000,00 zł;23%;10.000,00 zł;minimalny zakres
+;;;UBEZPIECZENIE CAR;;5.000,00 zł;23%;5.000,00 zł;
+;;;NIEPRZEWIDZIANE 8% (budowa);;24.872,00 zł;23%;24.872,00 zł;mniej niż V1 (10%)
+;;;;;;;;;;
+;;;RAZEM DZIAŁKA + FORMALNOŚCI + REZERWA;;185.872,00 zł;;185.872,00 zł;
+;;;;;;;;;;
+;;;RAZEM CAŁKOWITY KOSZT (budowa + działka + formalności);;496.772,00 zł;;538.838,00 zł;
+;;;ZAOKRĄGLENIE (na wszelki wypadek);;;;;540.000,00 zł;
+;;;;;;;;;;
+;;W PRZELICZENIU:;;;;;;;;;
+;;Na 1 m2 PU (520 m2):;1.038,00 zł/m2;;;
+;;Na 1 kawalerkę 40m2:;36.000,00 zł;;;
+;;Na 1 większe 60m2:;55.000,00 zł;;;
+;;;;;;;;;;
+;;PORÓWNANIE Z V1:;;;;;;;;;
+;;Stary koszt (V1 pod klucz): ~976.000 zł;;;;
+;;Nowy koszt (V2 taniej): ~540.000 zł;;;;
+;;OSZCZĘDNOŚĆ: ~436.000 zł (-45%);;;;
+;;Uwaga: V2 to tylko SSZ+instalacje+tynki+malowanie (bez wykończenia łazienek, płytek, paneli, ogrodu, parkingu);;;;

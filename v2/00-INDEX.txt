@@ -1,0 +1,85 @@
+══════════════════════════════════════════════════════════════════
+00-INDEX.TXT
+ORZEŁ HOLDINGS — Przeliczenie V2: TAŃSZE ROZWIĄZANIE
+Tylko: Stan Surowy + Instalacje + Tynki + Malowanie
+Data: Maj/Czerwiec 2026 | Śląsk
+══════════════════════════════════════════════════════════════════
+
+SPIS DOKUMENTÓW (NOWA WERSJA — PRZELICZONA):
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ PLIK                                    │ OPIS                                 │
+├────────────────────────────────────────────────────────────────────────────────┤
+│ 01-kosztorys-szczegolowy.csv            │ NOWY KOSZTORYS — tylko 4 etapy       │
+│                                         │ 62 pozycje, 3 warianty wykonawców    │
+│                                         │ SSZ + instalacje + tynki + malowanie │
+├────────────────────────────────────────────────────────────────────────────────┤
+│ 02-robocizna-porownanie-ekip.csv        │ PORÓWNANIE ROBOCIZNY:                │
+│                                         │ Duże firmy vs małe ekipy vs gosp.    │
+│                                         │ Szczegółowa tabela dla 4 etapów      │
+├────────────────────────────────────────────────────────────────────────────────┤
+│ 03-ceny-materialow-slask.csv            │ CENY MATERIAŁÓW na Śląsku            │
+│                                         │ 65 pozycji z cenami i dostawcami     │
+├────────────────────────────────────────────────────────────────────────────────┤
+│ 04-podsumowanie-inwestycji.txt          │ PEŁNE PODSUMOWANIE:                  │
+│                                         │ Koszt całkowity, oszczędności,       │
+│                                         │ strategie cięcia kosztów             │
+├────────────────────────────────────────────────────────────────────────────────┤
+│ 05-ROI-po-wykonczeniu.txt               │ ROI po tanim wykończeniu (samemu)   │
+│                                         │ Koszt wykończenia 30-40k, yield 25% │
+├────────────────────────────────────────────────────────────────────────────────┤
+│ 06-duza-firma-plus-wykonczenie.txt      │ Duża firma buduje + Ty wykańczasz   │
+│                                         │ Złoty środek: 744k, yield 20,3%     │
+├────────────────────────────────────────────────────────────────────────────────┤
+│ 07-kredyt-deweloperski.txt              │ Jak dostać kredyt na budowę         │
+│                                         │ Checklista: co załatwić krok po kroku│
+├────────────────────────────────────────────────────────────────────────────────┤
+│ 08-skalowanie-2-4-bloki.txt             │ 2 bloki (24 mieszkania) lub         │
+│                                         │ 4 bloki (48 mieszkań) na raz        │
+│                                         │ + ogród + parking (jak V1)           │
+└────────────────────────────────────────────────────────────────────────────────┘
+└────────────────────────────────────────────────────────────────────────────────┘
+
+───────────────
+KLUCZOWE RÓŻNICE vs POPRZEDNIA WERSJA (V1):
+───────────────
+
+┌─────────────────────────────────────┬──────────────────┬──────────────────┐
+│ POZYCJA                             │ V1 (poprzednia)  │ V2 (NOWA)        │
+├─────────────────────────────────────┼──────────────────┼──────────────────┤
+│ Zakres                              │ Pod klucz        │ SSZ + instalacje │
+│                                     │ + ogród+parking  │ + tynki + malow. │
+│ Pow. całkowita PU                   │ 520 m²           │ 520 m²           │
+│ Materiały brutto                    │ ~419.000 zł       │ ~353.000 zł      │
+│ Robocizna (system gosp.) brutto     │ ~247.000 zł       │ ~201.000 zł      │
+│ Koszt budowy (bez działki) brutto   │ ~666.000 zł       │ ~554.000 zł      │
+│ Działka (szac.)                     │ 180.000 zł        │ 120-150.000 zł   │
+│ Koszt całkowity (z działką)         │ ~976.000 zł       │ ~700-740.000 zł  │
+│ Koszt na kawalerkę 40m²             │ ~65.000 zł        │ ~46.000-50.000 zł│
+│ Koszt na m² PU                      │ ~1.877 zł/m²      │ ~1.350-1.420 zł  │
+│ OSZCZĘDNOŚĆ CAŁKOWITA              │ —                 │ ~236.000-276.000 zł│
+└─────────────────────────────────────┴──────────────────┴──────────────────┘
+
+───────────────
+WSKAZÓWKI:
+───────────────
+
+1. Pliki CSV (01, 02, 03) otwieraj w Excelu/LibreOffice:
+   - separator: średnik (;)
+   - separator dziesiętny: przecinek (,)
+   - kodowanie: UTF-8
+
+2. Wszystkie ceny dotyczą Śląska (maj/czerwiec 2026) i są cenami BRUTTO
+   (z VAT 23% materiały, 8% robocizna, chyba że zaznaczono inaczej).
+
+3. Warianty wykonawców: DUŻA FIRMA / MAŁA EKIPA / SYSTEM GOSPODARCZY
+   - System gospodarczy = najtańszy (inwestor zatrudnia bezpośrednio)
+   - Różnica między dużymi a małymi: 30-50% na robociźnie
+
+4. ⚠️ Ceny są szacunkowe. Zweryfikuj u dostawców przed zakupem.
+   Edward szuka działek — po znalezieniu działki dopasuj koszty
+   przyłączy i transportu do konkretnej lokalizacji.
+
+══════════════════════════════════════════════════════════════════
+KONIEC INDEX. 4 pliki, nowa wersja przeliczona na taniej.
+══════════════════════════════════════════════════════════════════
